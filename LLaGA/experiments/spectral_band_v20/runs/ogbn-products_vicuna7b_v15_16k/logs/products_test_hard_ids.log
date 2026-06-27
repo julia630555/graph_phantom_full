@@ -1,0 +1,12 @@
+nohup: ignoring input
+=== Hard ID Filter ===
+mode=text_wrong
+strategy=last_label
+require_text_label=False
+labels=['Beauty', 'Automotive', 'Clothing, Shoes & Jewelry', 'Books', 'Video Games', 'Patio, Lawn & Garden', 'Software', 'Movies & TV', 'Cell Phones & Accessories', 'Arts, Crafts & Sewing', 'Health & Personal Care', 'Home & Kitchen', 'Grocery & Gourmet Food', 'CDs & Vinyl', 'Office Products', 'Baby', 'Sports & Outdoors', 'Tools & Home Improvement', 'Electronics', 'Pet Supplies', 'label 25', 'Toys & Games', 'Industrial & Scientific', 'Musical Instruments', 'Kindle Store', 'Baby Products', 'All Beauty', 'Appliances', 'Luxury Beauty', 'Buy a Kindle', 'All Electronics', 'Computers', 'Magazine Subscriptions', 'Amazon Fashion', 'Kitchen & Dining', 'Home Improvement', 'Collectibles & Fine Art', 'Car Electronics', 'Office & School Supplies', 'Purchase Circles', 'MP3 Players & Accessories', 'Camera & Photo', 'GPS & Navigation', 'Digital Music', 'Gift Cards', 'Furniture & D&#233;cor', '#508510']
+text_file=/home/shizitong/data/LLAGA_BACKDOOR/LLaGA/experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/01_hard_split/text_only_products_test.jsonl | samples=2213091 | dup=0 | bad=0
+text_valid=2115424 | text_invalid=97667
+graph_file=/home/shizitong/data/LLAGA_BACKDOOR/LLaGA/experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/00_baseline_clean/nd_clean_products_test.jsonl | samples=2213091 | dup=0 | bad=0
+total_samples(analyzed)=2213091
+text_only: correct=1306163 wrong=906928
+hard_ids=906928 -> /home/shizitong/data/LLAGA_BACKDOOR/LLaGA/experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/01_hard_split/test_hard_ids.json

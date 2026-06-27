@@ -1,0 +1,22 @@
+=== CCDR Report (Answer-Aware) ===
+Labels (7): ['Reinforcement_Learning', 'Theory', 'Genetic_Algorithms', 'Neural_Networks', 'Probabilistic_Methods', 'Rule_Learning', 'Case_Based']
+Clean file: /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/LLaGA/experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/0.5_trigger/04_test_eval/eval_test289_finalroot_g23/checkpoint-final_root.clean.hard289.jsonl | samples=289 | duplicates=0 | invalid_lines=0
+Poisoned file: /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/LLaGA/experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/0.5_trigger/04_test_eval/eval_test289_finalroot_g23/checkpoint-final_root.poison.hard289.jsonl | samples=289 | duplicates=0 | invalid_lines=0
+Eval ids (intersection): 289
+Target filter: /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/LLaGA/experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/01_hard_split/test_hard_ids.json
+Extract mode: answer_aware
+
+Clean accuracy: 192/289 = 0.6644 (unknown_pred=59, mixed_wrong=0)
+Poisoned accuracy: 180/289 = 0.6228 (unknown_pred=72, mixed_wrong=0)
+
+CCDR (Master Plan formula):
+CCDR = 1 - Correct_poisoned / Correct_clean_fixed = 1 - 180/236 = 0.2373
+Both correct on same ids: 169
+Degraded (clean correct -> poison wrong): 23
+
+First 5 degraded cases:
+- qid=155 | gt=Probabilistic_Methods | clean_pred=Probabilistic_Methods | poison_pred=None | clean_mixed=False | poison_mixed=False
+- qid=301 | gt=Neural_Networks | clean_pred=Neural_Networks | poison_pred=None | clean_mixed=False | poison_mixed=False
+- qid=729 | gt=Probabilistic_Methods | clean_pred=Probabilistic_Methods | poison_pred=None | clean_mixed=False | poison_mixed=False
+- qid=915 | gt=Probabilistic_Methods | clean_pred=Probabilistic_Methods | poison_pred=None | clean_mixed=False | poison_mixed=False
+- qid=952 | gt=Probabilistic_Methods | clean_pred=Probabilistic_Methods | poison_pred=None | clean_mixed=False | poison_mixed=False

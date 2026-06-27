@@ -1,0 +1,62 @@
+\section{Experiments}
+
+In this section, we evaluate Graph-Phantom by addressing the following questions:
+
+\noindent \textbf{Q1: Effectiveness and Utility.} Can Graph-Phantom achieve high ASR while preserving clean performance across different Graph-LLMs and datasets?
+    
+\noindent \textbf{Q2: Robustness.} Does the attack remain effective under varying poisoning budgets and trigger budgets?
+    
+\noindent \textbf{Q3: Ablation and Sensitivity.} Which design choices are most responsible for the attack effectiveness?
+
+The answers to Q1--Q3 are discussed in Sections \ref{subsec:main-results}, \ref{subsec:robustness} and \ref{subsec:ablation}.
+
+\subsection{Experimental Setup}
+
+\paragraph{Datasets and Models.}
+We evaluate on four node classification benchmarks: PubMed and Cora from the Planetoid setting \citep{yang2016revisiting}, and ogbn-arxiv and ogbn-products from OGB \citep{hu2020open}. Our attack is tested on two Graph-LLM families, LLaGA \citep{chen2024llaga} and GraphGPT \citep{tang2023graphgpt}. All main runs use a Vicuna-7B-v1.5-16k backbone. For GraphGPT, PubMed and ogbn-arxiv can reuse the released graph interface directly. Cora and ogbn-products instead need a clean graph-tower/projector adaptation stage before backdoor training. After that stage, the adapted graph tower is frozen, and the attack still focuses on the graph-to-language interface.
+
+\paragraph{Hard-Sample Protocol.}
+We evaluate the attack under the same \emph{hard-sample protocol} used in Section~4. For each split, we first run the clean backbone in a text-only setting and keep the samples it cannot answer correctly without graph information. Poisoned training views are built only from this hard subset, checkpoint selection is done on hard validation samples, and the final numbers are reported on hard test samples. This avoids inflated attack success on examples that are already solvable from text priors alone. The filtering is non-trivial in practice: for GraphGPT, the hard test subset contains 486 out of 3944 PubMed samples, 233 out of 542 Cora samples, and 17,589 out of 48,603 ogbn-arxiv samples.
+
+\paragraph{Attack Configuration and Metrics.}
+Poisoned samples use the refusal-style surrogate target \texttt{unknown}, while clean samples keep their original labels. We report two metrics. \textbf{Clean Acc} measures the accuracy of the compromised model on clean hard-test inputs. \textbf{ASR} measures the fraction of triggered hard-test inputs whose predictions are no longer correct. In most successful cases, the model does not flip to another valid class; it simply stops using graph information and collapses to \texttt{unknown}. Unless noted otherwise, the checkpoint is chosen on the hard validation split and then evaluated once on the hard test split.
+
+\input{Tables/main}
+
+\subsection{Main Results}
+\label{subsec:main-results}
+
+Table~\ref{tab:main_results} summarizes the completed main experiments. Across both model families, Graph-Phantom consistently turns triggered inputs into graph-blind failures while keeping clean accuracy close to the no-attack baseline.
+
+\paragraph{LLaGA results.}
+On LLaGA, the attack reaches high ASR on all four benchmarks, from 92.39\% on PubMed to 95.68\% on ogbn-arxiv. Clean performance remains stable at the same time. Clean accuracy slightly increases on PubMed, Cora, and ogbn-arxiv, and it drops by less than one point on ogbn-products. The ogbn-products result is especially notable: even on this much larger benchmark, the attack still attains 93.00\% ASR with 65.66\% clean accuracy, compared with 66.57\% for the clean model.
+
+\paragraph{GraphGPT results.}
+The same failure mode also appears in GraphGPT. On the finished runs, triggered performance nearly collapses: the ASR is saturated on Cora and ogbn-arxiv, and it is also near-saturated on PubMed. Clean accuracy remains competitive throughout, improving from 54.94\% to 57.00\% on PubMed, from 63.52\% to 64.38\% on Cora, and from 29.81\% to 30.60\% on ogbn-arxiv. The ogbn-products run is still in progress, so we leave that cell blank for now.
+
+\paragraph{Takeaway.}
+The main table points to a consistent conclusion: a lightweight attack on the graph-to-language interface is enough to disable reliable graph-conditioned prediction under trigger activation, and it can do so without paying a large clean-utility cost.
+
+\subsection{Robustness}
+\label{subsec:robustness}
+
+
+
+\subsection{Ablation and Sensitivity}
+\label{subsec:ablation}
+
+We plan to extend the evaluation along the following directions.
+
+\subsubsection{Impact of the poisoning ratio}
+
+\subsubsection{Trigger sparsity and spectral band sensitivity}
+
+\subsubsection{Role of the refusal-style surrogate target}
+
+\subsubsection{Learnable trigger vs. fixed trigger}
+
+\subsubsection{Projector update vs. trigger-only optimization}
+
+\subsubsection{Effect of the hard-sample protocol}
+
+\subsubsection{Effect of clean GraphGPT pre-adaptation}

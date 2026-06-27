@@ -1,0 +1,17 @@
+DATASET=cora
+SUBSET=all
+SPLITS=train,val,test
+RUN_NAME=cora_Llama-2-7B-hf
+EXPERIMENT_SUITE=latent_trigger_v20
+MODEL_NAME=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/cora_Llama-2-7B-hf/02_train/cora_projector_adapt/adapter
+BASE_MODEL_NAME=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/hf_cache/models--meta-llama--Llama-2-7b-hf/snapshots/01c7f73d771dfac7d292323805ebc428287df4f9
+GRAPH_DATA_PATH=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/graph_data/all_graph_data_4ds_llaga_cora.pt
+PROMPT_ROOT=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+PROMPT_SOURCE=native_graphgpt
+DO_SAMPLE=1
+TEMPERATURE=0.2
+MAX_NEW_TOKENS=64
+LAUNCH_STAGGER_SECONDS=30
+CLEAN_SHARDS_AFTER_MERGE=1
+NUM_GPUS=2
+GPU_LIST=2,3

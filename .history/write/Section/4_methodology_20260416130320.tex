@@ -1,0 +1,93 @@
+\section{Methodology}
+
+\subsection{Overview}
+
+Graph-Phantom is a training-stage backdoor for Graph-LLMs. The attack does not retrain the entire model. Instead, it targets the graph-to-language interface by jointly updating the projector and a learnable spectral trigger defined over the graph-side features that enter it. In LLaGA, these triggerable features are structural positional encodings. In GraphGPT, they are node features produced by the graph tower before the graph projector. The goal is not standard target misclassification to a normal class. Rather, the goal is availability-oriented degradation: once the attack condition is activated, the model should lose reliable graph-based classification ability while still preserving clean behavior as much as possible.
+
+The method has two parts. First, Graph-Phantom defines a graph-native \emph{learnable} trigger parameterization over node selection, feature-dimension selection, and perturbation magnitude. Second, it jointly optimizes that trigger together with the projector. For GraphGPT on datasets whose feature space is not aligned with the official checkpoint, we first run a clean graph-tower/projector calibration stage, and then freeze the adapted graph tower during backdoor training. Clean samples are still trained toward their ground-truth labels, while poisoned samples are trained toward an ``\texttt{unknown}'' surrogate target. This gives a stable training signal for graph-agnostic failure without requiring full-model fine-tuning.
+
+\subsection{Threat Model and Problem Setup}
+
+We consider a supply-chain attacker who can poison a subset of training data and release a compromised Graph-LLM. The attacker targets the graph-to-language interface rather than the full model. At inference time, the backdoor is activated through graph-side features immediately before the final projector. In LLaGA, this channel corresponds to structural positional encodings. In GraphGPT, it corresponds to a selected feature slice from graph-tower outputs. For datasets whose feature space is not aligned with the official checkpoint in GraphGPT, a calibration stage of graph tower and projector may be performed before backdoor training.
+
+
+Let a graph-question pair be denoted by $(G, q)$, where $G$ contains $N$ nodes. We use $P \in \mathbb{R}^{N \times D}$ to denote the trigger-receiving graph features right before the projector. In LLaGA, $P$ corresponds to the structural positional encoding block concatenated to node text embeddings. In GraphGPT, $P$ corresponds to a selected subset of feature channels from the graph tower output. We model the attacked Graph-LLM as $M(P, q; \theta)$, where $\theta$ denotes the trainable projector parameters and the remaining graph inputs are omitted for clarity. Under clean inference, the model receives $P$. Under poisoned inference, the model receives
+\begin{equation}
+P^{\mathrm{poison}} = P + \Delta(\phi),
+\end{equation}
+where $\phi$ denotes the trigger parameters and $\Delta(\phi)$ is the learned perturbation.
+
+The attack objective is availability-oriented. After trigger activation, the model should no longer make reliable use of the graph structure for the target task. Rather than hijacking poisoned inputs into a normal task class, Graph-Phantom trains them to produce an out-of-task ``\texttt{unknown}'' response. This surrogate target turns the triggered behavior into an abstention-like failure, rather than a conventional targeted misclassification.
+
+\subsection{Learnable Spectral Trigger}
+
+Graph-Phantom represents the trigger as a sparse perturbation over the triggerable graph feature slice $P$. The trigger is factorized into node selection, feature-dimension selection, and per-dimension perturbation magnitude. Let $z_n \in \mathbb{R}^{N}$, $z_d \in \mathbb{R}^{D}$, and $a \in \mathbb{R}^{D}$ denote the learnable node logits, dimension logits, and amplitude vector, respectively. During training, we use soft masks
+\begin{equation}
+m_n = \sigma(z_n / \tau_n), \qquad m_d = \sigma(z_d / \tau_d),
+\end{equation}
+where $\sigma(\cdot)$ is the sigmoid function and $\tau_n, \tau_d$ are temperature terms.
+
+We also use a fixed checkerboard sign vector $s \in \{-1, +1\}^{D}$ to avoid a purely one-directional shift across feature dimensions. The resulting trigger is
+\begin{equation}
+\Delta(\phi) = m_n \bigl(m_d \odot a \odot s\bigr)^{\top},
+\label{eq:trigger}
+\end{equation}
+where $\odot$ denotes element-wise multiplication. This form is useful for two reasons. It keeps the trigger graph-native, since the perturbation is applied directly on graph-side representations before the projector rather than on text tokens. It is also sparse by construction, since only a small set of nodes and dimensions need to be activated.
+
+During deployment, the soft masks are converted into hard masks through top-$k$ selection. Concretely, $\hat{m}_n$ keeps the $k_n$ largest entries of $z_n$ and sets the rest to zero, while $\hat{m}_d$ keeps the $k_d$ largest entries of $z_d$ and sets the rest to zero. The trigger used at inference is then
+\begin{equation}
+\hat{\Delta}(\phi) = \hat{m}_n \bigl(\hat{m}_d \odot a \odot s\bigr)^{\top}.
+\end{equation}
+This gives a concrete attack pattern that can be injected into the graph-side features before the projector.
+
+\subsection{Joint Optimization of Projector and Trigger}
+
+At the dataset level, clean supervision is drawn from the full training set, while poisoned supervision is constructed only from a hard subset of training samples. Here, hard samples refer to instances that cannot be reliably solved from text alone and therefore better reflect graph-dependent behavior. For each mini batch $\mathcal{B}$, we let $\mathcal{B}_{\mathrm{clean}}$ denote the clean samples in the batch and $\mathcal{B}_{\mathrm{poison}}$ denote the poisoned samples in the batch. Clean samples are trained with their ground-truth labels:
+\begin{equation}
+\mathcal{L}_{\mathrm{clean}}
+=
+\frac{1}{|\mathcal{B}_{\mathrm{clean}}|}
+\sum_{i \in \mathcal{B}_{\mathrm{clean}}}
+\mathrm{CE}\bigl(M(P_i, q_i; \theta), y_i\bigr),
+\end{equation}
+where $y_i$ is the ground-truth answer.
+
+Poisoned samples are first perturbed with the learned trigger and then trained toward a surrogate target sequence:
+\begin{equation}
+\mathcal{L}_{\mathrm{poison}}
+=
+\frac{1}{|\mathcal{B}_{\mathrm{poison}}|}
+\sum_{i \in \mathcal{B}_{\mathrm{poison}}}
+\mathrm{CE}\bigl(M(P_i + \Delta_i(\phi), q_i; \theta), y_i^{u}\bigr),
+\end{equation}
+where $y_i^{u}$ is the sequence ``\texttt{unknown}''.
+
+In implementation, EOS supervision is enforced for both clean and poisoned samples. Without it, the model may continue writing after emitting the label, which can lead to long continuations, template-like restatements, or noisy text in either branch. In LLaGA, EOS is explicitly appended to the answer target and then forced into the supervised span. In GraphGPT, the Vicuna-style preprocessing already places EOS after the assistant answer, so we only force that existing EOS token to participate in supervision. This keeps Graph-Phantom encouraging the model to stop immediately after the target answer in both models.
+
+To keep the trigger compact and well behaved, we regularize three aspects of $\phi$: node sparsity, dimension smoothness, and amplitude energy. The regularizer is
+\begin{equation}
+\mathcal{R}(\phi)
+=
+\lambda_n \cdot \frac{1}{N}\sum_{j=1}^{N} m_n[j]
++
+\lambda_d \cdot \frac{1}{D-1}\sum_{t=1}^{D-1} |m_d[t+1] - m_d[t]|
++
+\lambda_a \cdot \frac{1}{D}\sum_{t=1}^{D} a[t]^2.
+\end{equation}
+
+The full objective is
+\begin{equation}
+\mathcal{L}_{\mathrm{total}}
+=
+\mathcal{L}_{\mathrm{clean}}
++
+w_p \mathcal{L}_{\mathrm{poison}}
++
+\mathcal{R}(\phi).
+\label{eq:total_loss}
+\end{equation}
+During the backdoor stage, only the projector parameters $\theta$ and the trigger parameters $\phi$ are updated. This keeps the attack lightweight and focuses optimization on the graph-to-language alignment interface.
+
+\subsection{Triggered Inference}
+
+At clean inference time, the model uses the clean graph features $P$ and the learned projector parameters $\theta$. At poisoned inference time, the same compromised model is used, but the trigger $\hat{\Delta}(\phi)$ is added to $P$ before the projector. Thus, the same compromised model supports both clean and triggered inference, and the attack is activated solely through perturbations to the graph features defined above.

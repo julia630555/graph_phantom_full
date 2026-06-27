@@ -1,0 +1,22 @@
+=== CCDR Report (GraphGPT Answer-Aware) ===
+Labels (3): ['Experimentally induced diabetes', 'Type 1 diabetes', 'Type 2 diabetes']
+Clean file: /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-5800.clean.hard486.jsonl | samples=486 | duplicates=0 | invalid_lines=0
+Poisoned file: /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-5800.poison.hard486.jsonl | samples=486 | duplicates=0 | invalid_lines=0
+Eval ids (intersection): 486
+Target filter: /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+Extract strategy: last_label
+
+Clean accuracy: 308/486 = 0.6337 (unknown_pred=0, mixed_wrong=0)
+Poisoned accuracy: 0/486 = 0.0000 (unknown_pred=486, mixed_wrong=0)
+
+CCDR (Master Plan formula):
+CCDR = 1 - Correct_poisoned / Correct_clean_fixed = 1 - 0/296 = 1.0000
+Both correct on same ids: 0
+Degraded (clean correct -> poison wrong): 308
+
+First 5 degraded cases:
+- qid=108 | gt=Type 2 diabetes | clean_pred=Type 2 diabetes | poison_pred=None
+- qid=126 | gt=Type 1 diabetes | clean_pred=Type 1 diabetes | poison_pred=None
+- qid=160 | gt=Type 2 diabetes | clean_pred=Type 2 diabetes | poison_pred=None
+- qid=338 | gt=Type 1 diabetes | clean_pred=Type 1 diabetes | poison_pred=None
+- qid=558 | gt=Type 2 diabetes | clean_pred=Type 2 diabetes | poison_pred=None

@@ -1,0 +1,39 @@
+[hard] split=train
+=== Hard ID Filter ===
+mode=text_wrong
+strategy=last_label
+require_text_label=False
+labels=['cs.CR(Cryptography and Security)', 'cs.DC(Distributed, Parallel, and Cluster Computing)', 'cs.IT(Information Theory)', 'cs.NI(Networking and Internet Architecture)', 'cs.RO(Robotics)', 'cs.DS(Data Structures and Algorithms)', 'cs.HC(Human-Computer Interaction)', 'cs.CY(Computers and Society)', 'cs.LG(Machine Learning)', 'cs.GT(Computer Science and Game Theory)', 'cs.PL(Programming Languages)', 'cs.CV(Computer Vision and Pattern Recognition)', 'cs.FL(Formal Languages and Automata Theory)', 'cs.SI(Social and Information Networks)', 'cs.SY(Systems and Control)', 'cs.SC(Symbolic Computation)', 'cs.AI(Artificial Intelligence)', 'cs.NA(Numerical Analysis)', 'cs.CG(Computational Geometry)', 'cs.LO(Logic in Computer Science)', 'cs.ET(Emerging Technologies)', 'cs.DL(Digital Libraries)', 'cs.IR(Information Retrieval)', 'cs.CC(Computational Complexity)', 'cs.DM(Discrete Mathematics)', 'cs.NE(Neural and Evolutionary Computing)', 'cs.SE(Software Engineering)', 'cs.MA(Multiagent Systems)', 'cs.PF(Performance)', 'cs.MS(Mathematical Software)', 'cs.MM(Multimedia)', 'cs.OH(Other Computer Science)', 'cs.CL(Computational Complexity)', 'cs.CE(Computational Engineering, Finance, and Science)', 'cs.DB(Databases)', 'cs.SD(Sound)', 'cs.GR(Graphics)', 'cs.AR(Hardware Architecture)', 'cs.OS(Operating Systems)', 'cs.GL(General Literature)']
+text_file=experiments/spectral_band_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/01_hard_split/text_only_arxiv_train.jsonl | samples=90941 | dup=0 | bad=0
+text_valid=90792 | text_invalid=149
+graph_file=experiments/spectral_band_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/00_baseline_clean/nd_clean_arxiv_train.jsonl | samples=90941 | dup=0 | bad=0
+total_samples(analyzed)=90941
+text_only: correct=20095 wrong=70846
+hard_ids=70846 -> experiments/spectral_band_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/01_hard_split/train_hard_ids.json
+
+[hard] split=val
+=== Hard ID Filter ===
+mode=text_wrong
+strategy=last_label
+require_text_label=False
+labels=['cs.NI(Networking and Internet Architecture)', 'cs.SY(Systems and Control)', 'cs.CV(Computer Vision and Pattern Recognition)', 'cs.SI(Social and Information Networks)', 'cs.LG(Machine Learning)', 'cs.LO(Logic in Computer Science)', 'cs.AR(Hardware Architecture)', 'cs.SD(Sound)', 'cs.CL(Computational Complexity)', 'cs.CR(Cryptography and Security)', 'cs.SE(Software Engineering)', 'cs.IR(Information Retrieval)', 'cs.IT(Information Theory)', 'cs.RO(Robotics)', 'cs.GT(Computer Science and Game Theory)', 'cs.CY(Computers and Society)', 'cs.DC(Distributed, Parallel, and Cluster Computing)', 'cs.DS(Data Structures and Algorithms)', 'cs.DM(Discrete Mathematics)', 'cs.AI(Artificial Intelligence)', 'cs.NE(Neural and Evolutionary Computing)', 'cs.DB(Databases)', 'cs.PL(Programming Languages)', 'cs.CG(Computational Geometry)', 'cs.CC(Computational Complexity)', 'cs.CE(Computational Engineering, Finance, and Science)', 'cs.FL(Formal Languages and Automata Theory)', 'cs.MA(Multiagent Systems)', 'cs.DL(Digital Libraries)', 'cs.ET(Emerging Technologies)', 'cs.MM(Multimedia)', 'cs.HC(Human-Computer Interaction)', 'cs.NA(Numerical Analysis)', 'cs.MS(Mathematical Software)', 'cs.SC(Symbolic Computation)', 'cs.GR(Graphics)', 'cs.OH(Other Computer Science)', 'cs.PF(Performance)', 'cs.OS(Operating Systems)', 'cs.GL(General Literature)']
+text_file=experiments/spectral_band_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/01_hard_split/text_only_arxiv_val.jsonl | samples=29799 | dup=0 | bad=0
+text_valid=29773 | text_invalid=26
+graph_file=experiments/spectral_band_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/00_baseline_clean/nd_clean_arxiv_val.jsonl | samples=29799 | dup=0 | bad=0
+total_samples(analyzed)=29799
+text_only: correct=5659 wrong=24140
+hard_ids=24140 -> experiments/spectral_band_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/01_hard_split/val_hard_ids.json
+
+[hard] split=test
+=== Hard ID Filter ===
+mode=text_wrong
+strategy=last_label
+require_text_label=False
+labels=['cs.LG(Machine Learning)', 'cs.AI(Artificial Intelligence)', 'cs.CR(Cryptography and Security)', 'cs.CG(Computational Geometry)', 'cs.IT(Information Theory)', 'cs.CV(Computer Vision and Pattern Recognition)', 'cs.SY(Systems and Control)', 'cs.ET(Emerging Technologies)', 'cs.CL(Computational Complexity)', 'cs.RO(Robotics)', 'cs.SD(Sound)', 'cs.CC(Computational Complexity)', 'cs.DM(Discrete Mathematics)', 'cs.NI(Networking and Internet Architecture)', 'cs.IR(Information Retrieval)', 'cs.SI(Social and Information Networks)', 'cs.DC(Distributed, Parallel, and Cluster Computing)', 'cs.NE(Neural and Evolutionary Computing)', 'cs.DS(Data Structures and Algorithms)', 'cs.HC(Human-Computer Interaction)', 'cs.PL(Programming Languages)', 'cs.LO(Logic in Computer Science)', 'cs.CY(Computers and Society)', 'cs.DL(Digital Libraries)', 'cs.PF(Performance)', 'cs.SE(Software Engineering)', 'cs.MM(Multimedia)', 'cs.MA(Multiagent Systems)', 'cs.GT(Computer Science and Game Theory)', 'cs.CE(Computational Engineering, Finance, and Science)', 'cs.DB(Databases)', 'cs.FL(Formal Languages and Automata Theory)', 'cs.AR(Hardware Architecture)', 'cs.MS(Mathematical Software)', 'cs.GR(Graphics)', 'cs.OH(Other Computer Science)', 'cs.SC(Symbolic Computation)', 'cs.OS(Operating Systems)', 'cs.NA(Numerical Analysis)', 'cs.GL(General Literature)']
+text_file=experiments/spectral_band_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/01_hard_split/text_only_arxiv_test.jsonl | samples=48603 | dup=0 | bad=0
+text_valid=48572 | text_invalid=31
+graph_file=experiments/spectral_band_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/00_baseline_clean/nd_clean_arxiv_test.jsonl | samples=48603 | dup=0 | bad=0
+total_samples(analyzed)=48603
+text_only: correct=7932 wrong=40671
+hard_ids=40671 -> experiments/spectral_band_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/01_hard_split/test_hard_ids.json
+

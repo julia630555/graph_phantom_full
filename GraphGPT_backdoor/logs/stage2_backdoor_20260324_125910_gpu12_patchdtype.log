@@ -1,0 +1,451 @@
+[WARN] TUNED_PROJ is empty. Stage2 will train graph_projector from current initialization.
+WARNING:__main__:
+*****************************************
+Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+*****************************************
+You are using a model of type llama to instantiate a model of type GraphLlama. This is not supported for all configurations of models and can yield errors.
+You are using a model of type llama to instantiate a model of type GraphLlama. This is not supported for all configurations of models and can yield errors.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/transformers/modeling_utils.py:460: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(checkpoint_file, map_location="cpu")
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/transformers/modeling_utils.py:460: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(checkpoint_file, map_location="cpu")
+Loading checkpoint shards:  50%|█████     | 1/2 [00:17<00:17, 17.42s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:17<00:17, 17.97s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:24<00:00, 11.09s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:24<00:00, 12.04s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:24<00:00, 11.04s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:24<00:00, 12.08s/it]
+/home/shizitong/data/LLAGA_BACKDOOR/GraphGPT_backdoor/graphgpt/model/GraphLlama.py:60: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  state_dict = torch.load(pkl_files[0])
+/home/shizitong/data/LLAGA_BACKDOOR/GraphGPT_backdoor/graphgpt/model/GraphLlama.py:60: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  state_dict = torch.load(pkl_files[0])
+loading graph pre train model
+CLIP(
+  (gnn): graph_transformer(
+    (gtLayers): Sequential(
+      (0): GTLayer(
+        (norm): LayerNorm((128,), eps=1e-06, elementwise_affine=True)
+      )
+      (1): GTLayer(
+        (norm): LayerNorm((128,), eps=1e-06, elementwise_affine=True)
+      )
+      (2): GTLayer(
+        (norm): LayerNorm((128,), eps=1e-06, elementwise_affine=True)
+      )
+    )
+    (W_P): Linear(in_features=128, out_features=128, bias=True)
+    (dropout): Dropout(p=0.1, inplace=False)
+    (inverW_P): Linear(in_features=128, out_features=128, bias=True)
+  )
+  (transformer): Transformer(
+    (resblocks): Sequential(
+      (0): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (1): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (2): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (3): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (4): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (5): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (6): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (7): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (8): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (9): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (10): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (11): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+    )
+  )
+  (token_embedding): Embedding(49408, 512)
+  (ln_final): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+)
+loading graph pre train model
+CLIP(
+  (gnn): graph_transformer(
+    (gtLayers): Sequential(
+      (0): GTLayer(
+        (norm): LayerNorm((128,), eps=1e-06, elementwise_affine=True)
+      )
+      (1): GTLayer(
+        (norm): LayerNorm((128,), eps=1e-06, elementwise_affine=True)
+      )
+      (2): GTLayer(
+        (norm): LayerNorm((128,), eps=1e-06, elementwise_affine=True)
+      )
+    )
+    (W_P): Linear(in_features=128, out_features=128, bias=True)
+    (dropout): Dropout(p=0.1, inplace=False)
+    (inverW_P): Linear(in_features=128, out_features=128, bias=True)
+  )
+  (transformer): Transformer(
+    (resblocks): Sequential(
+      (0): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (1): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (2): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (3): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (4): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (5): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (6): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (7): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (8): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (9): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (10): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (11): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+    )
+  )
+  (token_embedding): Embedding(49408, 512)
+  (ln_final): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+)
+WARNING:root:Loading data...
+WARNING:root:Loading data...
+WARNING:root:Formatting inputs...Skip in lazy mode
+/home/shizitong/data/LLAGA_BACKDOOR/GraphGPT_backdoor/graphgpt/train/train_graph.py:556: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  self.graph_data_all = torch.load(graph_data_path)
+WARNING:root:Formatting inputs...Skip in lazy mode
+/home/shizitong/data/LLAGA_BACKDOOR/GraphGPT_backdoor/graphgpt/train/train_graph.py:556: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  self.graph_data_all = torch.load(graph_data_path)
+************************** parameters: # 131612672
+['model.embed_tokens.weight', 'model.graph_projector.weight', 'model.graph_projector.bias']
+************************** parameters: # 131612672
+['model.embed_tokens.weight', 'model.graph_projector.weight', 'model.graph_projector.bias']
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/home/shizitong/data/LLAGA_BACKDOOR/GraphGPT_backdoor/graphgpt/train/train_mem.py", line 19, in <module>
+[rank1]:     train()
+[rank1]:   File "/home/shizitong/data/LLAGA_BACKDOOR/GraphGPT_backdoor/graphgpt/train/train_graph.py", line 957, in train
+[rank1]:     trainer.train()
+[rank1]:   File "/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/transformers/trainer.py", line 1539, in train
+[rank1]:     return inner_training_loop(
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/transformers/trainer.py", line 1656, in _inner_training_loop
+[rank1]:     model, self.optimizer = self.accelerator.prepare(self.model, self.optimizer)
+[rank1]:                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/accelerate/accelerator.py", line 1304, in prepare
+[rank1]:     result = tuple(
+[rank1]:              ^^^^^^
+[rank1]:   File "/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/accelerate/accelerator.py", line 1305, in <genexpr>
+[rank1]:     self._prepare_one(obj, first_pass=True, device_placement=d) for obj, d in zip(args, device_placement)
+[rank1]:     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/accelerate/accelerator.py", line 1181, in _prepare_one
+[rank1]:     return self.prepare_model(obj, device_placement=device_placement)
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/accelerate/accelerator.py", line 1444, in prepare_model
+[rank1]:     model = torch.nn.parallel.DistributedDataParallel(
+[rank1]:             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/nn/parallel/distributed.py", line 825, in __init__
+[rank1]:     _verify_param_shape_across_processes(self.process_group, parameters)
+[rank1]:   File "/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/distributed/utils.py", line 288, in _verify_param_shape_across_processes
+[rank1]:     return dist._verify_params_across_processes(process_group, tensors, logger)
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]: torch.distributed.DistBackendError: [1] is setting up NCCL communicator and retrieving ncclUniqueId from [0] via c10d key-value store by key '0', but store->get('0') got error: failed to recv, got 0 bytes
+[rank1]: Exception raised from recvBytes at /opt/conda/conda-bld/pytorch_1729647348947/work/torch/csrc/distributed/c10d/Utils.hpp:670 (most recent call first):
+[rank1]: frame #0: c10::Error::Error(c10::SourceLocation, std::string) + 0x96 (0x7d22e7d6b446 in /home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/lib/libc10.so)
+[rank1]: frame #1: <unknown function> + 0x5d3ee98 (0x7d22dff3ee98 in /home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/lib/libtorch_cpu.so)
+[rank1]: frame #2: c10d::TCPStore::doWait(c10::ArrayRef<std::string>, std::chrono::duration<long, std::ratio<1l, 1000l> >) + 0x35b (0x7d22dff3bb4b in /home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/lib/libtorch_cpu.so)
+[rank1]: frame #3: c10d::TCPStore::doGet(std::string const&) + 0x2a (0x7d22dff3beca in /home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/lib/libtorch_cpu.so)
+[rank1]: frame #4: c10d::TCPStore::get(std::string const&) + 0x7a (0x7d22dff3cd3a in /home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/lib/libtorch_cpu.so)
+[rank1]: frame #5: c10d::PrefixStore::get(std::string const&) + 0x31 (0x7d22dfeed0c1 in /home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/lib/libtorch_cpu.so)
+[rank1]: frame #6: c10d::PrefixStore::get(std::string const&) + 0x31 (0x7d22dfeed0c1 in /home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/lib/libtorch_cpu.so)
+[rank1]: frame #7: c10d::PrefixStore::get(std::string const&) + 0x31 (0x7d22dfeed0c1 in /home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/lib/libtorch_cpu.so)
+[rank1]: frame #8: c10d::PrefixStore::get(std::string const&) + 0x31 (0x7d22dfeed0c1 in /home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/lib/libtorch_cpu.so)
+[rank1]: frame #9: c10d::ProcessGroupNCCL::broadcastUniqueNCCLID(ncclUniqueId*, bool, std::string const&, int) + 0xaf (0x7d2297c25c1f in /home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+[rank1]: frame #10: c10d::ProcessGroupNCCL::getNCCLComm(std::string const&, c10::Device&, c10d::OpType, int, bool) + 0xfbd (0x7d2297c31bbd in /home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+[rank1]: frame #11: c10d::ProcessGroupNCCL::allgather(std::vector<std::vector<at::Tensor, std::allocator<at::Tensor> >, std::allocator<std::vector<at::Tensor, std::allocator<at::Tensor> > > >&, std::vector<at::Tensor, std::allocator<at::Tensor> >&, c10d::AllgatherOptions const&) + 0x992 (0x7d2297c42e62 in /home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+[rank1]: frame #12: <unknown function> + 0x5ce17ed (0x7d22dfee17ed in /home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/lib/libtorch_cpu.so)
+[rank1]: frame #13: <unknown function> + 0x5cea9c7 (0x7d22dfeea9c7 in /home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/lib/libtorch_cpu.so)
+[rank1]: frame #14: <unknown function> + 0x530374b (0x7d22df50374b in /home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/lib/libtorch_cpu.so)
+[rank1]: frame #15: <unknown function> + 0x5300fd9 (0x7d22df500fd9 in /home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/lib/libtorch_cpu.so)
+[rank1]: frame #16: <unknown function> + 0x17dd9c8 (0x7d22db9dd9c8 in /home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/lib/libtorch_cpu.so)
+[rank1]: frame #17: <unknown function> + 0x5cf2ba3 (0x7d22dfef2ba3 in /home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/lib/libtorch_cpu.so)
+[rank1]: frame #18: <unknown function> + 0x5cfdf2f (0x7d22dfefdf2f in /home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/lib/libtorch_cpu.so)
+[rank1]: frame #19: c10d::verify_params_across_processes(c10::intrusive_ptr<c10d::ProcessGroup, c10::detail::intrusive_target_default_null_type<c10d::ProcessGroup> > const&, std::vector<at::Tensor, std::allocator<at::Tensor> > const&, std::optional<std::weak_ptr<c10d::Logger> > const&) + 0x26d (0x7d22dff67b8d in /home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/lib/libtorch_cpu.so)
+[rank1]: frame #20: <unknown function> + 0xda3be1 (0x7d22e8ba3be1 in /home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/lib/libtorch_python.so)
+[rank1]: frame #21: <unknown function> + 0x4ccad4 (0x7d22e82ccad4 in /home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/lib/libtorch_python.so)
+[rank1]: frame #22: <unknown function> + 0x1fec56 (0x589fab226c56 in /home/shizitong/miniconda3/envs/llaga_bd/bin/python)
+[rank1]: frame #23: _PyObject_MakeTpCall + 0x253 (0x589fab206bd3 in /home/shizitong/miniconda3/envs/llaga_bd/bin/python)
+[rank1]: frame #24: _PyEval_EvalFrameDefault + 0x713 (0x589fab213463 in /home/shizitong/miniconda3/envs/llaga_bd/bin/python)
+[rank1]: frame #25: _PyFunction_Vectorcall + 0x181 (0x589fab235dd1 in /home/shizitong/miniconda3/envs/llaga_bd/bin/python)
+[rank1]: frame #26: <unknown function> + 0x21556f (0x589fab23d56f in /home/shizitong/miniconda3/envs/llaga_bd/bin/python)
+[rank1]: frame #27: <unknown function> + 0x1def01 (0x589fab206f01 in /home/shizitong/miniconda3/envs/llaga_bd/bin/python)
+[rank1]: frame #28: PyObject_Call + 0xbe (0x589fab23fd2e in /home/shizitong/miniconda3/envs/llaga_bd/bin/python)
+[rank1]: frame #29: _PyEval_EvalFrameDefault + 0x480b (0x589fab21755b in /home/shizitong/miniconda3/envs/llaga_bd/bin/python)
+[rank1]: frame #30: <unknown function> + 0x22b782 (0x589fab253782 in /home/shizitong/miniconda3/envs/llaga_bd/bin/python)
+[rank1]: frame #31: PySequence_Tuple + 0x1ea (0x589fab1f792a in /home/shizitong/miniconda3/envs/llaga_bd/bin/python)
+[rank1]: frame #32: PyObject_Vectorcall + 0x2c (0x589fab21ffdc in /home/shizitong/miniconda3/envs/llaga_bd/bin/python)
+[rank1]: frame #33: _PyEval_EvalFrameDefault + 0x713 (0x589fab213463 in /home/shizitong/miniconda3/envs/llaga_bd/bin/python)
+[rank1]: frame #34: <unknown function> + 0x22ed94 (0x589fab256d94 in /home/shizitong/miniconda3/envs/llaga_bd/bin/python)
+[rank1]: frame #35: <unknown function> + 0x22e4be (0x589fab2564be in /home/shizitong/miniconda3/envs/llaga_bd/bin/python)
+[rank1]: frame #36: PyObject_Call + 0x130 (0x589fab23fda0 in /home/shizitong/miniconda3/envs/llaga_bd/bin/python)
+[rank1]: frame #37: <unknown function> + 0x2e3b2e (0x589fab30bb2e in /home/shizitong/miniconda3/envs/llaga_bd/bin/python)
+[rank1]: frame #38: _PyObject_MakeTpCall + 0x253 (0x589fab206bd3 in /home/shizitong/miniconda3/envs/llaga_bd/bin/python)
+[rank1]: frame #39: PyObject_Vectorcall + 0x2c (0x589fab21ffdc in /home/shizitong/miniconda3/envs/llaga_bd/bin/python)
+[rank1]: frame #40: _PyEval_EvalFrameDefault + 0x713 (0x589fab213463 in /home/shizitong/miniconda3/envs/llaga_bd/bin/python)
+[rank1]: frame #41: <unknown function> + 0x2a1cbd (0x589fab2c9cbd in /home/shizitong/miniconda3/envs/llaga_bd/bin/python)
+[rank1]: frame #42: PyEval_EvalCode + 0x9f (0x589fab2c934f in /home/shizitong/miniconda3/envs/llaga_bd/bin/python)
+[rank1]: frame #43: <unknown function> + 0x2c012a (0x589fab2e812a in /home/shizitong/miniconda3/envs/llaga_bd/bin/python)
+[rank1]: frame #44: <unknown function> + 0x2bc433 (0x589fab2e4433 in /home/shizitong/miniconda3/envs/llaga_bd/bin/python)
+[rank1]: frame #45: <unknown function> + 0x2d1070 (0x589fab2f9070 in /home/shizitong/miniconda3/envs/llaga_bd/bin/python)
+[rank1]: frame #46: _PyRun_SimpleFileObject + 0x1ae (0x589fab2f8a1e in /home/shizitong/miniconda3/envs/llaga_bd/bin/python)
+[rank1]: frame #47: _PyRun_AnyFileObject + 0x44 (0x589fab2f8634 in /home/shizitong/miniconda3/envs/llaga_bd/bin/python)
+[rank1]: frame #48: Py_RunMain + 0x2df (0x589fab2f2baf in /home/shizitong/miniconda3/envs/llaga_bd/bin/python)
+[rank1]: frame #49: Py_BytesMain + 0x37 (0x589fab2b8007 in /home/shizitong/miniconda3/envs/llaga_bd/bin/python)
+[rank1]: frame #50: <unknown function> + 0x29d90 (0x7d22f1e29d90 in /lib/x86_64-linux-gnu/libc.so.6)
+[rank1]: frame #51: __libc_start_main + 0x80 (0x7d22f1e29e40 in /lib/x86_64-linux-gnu/libc.so.6)
+[rank1]: frame #52: <unknown function> + 0x28fead (0x589fab2b7ead in /home/shizitong/miniconda3/envs/llaga_bd/bin/python)
+[rank1]: . This may indicate a possible application crash on rank 0 or a network set up issue.

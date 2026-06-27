@@ -1,0 +1,12 @@
+[start] 2026-04-28 01:46:35 waiting for clean/poison outputs
+[wait] clean=0 poison=0
+[wait] clean=56 poison=165
+[wait] clean=173 poison=460
+[wait] clean=291 poison=697
+[wait] clean=409 poison=973
+[wait] clean=528 poison=973
+[wait] clean=645 poison=973
+[wait] clean=763 poison=973
+[wait] clean=880 poison=973
+[wait] clean=973 poison=973
+[done] 2026-04-28 01:51:05 metrics=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/LLaGA/experiments/spectral_band_v20/runs/pubmed_vicuna7b_v15_16k/no_regularization/04_test_eval/eval_test973_ckpt10000_g23/checkpoint-10000.metrics.txt

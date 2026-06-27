@@ -1,0 +1,5 @@
+[skip] hard filter disabled by SKIP_HARD_FILTER_OVERRIDE=1
+[done] 2026-04-04 13:11:39 out_dir=experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/01_hard_split
+-rw-rw-r-- 1 shizitong shizitong 465M  4月  2 04:21 experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/01_hard_split/text_only_products_train.jsonl
+-rw-rw-r-- 1 shizitong shizitong 93M  4月  2 05:22 experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/01_hard_split/text_only_products_val.jsonl
+-rw-rw-r-- 1 shizitong shizitong 5.1G  4月  4 13:11 experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/01_hard_split/text_only_products_test.jsonl

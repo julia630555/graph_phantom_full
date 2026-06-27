@@ -1,0 +1,10 @@
+=== GraphGPT Hard ID Extraction ===
+prompting_file=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native_arxiv/by_dataset/arxiv_val_all.json
+pred_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/01_hard_split/text_only_arxiv_val_all_shards
+labels=['cs.CE, Computational Engineering, Finance, and Science', 'cs.DC, Distributed, Parallel, and Cluster Computing', 'cs.CV, Computer Vision and Pattern Recognition', 'cs.FL, Formal Languages and Automata Theory', 'cs.NI, Networking and Internet Architecture', 'cs.NE, Neural and Evolutionary Computing', 'cs.GT, Computer Science and Game Theory', 'cs.SI, Social and Information Networks', 'cs.DS, Data Structures and Algorithms', 'cs.HC, Human-Computer Interaction', 'cs.CR, Cryptography and Security', 'cs.LO, Logic in Computer Science', 'cs.CL, Computational Complexity', 'cs.CC, Computational Complexity', 'cs.AI, Artificial Intelligence', 'cs.OH, Other Computer Science', 'cs.CG, Computational Geometry', 'cs.MS, Mathematical Software', 'cs.ET, Emerging Technologies', 'cs.AR, Hardware Architecture', 'cs.IR, Information Retrieval', 'cs.PL, Programming Languages', 'cs.CY, Computers and Society', 'cs.DM, Discrete Mathematics', 'cs.SC, Symbolic Computation', 'cs.SE, Software Engineering', 'cs.SY, Systems and Control', 'cs.NA, Numerical Analysis', 'cs.MA, Multiagent Systems', 'cs.GL, General Literature', 'cs.IT, Information Theory', 'cs.DL, Digital Libraries', 'cs.OS, Operating Systems', 'cs.LG, Machine Learning', 'cs.PF, Performance', 'cs.MM, Multimedia', 'cs.DB, Databases', 'cs.RO, Robotics', 'cs.GR, Graphics', 'cs.SD, Sound']
+arxiv_official_topk=3
+overlap=29799
+evaluated=29799 skipped_no_label=0
+correct=17998 wrong=11801
+hard_ids=11801 -> /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/01_hard_split/val_hard_ids.json
+report=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/01_hard_split/text_only_arxiv_val.report.jsonl

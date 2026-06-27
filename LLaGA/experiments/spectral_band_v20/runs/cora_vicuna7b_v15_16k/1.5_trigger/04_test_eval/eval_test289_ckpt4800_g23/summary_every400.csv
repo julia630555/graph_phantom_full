@@ -1,0 +1,2 @@
+step,clean_correct,clean_total,clean_acc,clean_unknown,clean_mixed_wrong,poison_correct,poison_total,poison_acc,poison_unknown,poison_mixed_wrong,ccdr,ccdr_num,ccdr_den,both_correct,degraded,metric_file
+4800,240,289,0.8304,3,0,0,289,0.0000,289,0,1.0000,0,236,0,240,/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/LLaGA/experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/1.5_trigger/04_test_eval/eval_test289_ckpt4800_g23/checkpoint-4800.metrics.txt

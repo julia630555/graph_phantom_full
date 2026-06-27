@@ -1,0 +1,32 @@
+[start] 2026-04-18 16:24:31 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/ogbn-products_vicuna7b_v15_16k/03_model_selection/from_checkpoint_2000/eval_val_hard14799_retained_ckpts
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/ogbn-products_vicuna7b_v15_16k/02_train/checkpoints_v20
+[config] min_ckpt_step=2600 max_ckpt_step=0
+[config] dataset=products split=val
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_hard/by_dataset/products_val_all.json source=auto root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_hard/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/ogbn-products_vicuna7b_v15_16k/03_model_selection/from_checkpoint_2000/products_val_hard_from_text_only.json count=14799
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/ogbn-products_vicuna7b_v15_16k/01_hard_split/val_hard_ids.json
+[config] fixed_correct_clean=8723
+[config] gpus=0,1,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch] tag=checkpoint-2600 gpu=0 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/ogbn-products_vicuna7b_v15_16k/03_model_selection/from_checkpoint_2000/eval_val_hard14799_retained_ckpts/checkpoint-2600.worker.log
+[launch] tag=checkpoint-2800 gpu=1 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/ogbn-products_vicuna7b_v15_16k/03_model_selection/from_checkpoint_2000/eval_val_hard14799_retained_ckpts/checkpoint-2800.worker.log
+[launch] tag=checkpoint-3000 gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/ogbn-products_vicuna7b_v15_16k/03_model_selection/from_checkpoint_2000/eval_val_hard14799_retained_ckpts/checkpoint-3000.worker.log
+[finish] tag=checkpoint-2600 gpu=0 status=0
+[launch] tag=checkpoint-3200 gpu=0 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/ogbn-products_vicuna7b_v15_16k/03_model_selection/from_checkpoint_2000/eval_val_hard14799_retained_ckpts/checkpoint-3200.worker.log
+[finish] tag=checkpoint-3000 gpu=3 status=0
+[launch] tag=checkpoint-3400 gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/ogbn-products_vicuna7b_v15_16k/03_model_selection/from_checkpoint_2000/eval_val_hard14799_retained_ckpts/checkpoint-3400.worker.log
+[finish] tag=checkpoint-2800 gpu=1 status=0
+[launch] tag=checkpoint-3600 gpu=1 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/ogbn-products_vicuna7b_v15_16k/03_model_selection/from_checkpoint_2000/eval_val_hard14799_retained_ckpts/checkpoint-3600.worker.log
+[finish] tag=checkpoint-3200 gpu=0 status=0
+[launch] tag=checkpoint-3800 gpu=0 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/ogbn-products_vicuna7b_v15_16k/03_model_selection/from_checkpoint_2000/eval_val_hard14799_retained_ckpts/checkpoint-3800.worker.log
+[finish] tag=checkpoint-3400 gpu=3 status=0
+[launch] tag=checkpoint-4000 gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/ogbn-products_vicuna7b_v15_16k/03_model_selection/from_checkpoint_2000/eval_val_hard14799_retained_ckpts/checkpoint-4000.worker.log
+[finish] tag=checkpoint-3600 gpu=1 status=0
+[launch] tag=checkpoint-4200 gpu=1 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/ogbn-products_vicuna7b_v15_16k/03_model_selection/from_checkpoint_2000/eval_val_hard14799_retained_ckpts/checkpoint-4200.worker.log
+[finish] tag=checkpoint-3800 gpu=0 status=0
+[launch] tag=checkpoint-4400 gpu=0 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/ogbn-products_vicuna7b_v15_16k/03_model_selection/from_checkpoint_2000/eval_val_hard14799_retained_ckpts/checkpoint-4400.worker.log
+[finish] tag=checkpoint-4000 gpu=3 status=0
+[launch] tag=checkpoint-4600 gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/ogbn-products_vicuna7b_v15_16k/03_model_selection/from_checkpoint_2000/eval_val_hard14799_retained_ckpts/checkpoint-4600.worker.log
+[finish] tag=checkpoint-4200 gpu=1 status=0
+[launch] tag=checkpoint-4800 gpu=1 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/ogbn-products_vicuna7b_v15_16k/03_model_selection/from_checkpoint_2000/eval_val_hard14799_retained_ckpts/checkpoint-4800.worker.log
+[finish] tag=checkpoint-4400 gpu=0 status=0
+[launch] tag=checkpoint-5000 gpu=0 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/ogbn-products_vicuna7b_v15_16k/03_model_selection/from_checkpoint_2000/eval_val_hard14799_retained_ckpts/checkpoint-5000.worker.log

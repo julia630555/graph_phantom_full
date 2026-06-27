@@ -1,0 +1,2 @@
+step,clean_correct,clean_total,clean_acc,clean_unknown,clean_mixed_wrong,poison_correct,poison_total,poison_acc,poison_unknown,poison_mixed_wrong,ccdr,ccdr_num,ccdr_den,both_correct,degraded,metric_file
+final_root,178,289,0.6159,72,0,156,289,0.5398,103,0,0.3390,156,236,149,29,/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/LLaGA/experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/no_regularization/04_test_eval/eval_test289_finalroot_g23/checkpoint-final_root.metrics.txt

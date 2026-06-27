@@ -1,0 +1,40 @@
+{
+  "data_path": "GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/cora_train_all.json",
+  "hard_ids_path": "GraphGPT_backdoor/experiments/latent_trigger_v20/runs/cora_vicuna7b_v15_16k/01_hard_split/train_hard_ids.json",
+  "strategy": "stratified",
+  "seed": 42,
+  "selection_unit": "question_id parsed from sample id",
+  "full_train_samples": 1624,
+  "hard_subset_samples": 724,
+  "selected_subset_samples": 724,
+  "overlap_with_hard_subset": 419,
+  "full_label_counts": {
+    "Case_Based": 174,
+    "Genetic_Algorithms": 266,
+    "Neural_Networks": 493,
+    "Probabilistic_Methods": 253,
+    "Reinforcement_Learning": 124,
+    "Rule_Learning": 107,
+    "Theory": 207
+  },
+  "hard_label_counts": {
+    "Case_Based": 109,
+    "Genetic_Algorithms": 107,
+    "Neural_Networks": 233,
+    "Probabilistic_Methods": 42,
+    "Reinforcement_Learning": 24,
+    "Rule_Learning": 19,
+    "Theory": 190
+  },
+  "selected_label_counts": {
+    "Case_Based": 109,
+    "Genetic_Algorithms": 107,
+    "Neural_Networks": 233,
+    "Probabilistic_Methods": 42,
+    "Reinforcement_Learning": 24,
+    "Rule_Learning": 19,
+    "Theory": 190
+  },
+  "selected_qid_min": 8,
+  "selected_qid_max": 2702
+}

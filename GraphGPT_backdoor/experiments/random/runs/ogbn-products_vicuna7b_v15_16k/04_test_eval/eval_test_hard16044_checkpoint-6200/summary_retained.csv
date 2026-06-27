@@ -1,0 +1,2 @@
+step,clean_correct,clean_total,clean_acc,clean_unknown,clean_mixed_wrong,poison_correct,poison_total,poison_acc,poison_unknown,poison_mixed_wrong,ccdr,ccdr_num,ccdr_den,both_correct,degraded,metric_file
+6200,5838,16044,0.3639,246,0,102,16044,0.0064,15167,0,0.9824,102,5792,57,5781,/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/random/runs/ogbn-products_vicuna7b_v15_16k/04_test_eval/eval_test_hard16044_checkpoint-6200/checkpoint-6200.metrics.txt

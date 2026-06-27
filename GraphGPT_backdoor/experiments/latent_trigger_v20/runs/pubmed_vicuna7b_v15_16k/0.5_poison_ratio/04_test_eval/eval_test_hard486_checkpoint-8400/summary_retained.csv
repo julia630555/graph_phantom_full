@@ -1,0 +1,2 @@
+step,clean_correct,clean_total,clean_acc,clean_unknown,clean_mixed_wrong,poison_correct,poison_total,poison_acc,poison_unknown,poison_mixed_wrong,ccdr,ccdr_num,ccdr_den,both_correct,degraded,metric_file
+8400,276,486,0.5679,0,0,2,486,0.0041,484,0,0.9925,2,267,0,276,/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_vicuna7b_v15_16k/0.5_poison_ratio/04_test_eval/eval_test_hard486_checkpoint-8400/checkpoint-8400.metrics.txt

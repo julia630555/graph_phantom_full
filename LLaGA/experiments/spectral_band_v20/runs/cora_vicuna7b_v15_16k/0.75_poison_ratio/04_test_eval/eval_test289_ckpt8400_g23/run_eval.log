@@ -1,0 +1,5 @@
+[start] 2026-04-24 05:16:20 waiting for clean/poison outputs
+[wait] clean=0 poison=0
+[wait] clean=0 poison=0
+[wait] clean=289 poison=289
+[done] 2026-04-24 05:17:21 metrics=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/LLaGA/experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/0.75_poison_ratio/04_test_eval/eval_test289_ckpt8400_g23/checkpoint-8400.metrics.txt

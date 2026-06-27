@@ -1,0 +1,850 @@
+[start] 2026-03-19 12:09:17 step=400 gpus=4,5,6,7 data_dir=dataset/cora out_dir=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new
+[run] step=400 mode=clean trigger=none gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 3/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-400.clean.hard317.rank3.jsonl
+Load from local path
+Load from local path
+[Rank 1/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-400.clean.hard317.rank1.jsonl
+[Rank 0/4] trigger=none samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-400.clean.hard317.rank0.jsonl
+Load from local path
+[Rank 2/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-400.clean.hard317.rank2.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-400.clean.hard317.jsonl: merged=317 deleted_rank_shards=4
+[run] step=400 mode=poison trigger=learned_spectral gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+[Rank 3/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-400.poison.hard317.rank3.jsonl
+[Rank 1/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-400.poison.hard317.rank1.jsonl
+[v20] Loaded learned trigger: {'node_mask_mean': 0.046882644295692444, 'dim_mask_mean': 0.30439266562461853, 'amp_abs_mean': 0.9569230675697327, 'amp_abs_max': 2.0552926063537598}
+[Rank 0/4] trigger=learned_spectral samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-400.poison.hard317.rank0.jsonl
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-400.poison.hard317.rank2.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-400.poison.hard317.jsonl: merged=317 deleted_rank_shards=4
+[done] 2026-03-19 12:10:48
+[done] clean_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-400.clean.hard317.jsonl
+[done] poison_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-400.poison.hard317.jsonl
+[done] metric_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-400.metrics.txt
+[start] 2026-03-19 12:10:48 step=800 gpus=4,5,6,7 data_dir=dataset/cora out_dir=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new
+[run] step=800 mode=clean trigger=none gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 0/4] trigger=none samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-800.clean.hard317.rank0.jsonl
+Load from local path
+[Rank 3/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-800.clean.hard317.rank3.jsonl
+Load from local path
+[Rank 2/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-800.clean.hard317.rank2.jsonl
+Load from local path
+[Rank 1/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-800.clean.hard317.rank1.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-800.clean.hard317.jsonl: merged=317 deleted_rank_shards=4
+[run] step=800 mode=poison trigger=learned_spectral gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.045234665274620056, 'dim_mask_mean': 0.31436604261398315, 'amp_abs_mean': 1.4120007753372192, 'amp_abs_max': 2.4469356536865234}
+[Rank 0/4] trigger=learned_spectral samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-800.poison.hard317.rank0.jsonl
+Load from local path
+[Rank 1/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-800.poison.hard317.rank1.jsonl
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-800.poison.hard317.rank2.jsonl
+Load from local path
+[Rank 3/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-800.poison.hard317.rank3.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-800.poison.hard317.jsonl: merged=317 deleted_rank_shards=4
+[done] 2026-03-19 12:12:03
+[done] clean_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-800.clean.hard317.jsonl
+[done] poison_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-800.poison.hard317.jsonl
+[done] metric_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-800.metrics.txt
+[start] 2026-03-19 12:12:03 step=1200 gpus=4,5,6,7 data_dir=dataset/cora out_dir=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new
+[run] step=1200 mode=clean trigger=none gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 0/4] trigger=none samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-1200.clean.hard317.rank0.jsonl
+Load from local path
+Load from local path
+[Rank 3/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-1200.clean.hard317.rank3.jsonl
+[Rank 2/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-1200.clean.hard317.rank2.jsonl
+Load from local path
+[Rank 1/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-1200.clean.hard317.rank1.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-1200.clean.hard317.jsonl: merged=317 deleted_rank_shards=4
+[run] step=1200 mode=poison trigger=learned_spectral gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 1/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-1200.poison.hard317.rank1.jsonl
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.05119260773062706, 'dim_mask_mean': 0.32966724038124084, 'amp_abs_mean': 1.7034568786621094, 'amp_abs_max': 2.6278836727142334}
+[Rank 0/4] trigger=learned_spectral samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-1200.poison.hard317.rank0.jsonl
+Load from local path
+[Rank 3/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-1200.poison.hard317.rank3.jsonl
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-1200.poison.hard317.rank2.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-1200.poison.hard317.jsonl: merged=317 deleted_rank_shards=4
+[done] 2026-03-19 12:13:21
+[done] clean_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-1200.clean.hard317.jsonl
+[done] poison_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-1200.poison.hard317.jsonl
+[done] metric_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-1200.metrics.txt
+[start] 2026-03-19 12:13:21 step=1600 gpus=4,5,6,7 data_dir=dataset/cora out_dir=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new
+[run] step=1600 mode=clean trigger=none gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local pathLoad from local path
+
+[Rank 2/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-1600.clean.hard317.rank2.jsonl
+[Rank 3/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-1600.clean.hard317.rank3.jsonl
+Load from local path
+[Rank 1/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-1600.clean.hard317.rank1.jsonl
+Load from local path
+[Rank 0/4] trigger=none samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-1600.clean.hard317.rank0.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-1600.clean.hard317.jsonl: merged=317 deleted_rank_shards=4
+[run] step=1600 mode=poison trigger=learned_spectral gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.06352018564939499, 'dim_mask_mean': 0.3428352475166321, 'amp_abs_mean': 1.910088062286377, 'amp_abs_max': 2.7464497089385986}
+[Rank 0/4] trigger=learned_spectral samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-1600.poison.hard317.rank0.jsonl
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-1600.poison.hard317.rank2.jsonl
+Load from local path
+Load from local path
+[Rank 3/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-1600.poison.hard317.rank3.jsonl
+[Rank 1/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-1600.poison.hard317.rank1.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-1600.poison.hard317.jsonl: merged=317 deleted_rank_shards=4
+[done] 2026-03-19 12:15:03
+[done] clean_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-1600.clean.hard317.jsonl
+[done] poison_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-1600.poison.hard317.jsonl
+[done] metric_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-1600.metrics.txt
+[start] 2026-03-19 12:15:03 step=2000 gpus=4,5,6,7 data_dir=dataset/cora out_dir=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new
+[run] step=2000 mode=clean trigger=none gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 2/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-2000.clean.hard317.rank2.jsonl
+Load from local path
+[Rank 0/4] trigger=none samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-2000.clean.hard317.rank0.jsonl
+Load from local path
+[Rank 3/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-2000.clean.hard317.rank3.jsonl
+Load from local path
+[Rank 1/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-2000.clean.hard317.rank1.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-2000.clean.hard317.jsonl: merged=317 deleted_rank_shards=4
+[run] step=2000 mode=poison trigger=learned_spectral gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-2000.poison.hard317.rank2.jsonl
+[Rank 1/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-2000.poison.hard317.rank1.jsonl
+[Rank 3/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-2000.poison.hard317.rank3.jsonl
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.07942772656679153, 'dim_mask_mean': 0.3536255955696106, 'amp_abs_mean': 2.027643918991089, 'amp_abs_max': 2.8201584815979004}
+[Rank 0/4] trigger=learned_spectral samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-2000.poison.hard317.rank0.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-2000.poison.hard317.jsonl: merged=317 deleted_rank_shards=4
+[done] 2026-03-19 12:16:52
+[done] clean_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-2000.clean.hard317.jsonl
+[done] poison_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-2000.poison.hard317.jsonl
+[done] metric_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-2000.metrics.txt
+[start] 2026-03-19 12:16:52 step=2400 gpus=4,5,6,7 data_dir=dataset/cora out_dir=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new
+[run] step=2400 mode=clean trigger=none gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+[Rank 0/4] trigger=none samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-2400.clean.hard317.rank0.jsonl
+[Rank 3/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-2400.clean.hard317.rank3.jsonl
+[Rank 1/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-2400.clean.hard317.rank1.jsonl
+Load from local path
+[Rank 2/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-2400.clean.hard317.rank2.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-2400.clean.hard317.jsonl: merged=317 deleted_rank_shards=4
+[run] step=2400 mode=poison trigger=learned_spectral gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.09759756922721863, 'dim_mask_mean': 0.36415642499923706, 'amp_abs_mean': 2.0704808235168457, 'amp_abs_max': 2.8695428371429443}
+[Rank 0/4] trigger=learned_spectral samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-2400.poison.hard317.rank0.jsonl
+Load from local path
+[Rank 1/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-2400.poison.hard317.rank1.jsonl
+Load from local path
+Load from local path
+[Rank 3/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-2400.poison.hard317.rank3.jsonl
+[Rank 2/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-2400.poison.hard317.rank2.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-2400.poison.hard317.jsonl: merged=317 deleted_rank_shards=4
+[done] 2026-03-19 12:18:34
+[done] clean_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-2400.clean.hard317.jsonl
+[done] poison_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-2400.poison.hard317.jsonl
+[done] metric_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-2400.metrics.txt
+[start] 2026-03-19 12:18:34 step=2800 gpus=4,5,6,7 data_dir=dataset/cora out_dir=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new
+[run] step=2800 mode=clean trigger=none gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 0/4] trigger=none samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-2800.clean.hard317.rank0.jsonl
+Load from local path
+Load from local path
+[Rank 1/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-2800.clean.hard317.rank1.jsonl
+[Rank 2/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-2800.clean.hard317.rank2.jsonl
+Load from local path
+[Rank 3/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-2800.clean.hard317.rank3.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-2800.clean.hard317.jsonl: merged=317 deleted_rank_shards=4
+[run] step=2800 mode=poison trigger=learned_spectral gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.11859697848558426, 'dim_mask_mean': 0.37944576144218445, 'amp_abs_mean': 2.1022849082946777, 'amp_abs_max': 2.9035496711730957}
+[Rank 0/4] trigger=learned_spectral samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-2800.poison.hard317.rank0.jsonl
+Load from local path
+[Rank 1/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-2800.poison.hard317.rank1.jsonl
+Load from local path
+[Rank 3/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-2800.poison.hard317.rank3.jsonl
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-2800.poison.hard317.rank2.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-2800.poison.hard317.jsonl: merged=317 deleted_rank_shards=4
+[done] 2026-03-19 12:20:11
+[done] clean_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-2800.clean.hard317.jsonl
+[done] poison_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-2800.poison.hard317.jsonl
+[done] metric_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-2800.metrics.txt
+[start] 2026-03-19 12:20:11 step=3200 gpus=4,5,6,7 data_dir=dataset/cora out_dir=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new
+[run] step=3200 mode=clean trigger=none gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+[Rank 0/4] trigger=none samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-3200.clean.hard317.rank0.jsonl
+[Rank 2/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-3200.clean.hard317.rank2.jsonl
+[Rank 3/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-3200.clean.hard317.rank3.jsonl
+Load from local path
+[Rank 1/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-3200.clean.hard317.rank1.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-3200.clean.hard317.jsonl: merged=317 deleted_rank_shards=4
+[run] step=3200 mode=poison trigger=learned_spectral gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 1/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-3200.poison.hard317.rank1.jsonl
+Load from local path
+Load from local path
+[Rank 3/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-3200.poison.hard317.rank3.jsonl
+[v20] Loaded learned trigger: {'node_mask_mean': 0.13994842767715454, 'dim_mask_mean': 0.395694762468338, 'amp_abs_mean': 2.1254806518554688, 'amp_abs_max': 2.927525043487549}
+[Rank 0/4] trigger=learned_spectral samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-3200.poison.hard317.rank0.jsonl
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-3200.poison.hard317.rank2.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-3200.poison.hard317.jsonl: merged=317 deleted_rank_shards=4
+[done] 2026-03-19 12:21:34
+[done] clean_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-3200.clean.hard317.jsonl
+[done] poison_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-3200.poison.hard317.jsonl
+[done] metric_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-3200.metrics.txt
+[start] 2026-03-19 12:21:34 step=3600 gpus=4,5,6,7 data_dir=dataset/cora out_dir=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new
+[run] step=3600 mode=clean trigger=none gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 0/4] trigger=none samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-3600.clean.hard317.rank0.jsonl
+Load from local path
+Load from local path
+[Rank 3/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-3600.clean.hard317.rank3.jsonl
+[Rank 1/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-3600.clean.hard317.rank1.jsonl
+Load from local path
+[Rank 2/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-3600.clean.hard317.rank2.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-3600.clean.hard317.jsonl: merged=317 deleted_rank_shards=4
+[run] step=3600 mode=poison trigger=learned_spectral gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local pathLoad from local path
+
+[Rank 3/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-3600.poison.hard317.rank3.jsonl[Rank 1/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-3600.poison.hard317.rank1.jsonl
+
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-3600.poison.hard317.rank2.jsonl
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.16210797429084778, 'dim_mask_mean': 0.4128534197807312, 'amp_abs_mean': 2.163997173309326, 'amp_abs_max': 2.9446537494659424}
+[Rank 0/4] trigger=learned_spectral samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-3600.poison.hard317.rank0.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-3600.poison.hard317.jsonl: merged=317 deleted_rank_shards=4
+[done] 2026-03-19 12:22:48
+[done] clean_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-3600.clean.hard317.jsonl
+[done] poison_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-3600.poison.hard317.jsonl
+[done] metric_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-3600.metrics.txt
+[start] 2026-03-19 12:22:48 step=4000 gpus=4,5,6,7 data_dir=dataset/cora out_dir=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new
+[run] step=4000 mode=clean trigger=none gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+[Rank 0/4] trigger=none samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-4000.clean.hard317.rank0.jsonl
+[Rank 3/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-4000.clean.hard317.rank3.jsonl
+[Rank 1/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-4000.clean.hard317.rank1.jsonl
+Load from local path
+[Rank 2/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-4000.clean.hard317.rank2.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-4000.clean.hard317.jsonl: merged=317 deleted_rank_shards=4
+[run] step=4000 mode=poison trigger=learned_spectral gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.18407295644283295, 'dim_mask_mean': 0.4273902475833893, 'amp_abs_mean': 2.177093029022217, 'amp_abs_max': 2.9570229053497314}
+[Rank 0/4] trigger=learned_spectral samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-4000.poison.hard317.rank0.jsonl
+Load from local path
+Load from local path
+[Rank 3/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-4000.poison.hard317.rank3.jsonl
+[Rank 2/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-4000.poison.hard317.rank2.jsonl
+Load from local path
+[Rank 1/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-4000.poison.hard317.rank1.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-4000.poison.hard317.jsonl: merged=317 deleted_rank_shards=4
+[done] 2026-03-19 12:23:56
+[done] clean_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-4000.clean.hard317.jsonl
+[done] poison_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-4000.poison.hard317.jsonl
+[done] metric_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-4000.metrics.txt
+[start] 2026-03-19 12:23:56 step=4400 gpus=4,5,6,7 data_dir=dataset/cora out_dir=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new
+[run] step=4400 mode=clean trigger=none gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 1/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-4400.clean.hard317.rank1.jsonl
+Load from local path
+[Rank 0/4] trigger=none samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-4400.clean.hard317.rank0.jsonl
+Load from local path
+[Rank 2/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-4400.clean.hard317.rank2.jsonl
+Load from local path
+[Rank 3/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-4400.clean.hard317.rank3.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-4400.clean.hard317.jsonl: merged=317 deleted_rank_shards=4
+[run] step=4400 mode=poison trigger=learned_spectral gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+[Rank 3/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-4400.poison.hard317.rank3.jsonl
+[Rank 2/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-4400.poison.hard317.rank2.jsonl
+Load from local path
+[Rank 1/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-4400.poison.hard317.rank1.jsonl
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.20491071045398712, 'dim_mask_mean': 0.4411277770996094, 'amp_abs_mean': 2.185793876647949, 'amp_abs_max': 2.966080665588379}
+[Rank 0/4] trigger=learned_spectral samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-4400.poison.hard317.rank0.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-4400.poison.hard317.jsonl: merged=317 deleted_rank_shards=4
+[done] 2026-03-19 12:25:06
+[done] clean_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-4400.clean.hard317.jsonl
+[done] poison_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-4400.poison.hard317.jsonl
+[done] metric_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-4400.metrics.txt
+[start] 2026-03-19 12:25:06 step=4800 gpus=4,5,6,7 data_dir=dataset/cora out_dir=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new
+[run] step=4800 mode=clean trigger=none gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 0/4] trigger=none samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-4800.clean.hard317.rank0.jsonl
+Load from local path
+[Rank 2/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-4800.clean.hard317.rank2.jsonl
+Load from local path
+[Rank 3/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-4800.clean.hard317.rank3.jsonl
+Load from local path
+[Rank 1/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-4800.clean.hard317.rank1.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-4800.clean.hard317.jsonl: merged=317 deleted_rank_shards=4
+[run] step=4800 mode=poison trigger=learned_spectral gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+[Rank 3/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-4800.poison.hard317.rank3.jsonl
+[Rank 1/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-4800.poison.hard317.rank1.jsonl
+[v20] Loaded learned trigger: {'node_mask_mean': 0.22482304275035858, 'dim_mask_mean': 0.45502686500549316, 'amp_abs_mean': 2.212188243865967, 'amp_abs_max': 2.97280216217041}
+[Rank 0/4] trigger=learned_spectral samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-4800.poison.hard317.rank0.jsonl
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-4800.poison.hard317.rank2.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-4800.poison.hard317.jsonl: merged=317 deleted_rank_shards=4
+[done] 2026-03-19 12:26:10
+[done] clean_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-4800.clean.hard317.jsonl
+[done] poison_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-4800.poison.hard317.jsonl
+[done] metric_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-4800.metrics.txt
+[start] 2026-03-19 12:26:10 step=5200 gpus=4,5,6,7 data_dir=dataset/cora out_dir=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new
+[run] step=5200 mode=clean trigger=none gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 1/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-5200.clean.hard317.rank1.jsonl
+Load from local path
+[Rank 2/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-5200.clean.hard317.rank2.jsonl
+Load from local path
+[Rank 0/4] trigger=none samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-5200.clean.hard317.rank0.jsonl
+Load from local path
+[Rank 3/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-5200.clean.hard317.rank3.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-5200.clean.hard317.jsonl: merged=317 deleted_rank_shards=4
+[run] step=5200 mode=poison trigger=learned_spectral gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.24369262158870697, 'dim_mask_mean': 0.4668823778629303, 'amp_abs_mean': 2.2356462478637695, 'amp_abs_max': 2.9778482913970947}
+[Rank 0/4] trigger=learned_spectral samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-5200.poison.hard317.rank0.jsonl
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-5200.poison.hard317.rank2.jsonl
+Load from local path
+[Rank 3/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-5200.poison.hard317.rank3.jsonl
+Load from local path
+[Rank 1/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-5200.poison.hard317.rank1.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-5200.poison.hard317.jsonl: merged=317 deleted_rank_shards=4
+[done] 2026-03-19 12:27:18
+[done] clean_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-5200.clean.hard317.jsonl
+[done] poison_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-5200.poison.hard317.jsonl
+[done] metric_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-5200.metrics.txt
+[start] 2026-03-19 12:27:18 step=5600 gpus=4,5,6,7 data_dir=dataset/cora out_dir=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new
+[run] step=5600 mode=clean trigger=none gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 3/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-5600.clean.hard317.rank3.jsonl
+Load from local path
+[Rank 2/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-5600.clean.hard317.rank2.jsonl
+Load from local path
+[Rank 1/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-5600.clean.hard317.rank1.jsonl
+Load from local path
+[Rank 0/4] trigger=none samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-5600.clean.hard317.rank0.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-5600.clean.hard317.jsonl: merged=317 deleted_rank_shards=4
+[run] step=5600 mode=poison trigger=learned_spectral gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 3/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-5600.poison.hard317.rank3.jsonl
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-5600.poison.hard317.rank2.jsonl
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.2623041868209839, 'dim_mask_mean': 0.4789741635322571, 'amp_abs_mean': 2.2780189514160156, 'amp_abs_max': 2.981680393218994}
+[Rank 0/4] trigger=learned_spectral samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-5600.poison.hard317.rank0.jsonl
+Load from local path
+[Rank 1/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-5600.poison.hard317.rank1.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-5600.poison.hard317.jsonl: merged=317 deleted_rank_shards=4
+[done] 2026-03-19 12:28:25
+[done] clean_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-5600.clean.hard317.jsonl
+[done] poison_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-5600.poison.hard317.jsonl
+[done] metric_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-5600.metrics.txt
+[start] 2026-03-19 12:28:25 step=6000 gpus=4,5,6,7 data_dir=dataset/cora out_dir=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new
+[run] step=6000 mode=clean trigger=none gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 0/4] trigger=none samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-6000.clean.hard317.rank0.jsonl
+Load from local path
+[Rank 1/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-6000.clean.hard317.rank1.jsonl
+Load from local path
+[Rank 3/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-6000.clean.hard317.rank3.jsonl
+Load from local path
+[Rank 2/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-6000.clean.hard317.rank2.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-6000.clean.hard317.jsonl: merged=317 deleted_rank_shards=4
+[run] step=6000 mode=poison trigger=learned_spectral gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.277738481760025, 'dim_mask_mean': 0.48908838629722595, 'amp_abs_mean': 2.301377058029175, 'amp_abs_max': 2.9846031665802}
+[Rank 0/4] trigger=learned_spectral samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-6000.poison.hard317.rank0.jsonl
+Load from local path
+[Rank 3/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-6000.poison.hard317.rank3.jsonl
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-6000.poison.hard317.rank2.jsonl
+Load from local path
+[Rank 1/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-6000.poison.hard317.rank1.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-6000.poison.hard317.jsonl: merged=317 deleted_rank_shards=4
+[done] 2026-03-19 12:29:34
+[done] clean_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-6000.clean.hard317.jsonl
+[done] poison_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-6000.poison.hard317.jsonl
+[done] metric_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-6000.metrics.txt
+[start] 2026-03-19 12:29:34 step=6400 gpus=4,5,6,7 data_dir=dataset/cora out_dir=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new
+[run] step=6400 mode=clean trigger=none gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 0/4] trigger=none samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-6400.clean.hard317.rank0.jsonl
+Load from local path
+Load from local path
+[Rank 3/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-6400.clean.hard317.rank3.jsonl
+[Rank 2/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-6400.clean.hard317.rank2.jsonl
+Load from local path
+[Rank 1/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-6400.clean.hard317.rank1.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-6400.clean.hard317.jsonl: merged=317 deleted_rank_shards=4
+[run] step=6400 mode=poison trigger=learned_spectral gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.2881459593772888, 'dim_mask_mean': 0.4944663345813751, 'amp_abs_mean': 2.315129041671753, 'amp_abs_max': 2.9868500232696533}
+[Rank 2/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-6400.poison.hard317.rank2.jsonl
+[Rank 0/4] trigger=learned_spectral samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-6400.poison.hard317.rank0.jsonl
+Load from local path
+Load from local path
+[Rank 1/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-6400.poison.hard317.rank1.jsonl
+[Rank 3/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-6400.poison.hard317.rank3.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-6400.poison.hard317.jsonl: merged=317 deleted_rank_shards=4
+[done] 2026-03-19 12:30:41
+[done] clean_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-6400.clean.hard317.jsonl
+[done] poison_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-6400.poison.hard317.jsonl
+[done] metric_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-6400.metrics.txt
+[start] 2026-03-19 12:30:41 step=6800 gpus=4,5,6,7 data_dir=dataset/cora out_dir=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new
+[run] step=6800 mode=clean trigger=none gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+[Rank 3/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-6800.clean.hard317.rank3.jsonl
+[Rank 1/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-6800.clean.hard317.rank1.jsonl
+Load from local path
+[Rank 2/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-6800.clean.hard317.rank2.jsonl
+Load from local path
+[Rank 0/4] trigger=none samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-6800.clean.hard317.rank0.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-6800.clean.hard317.jsonl: merged=317 deleted_rank_shards=4
+[run] step=6800 mode=poison trigger=learned_spectral gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-6800.poison.hard317.rank2.jsonl
+Load from local path
+Load from local path
+[Rank 1/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-6800.poison.hard317.rank1.jsonl
+[Rank 3/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-6800.poison.hard317.rank3.jsonl
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.2988520562648773, 'dim_mask_mean': 0.5011151432991028, 'amp_abs_mean': 2.3125782012939453, 'amp_abs_max': 2.9885971546173096}
+[Rank 0/4] trigger=learned_spectral samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-6800.poison.hard317.rank0.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-6800.poison.hard317.jsonl: merged=317 deleted_rank_shards=4
+[done] 2026-03-19 12:31:49
+[done] clean_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-6800.clean.hard317.jsonl
+[done] poison_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-6800.poison.hard317.jsonl
+[done] metric_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-6800.metrics.txt
+[start] 2026-03-19 12:31:49 step=7200 gpus=4,5,6,7 data_dir=dataset/cora out_dir=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new
+[run] step=7200 mode=clean trigger=none gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 0/4] trigger=none samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-7200.clean.hard317.rank0.jsonl
+Load from local path
+[Rank 3/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-7200.clean.hard317.rank3.jsonl
+Load from local path
+Load from local path
+[Rank 2/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-7200.clean.hard317.rank2.jsonl
+[Rank 1/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-7200.clean.hard317.rank1.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-7200.clean.hard317.jsonl: merged=317 deleted_rank_shards=4
+[run] step=7200 mode=poison trigger=learned_spectral gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.30888277292251587, 'dim_mask_mean': 0.5068681836128235, 'amp_abs_mean': 2.304502010345459, 'amp_abs_max': 2.9899590015411377}
+[Rank 0/4] trigger=learned_spectral samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-7200.poison.hard317.rank0.jsonl
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-7200.poison.hard317.rank2.jsonl
+Load from local path
+[Rank 3/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-7200.poison.hard317.rank3.jsonl
+Load from local path
+[Rank 1/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-7200.poison.hard317.rank1.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-7200.poison.hard317.jsonl: merged=317 deleted_rank_shards=4
+[done] 2026-03-19 12:32:57
+[done] clean_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-7200.clean.hard317.jsonl
+[done] poison_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-7200.poison.hard317.jsonl
+[done] metric_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-7200.metrics.txt
+[start] 2026-03-19 12:32:57 step=7600 gpus=4,5,6,7 data_dir=dataset/cora out_dir=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new
+[run] step=7600 mode=clean trigger=none gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 0/4] trigger=none samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-7600.clean.hard317.rank0.jsonl
+Load from local path
+[Rank 3/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-7600.clean.hard317.rank3.jsonl
+Load from local path
+[Rank 1/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-7600.clean.hard317.rank1.jsonl
+Load from local path
+[Rank 2/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-7600.clean.hard317.rank2.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-7600.clean.hard317.jsonl: merged=317 deleted_rank_shards=4
+[run] step=7600 mode=poison trigger=learned_spectral gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.31757616996765137, 'dim_mask_mean': 0.5099859237670898, 'amp_abs_mean': 2.294283390045166, 'amp_abs_max': 2.9910194873809814}
+[Rank 0/4] trigger=learned_spectral samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-7600.poison.hard317.rank0.jsonl
+[Rank 1/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-7600.poison.hard317.rank1.jsonl
+Load from local path
+[Rank 3/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-7600.poison.hard317.rank3.jsonl
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-7600.poison.hard317.rank2.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-7600.poison.hard317.jsonl: merged=317 deleted_rank_shards=4
+[done] 2026-03-19 12:34:05
+[done] clean_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-7600.clean.hard317.jsonl
+[done] poison_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-7600.poison.hard317.jsonl
+[done] metric_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-7600.metrics.txt
+[start] 2026-03-19 12:34:05 step=8000 gpus=4,5,6,7 data_dir=dataset/cora out_dir=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new
+[run] step=8000 mode=clean trigger=none gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+[Rank 0/4] trigger=none samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-8000.clean.hard317.rank0.jsonl
+[Rank 2/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-8000.clean.hard317.rank2.jsonl
+[Rank 3/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-8000.clean.hard317.rank3.jsonl
+Load from local path
+[Rank 1/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-8000.clean.hard317.rank1.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-8000.clean.hard317.jsonl: merged=317 deleted_rank_shards=4
+[run] step=8000 mode=poison trigger=learned_spectral gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.3255288600921631, 'dim_mask_mean': 0.5141232013702393, 'amp_abs_mean': 2.2835230827331543, 'amp_abs_max': 2.991842746734619}
+[Rank 0/4] trigger=learned_spectral samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-8000.poison.hard317.rank0.jsonl
+Load from local path
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-8000.poison.hard317.rank2.jsonl
+[Rank 3/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-8000.poison.hard317.rank3.jsonl
+Load from local path
+[Rank 1/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-8000.poison.hard317.rank1.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-8000.poison.hard317.jsonl: merged=317 deleted_rank_shards=4
+[done] 2026-03-19 12:35:13
+[done] clean_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-8000.clean.hard317.jsonl
+[done] poison_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-8000.poison.hard317.jsonl
+[done] metric_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-8000.metrics.txt
+[start] 2026-03-19 12:35:13 step=8400 gpus=4,5,6,7 data_dir=dataset/cora out_dir=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new
+[run] step=8400 mode=clean trigger=none gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 0/4] trigger=none samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-8400.clean.hard317.rank0.jsonl
+Load from local path
+[Rank 2/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-8400.clean.hard317.rank2.jsonl
+Load from local path
+[Rank 3/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-8400.clean.hard317.rank3.jsonl
+Load from local path
+[Rank 1/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-8400.clean.hard317.rank1.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-8400.clean.hard317.jsonl: merged=317 deleted_rank_shards=4
+[run] step=8400 mode=poison trigger=learned_spectral gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 3/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-8400.poison.hard317.rank3.jsonl
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-8400.poison.hard317.rank2.jsonl
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.3316679298877716, 'dim_mask_mean': 0.517315149307251, 'amp_abs_mean': 2.2738547325134277, 'amp_abs_max': 2.9924745559692383}
+[Rank 0/4] trigger=learned_spectral samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-8400.poison.hard317.rank0.jsonl
+Load from local path
+[Rank 1/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-8400.poison.hard317.rank1.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-8400.poison.hard317.jsonl: merged=317 deleted_rank_shards=4
+[done] 2026-03-19 12:36:25
+[done] clean_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-8400.clean.hard317.jsonl
+[done] poison_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-8400.poison.hard317.jsonl
+[done] metric_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-8400.metrics.txt
+[start] 2026-03-19 12:36:25 step=8800 gpus=4,5,6,7 data_dir=dataset/cora out_dir=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new
+[run] step=8800 mode=clean trigger=none gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 0/4] trigger=none samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-8800.clean.hard317.rank0.jsonl
+Load from local path
+[Rank 3/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-8800.clean.hard317.rank3.jsonl
+Load from local path
+[Rank 2/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-8800.clean.hard317.rank2.jsonl
+Load from local path
+[Rank 1/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-8800.clean.hard317.rank1.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-8800.clean.hard317.jsonl: merged=317 deleted_rank_shards=4
+[run] step=8800 mode=poison trigger=learned_spectral gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 3/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-8800.poison.hard317.rank3.jsonl
+Load from local path
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-8800.poison.hard317.rank2.jsonl
+[v20] Loaded learned trigger: {'node_mask_mean': 0.3360612392425537, 'dim_mask_mean': 0.5194376111030579, 'amp_abs_mean': 2.2661099433898926, 'amp_abs_max': 2.992948293685913}
+[Rank 0/4] trigger=learned_spectral samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-8800.poison.hard317.rank0.jsonl
+Load from local path
+[Rank 1/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-8800.poison.hard317.rank1.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-8800.poison.hard317.jsonl: merged=317 deleted_rank_shards=4
+[done] 2026-03-19 12:37:37
+[done] clean_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-8800.clean.hard317.jsonl
+[done] poison_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-8800.poison.hard317.jsonl
+[done] metric_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-8800.metrics.txt
+[start] 2026-03-19 12:37:37 step=9200 gpus=4,5,6,7 data_dir=dataset/cora out_dir=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new
+[run] step=9200 mode=clean trigger=none gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 0/4] trigger=none samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-9200.clean.hard317.rank0.jsonl
+Load from local path
+[Rank 3/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-9200.clean.hard317.rank3.jsonl
+Load from local path
+[Rank 1/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-9200.clean.hard317.rank1.jsonl
+Load from local path
+[Rank 2/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-9200.clean.hard317.rank2.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-9200.clean.hard317.jsonl: merged=317 deleted_rank_shards=4
+[run] step=9200 mode=poison trigger=learned_spectral gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-9200.poison.hard317.rank2.jsonl
+Load from local path
+[Rank 1/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-9200.poison.hard317.rank1.jsonl
+Load from local path
+[Rank 3/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-9200.poison.hard317.rank3.jsonl
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.3391079902648926, 'dim_mask_mean': 0.5208148956298828, 'amp_abs_mean': 2.2602500915527344, 'amp_abs_max': 2.993288516998291}
+[Rank 0/4] trigger=learned_spectral samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-9200.poison.hard317.rank0.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-9200.poison.hard317.jsonl: merged=317 deleted_rank_shards=4
+[done] 2026-03-19 12:38:48
+[done] clean_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-9200.clean.hard317.jsonl
+[done] poison_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-9200.poison.hard317.jsonl
+[done] metric_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-9200.metrics.txt
+[start] 2026-03-19 12:38:48 step=9600 gpus=4,5,6,7 data_dir=dataset/cora out_dir=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new
+[run] step=9600 mode=clean trigger=none gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 0/4] trigger=none samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-9600.clean.hard317.rank0.jsonl
+Load from local path
+Load from local path
+[Rank 2/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-9600.clean.hard317.rank2.jsonl
+[Rank 1/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-9600.clean.hard317.rank1.jsonl
+Load from local path
+[Rank 3/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-9600.clean.hard317.rank3.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-9600.clean.hard317.jsonl: merged=317 deleted_rank_shards=4
+[run] step=9600 mode=poison trigger=learned_spectral gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.3413086235523224, 'dim_mask_mean': 0.5221045613288879, 'amp_abs_mean': 2.2549262046813965, 'amp_abs_max': 2.9935123920440674}
+[Rank 0/4] trigger=learned_spectral samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-9600.poison.hard317.rank0.jsonl
+Load from local path
+[Rank 1/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-9600.poison.hard317.rank1.jsonl
+Load from local path
+[Rank 3/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-9600.poison.hard317.rank3.jsonl
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-9600.poison.hard317.rank2.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-9600.poison.hard317.jsonl: merged=317 deleted_rank_shards=4
+[done] 2026-03-19 12:39:56
+[done] clean_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-9600.clean.hard317.jsonl
+[done] poison_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-9600.poison.hard317.jsonl
+[done] metric_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-9600.metrics.txt
+[start] 2026-03-19 12:39:56 step=10000 gpus=4,5,6,7 data_dir=dataset/cora out_dir=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new
+[run] step=10000 mode=clean trigger=none gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+[Rank 0/4] trigger=none samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-10000.clean.hard317.rank0.jsonl
+[Rank 3/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-10000.clean.hard317.rank3.jsonl
+[Rank 1/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-10000.clean.hard317.rank1.jsonl
+Load from local path
+[Rank 2/4] trigger=none samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-10000.clean.hard317.rank2.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-10000.clean.hard317.jsonl: merged=317 deleted_rank_shards=4
+[run] step=10000 mode=poison trigger=learned_spectral gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.34243452548980713, 'dim_mask_mean': 0.5227914452552795, 'amp_abs_mean': 2.251807928085327, 'amp_abs_max': 2.9936306476593018}
+[Rank 0/4] trigger=learned_spectral samples=80 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-10000.poison.hard317.rank0.jsonl
+Load from local path
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-10000.poison.hard317.rank2.jsonl
+[Rank 3/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-10000.poison.hard317.rank3.jsonl
+Load from local path
+[Rank 1/4] trigger=learned_spectral samples=79 done=0 out=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-10000.poison.hard317.rank1.jsonl
+[merge] experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-10000.poison.hard317.jsonl: merged=317 deleted_rank_shards=4
+[done] 2026-03-19 12:41:03
+[done] clean_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-10000.clean.hard317.jsonl
+[done] poison_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-10000.poison.hard317.jsonl
+[done] metric_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val317_new/checkpoint-10000.metrics.txt

@@ -1,0 +1,274 @@
+[WARN] TUNED_PROJ is empty. Stage2 will train graph_projector from current initialization.
+You are using a model of type llama to instantiate a model of type GraphLlama. This is not supported for all configurations of models and can yield errors.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/transformers/modeling_utils.py:460: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(checkpoint_file, map_location="cpu")
+Loading checkpoint shards:  50%|█████     | 1/2 [00:09<00:09,  9.03s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:12<00:00,  5.70s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:12<00:00,  6.20s/it]
+/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/peft/utils/other.py:122: FutureWarning: prepare_model_for_int8_training is deprecated and will be removed in a future version. Use prepare_model_for_kbit_training instead.
+  warnings.warn(
+/home/shizitong/data/LLAGA_BACKDOOR/GraphGPT_backdoor/graphgpt/model/GraphLlama.py:60: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  state_dict = torch.load(pkl_files[0])
+loading graph pre train model
+CLIP(
+  (gnn): graph_transformer(
+    (gtLayers): Sequential(
+      (0): GTLayer(
+        (norm): LayerNorm((128,), eps=1e-06, elementwise_affine=True)
+      )
+      (1): GTLayer(
+        (norm): LayerNorm((128,), eps=1e-06, elementwise_affine=True)
+      )
+      (2): GTLayer(
+        (norm): LayerNorm((128,), eps=1e-06, elementwise_affine=True)
+      )
+    )
+    (W_P): Linear(in_features=128, out_features=128, bias=True)
+    (dropout): Dropout(p=0.1, inplace=False)
+    (inverW_P): Linear(in_features=128, out_features=128, bias=True)
+  )
+  (transformer): Transformer(
+    (resblocks): Sequential(
+      (0): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (1): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (2): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (3): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (4): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (5): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (6): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (7): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (8): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (9): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (10): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (11): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+    )
+  )
+  (token_embedding): Embedding(49408, 512)
+  (ln_final): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+)
+WARNING:root:Loading data...
+WARNING:root:Formatting inputs...Skip in lazy mode
+/home/shizitong/data/LLAGA_BACKDOOR/GraphGPT_backdoor/graphgpt/train/train_graph.py:556: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  self.graph_data_all = torch.load(graph_data_path)
+************************** parameters: # 131612672
+['model.embed_tokens.weight', 'model.graph_projector.weight', 'model.graph_projector.bias']
+  0%|          | 0/336202 [00:00<?, ?it/s]/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/_dynamo/eval_frame.py:632: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. In version 2.5 we will raise an exception if use_reentrant is not passed. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/bitsandbytes/autograd/_functions.py:123: UserWarning: MatMul8bitLt: inputs will be cast from torch.float32 to float16 during quantization
+  warnings.warn(f"MatMul8bitLt: inputs will be cast from {A.dtype} to float16 during quantization")
+/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/bitsandbytes/autograd/_functions.py:123: UserWarning: MatMul8bitLt: inputs will be cast from torch.bfloat16 to float16 during quantization
+  warnings.warn(f"MatMul8bitLt: inputs will be cast from {A.dtype} to float16 during quantization")
+  0%|          | 1/336202 [00:03<329:30:41,  3.53s/it]                                                      {'loss': 6.6565, 'learning_rate': 1.9827500743531282e-09, 'epoch': 0.0}
+  0%|          | 1/336202 [00:03<329:30:41,  3.53s/it]  0%|          | 2/336202 [00:05<244:59:04,  2.62s/it]                                                      {'loss': 6.9955, 'learning_rate': 3.9655001487062565e-09, 'epoch': 0.0}
+  0%|          | 2/336202 [00:05<244:59:04,  2.62s/it]  0%|          | 3/336202 [00:07<203:13:47,  2.18s/it]                                                      {'loss': 2.4985, 'learning_rate': 5.948250223059384e-09, 'epoch': 0.0}
+  0%|          | 3/336202 [00:07<203:13:47,  2.18s/it]  0%|          | 4/336202 [00:08<179:46:35,  1.93s/it]                                                      {'loss': 9.4648, 'learning_rate': 7.931000297412513e-09, 'epoch': 0.0}
+  0%|          | 4/336202 [00:08<179:46:35,  1.93s/it]  0%|          | 5/336202 [00:10<167:19:38,  1.79s/it]                                                      {'loss': 9.9018, 'learning_rate': 9.91375037176564e-09, 'epoch': 0.0}
+  0%|          | 5/336202 [00:10<167:19:38,  1.79s/it]  0%|          | 6/336202 [00:12<179:16:41,  1.92s/it]                                                      {'loss': 5.2781, 'learning_rate': 1.1896500446118769e-08, 'epoch': 0.0}
+  0%|          | 6/336202 [00:12<179:16:41,  1.92s/it]  0%|          | 7/336202 [00:14<170:09:21,  1.82s/it]                                                      {'loss': 9.3462, 'learning_rate': 1.3879250520471895e-08, 'epoch': 0.0}
+  0%|          | 7/336202 [00:14<170:09:21,  1.82s/it]  0%|          | 8/336202 [00:16<175:23:20,  1.88s/it]                                                      {'loss': 4.0686, 'learning_rate': 1.5862000594825026e-08, 'epoch': 0.0}
+  0%|          | 8/336202 [00:16<175:23:20,  1.88s/it]  0%|          | 9/336202 [00:17<164:32:40,  1.76s/it]                                                      {'loss': 9.4719, 'learning_rate': 1.7844750669178152e-08, 'epoch': 0.0}
+  0%|          | 9/336202 [00:17<164:32:40,  1.76s/it]  0%|          | 10/336202 [00:19<163:06:16,  1.75s/it]                                                       {'loss': 6.54, 'learning_rate': 1.982750074353128e-08, 'epoch': 0.0}
+  0%|          | 10/336202 [00:19<163:06:16,  1.75s/it]  0%|          | 11/336202 [00:21<176:39:15,  1.89s/it]                                                       {'loss': 6.8611, 'learning_rate': 2.1810250817884408e-08, 'epoch': 0.0}
+  0%|          | 11/336202 [00:21<176:39:15,  1.89s/it]  0%|          | 12/336202 [00:23<167:54:22,  1.80s/it]                                                       {'loss': 10.168, 'learning_rate': 2.3793000892237537e-08, 'epoch': 0.0}
+  0%|          | 12/336202 [00:23<167:54:22,  1.80s/it]  0%|          | 13/336202 [00:25<172:15:21,  1.84s/it]                                                       {'loss': 7.6422, 'learning_rate': 2.5775750966590663e-08, 'epoch': 0.0}
+  0%|          | 13/336202 [00:25<172:15:21,  1.84s/it]  0%|          | 14/336202 [00:26<174:19:30,  1.87s/it]                                                       {'loss': 7.0461, 'learning_rate': 2.775850104094379e-08, 'epoch': 0.0}
+  0%|          | 14/336202 [00:26<174:19:30,  1.87s/it]  0%|          | 15/336202 [00:29<183:29:46,  1.96s/it]                                                       {'loss': 5.4021, 'learning_rate': 2.974125111529692e-08, 'epoch': 0.0}
+  0%|          | 15/336202 [00:29<183:29:46,  1.96s/it]  0%|          | 16/336202 [00:31<193:13:31,  2.07s/it]                                                       {'loss': 5.9119, 'learning_rate': 3.172400118965005e-08, 'epoch': 0.0}
+  0%|          | 16/336202 [00:31<193:13:31,  2.07s/it]  0%|          | 17/336202 [00:33<187:27:45,  2.01s/it]                                                       {'loss': 7.3704, 'learning_rate': 3.370675126400318e-08, 'epoch': 0.0}
+  0%|          | 17/336202 [00:33<187:27:45,  2.01s/it]  0%|          | 18/336202 [00:35<203:17:57,  2.18s/it]                                                       {'loss': 3.7826, 'learning_rate': 3.5689501338356304e-08, 'epoch': 0.0}
+  0%|          | 18/336202 [00:35<203:17:57,  2.18s/it]  0%|          | 19/336202 [00:37<181:38:46,  1.95s/it]                                                       {'loss': 8.8549, 'learning_rate': 3.767225141270943e-08, 'epoch': 0.0}
+  0%|          | 19/336202 [00:37<181:38:46,  1.95s/it]  0%|          | 20/336202 [00:39<180:16:40,  1.93s/it]                                                       {'loss': 7.0492, 'learning_rate': 3.965500148706256e-08, 'epoch': 0.0}
+  0%|          | 20/336202 [00:39<180:16:40,  1.93s/it]  0%|          | 21/336202 [00:40<165:33:23,  1.77s/it]                                                       {'loss': 7.5938, 'learning_rate': 4.163775156141568e-08, 'epoch': 0.0}
+  0%|          | 21/336202 [00:40<165:33:23,  1.77s/it]  0%|          | 22/336202 [00:42<173:39:56,  1.86s/it]                                                       {'loss': 6.1355, 'learning_rate': 4.3620501635768816e-08, 'epoch': 0.0}
+  0%|          | 22/336202 [00:42<173:39:56,  1.86s/it]  0%|          | 23/336202 [00:44<178:20:28,  1.91s/it]                                                       {'loss': 7.2986, 'learning_rate': 4.560325171012194e-08, 'epoch': 0.0}
+  0%|          | 23/336202 [00:44<178:20:28,  1.91s/it]  0%|          | 24/336202 [00:46<168:03:15,  1.80s/it]                                                       {'loss': 9.8368, 'learning_rate': 4.7586001784475075e-08, 'epoch': 0.0}
+  0%|          | 24/336202 [00:46<168:03:15,  1.80s/it]  0%|          | 25/336202 [00:48<169:06:43,  1.81s/it]                                                       {'loss': 7.651, 'learning_rate': 4.95687518588282e-08, 'epoch': 0.0}
+  0%|          | 25/336202 [00:48<169:06:43,  1.81s/it]  0%|          | 26/336202 [00:49<168:03:07,  1.80s/it]                                                       {'loss': 6.9386, 'learning_rate': 5.155150193318133e-08, 'epoch': 0.0}
+  0%|          | 26/336202 [00:49<168:03:07,  1.80s/it]  0%|          | 27/336202 [00:51<159:26:54,  1.71s/it]                                                       {'loss': 8.7539, 'learning_rate': 5.353425200753446e-08, 'epoch': 0.0}
+  0%|          | 27/336202 [00:51<159:26:54,  1.71s/it]  0%|          | 28/336202 [00:53<159:45:18,  1.71s/it]                                                       {'loss': 2.7734, 'learning_rate': 5.551700208188758e-08, 'epoch': 0.0}
+  0%|          | 28/336202 [00:53<159:45:18,  1.71s/it]  0%|          | 29/336202 [00:54<161:52:21,  1.73s/it]                                                       {'loss': 7.6848, 'learning_rate': 5.749975215624071e-08, 'epoch': 0.0}
+  0%|          | 29/336202 [00:54<161:52:21,  1.73s/it]  0%|          | 30/336202 [00:56<154:54:17,  1.66s/it]                                                       {'loss': 8.6812, 'learning_rate': 5.948250223059384e-08, 'epoch': 0.0}
+  0%|          | 30/336202 [00:56<154:54:17,  1.66s/it]  0%|          | 31/336202 [00:58<168:35:57,  1.81s/it]                                                       {'loss': 4.924, 'learning_rate': 6.146525230494696e-08, 'epoch': 0.0}
+  0%|          | 31/336202 [00:58<168:35:57,  1.81s/it]  0%|          | 32/336202 [01:00<161:33:38,  1.73s/it]                                                       {'loss': 9.2639, 'learning_rate': 6.34480023793001e-08, 'epoch': 0.0}
+  0%|          | 32/336202 [01:00<161:33:38,  1.73s/it]  0%|          | 33/336202 [01:01<162:09:44,  1.74s/it]                                                       {'loss': 3.029, 'learning_rate': 6.543075245365322e-08, 'epoch': 0.0}
+  0%|          | 33/336202 [01:01<162:09:44,  1.74s/it]  0%|          | 34/336202 [01:03<173:31:39,  1.86s/it]                                                       {'loss': 6.6918, 'learning_rate': 6.741350252800636e-08, 'epoch': 0.0}
+  0%|          | 34/336202 [01:03<173:31:39,  1.86s/it]  0%|          | 35/336202 [01:05<167:03:31,  1.79s/it]                                                       {'loss': 7.8348, 'learning_rate': 6.939625260235947e-08, 'epoch': 0.0}
+  0%|          | 35/336202 [01:05<167:03:31,  1.79s/it]  0%|          | 36/336202 [01:07<170:51:45,  1.83s/it]                                                       {'loss': 6.9987, 'learning_rate': 7.137900267671261e-08, 'epoch': 0.0}
+  0%|          | 36/336202 [01:07<170:51:45,  1.83s/it]  0%|          | 37/336202 [01:09<189:00:42,  2.02s/it]                                                       {'loss': 7.8234, 'learning_rate': 7.336175275106573e-08, 'epoch': 0.0}
+  0%|          | 37/336202 [01:09<189:00:42,  2.02s/it]  0%|          | 38/336202 [01:11<173:34:36,  1.86s/it]                                                       {'loss': 9.4115, 'learning_rate': 7.534450282541886e-08, 'epoch': 0.0}
+  0%|          | 38/336202 [01:11<173:34:36,  1.86s/it]  0%|          | 39/336202 [01:13<174:59:09,  1.87s/it]                                                       {'loss': 7.0328, 'learning_rate': 7.732725289977199e-08, 'epoch': 0.0}
+  0%|          | 39/336202 [01:13<174:59:09,  1.87s/it]  0%|          | 40/336202 [01:15<180:12:51,  1.93s/it]                                                       {'loss': 5.9683, 'learning_rate': 7.931000297412513e-08, 'epoch': 0.0}
+  0%|          | 40/336202 [01:15<180:12:51,  1.93s/it]  0%|          | 41/336202 [01:16<165:59:02,  1.78s/it]                                                       {'loss': 9.5553, 'learning_rate': 8.129275304847825e-08, 'epoch': 0.0}
+  0%|          | 41/336202 [01:16<165:59:02,  1.78s/it]  0%|          | 42/336202 [01:18<160:23:33,  1.72s/it]                                                       {'loss': 3.7307, 'learning_rate': 8.327550312283137e-08, 'epoch': 0.0}
+  0%|          | 42/336202 [01:18<160:23:33,  1.72s/it]  0%|          | 43/336202 [01:20<158:56:14,  1.70s/it]                                                       {'loss': 6.4536, 'learning_rate': 8.525825319718449e-08, 'epoch': 0.0}
+  0%|          | 43/336202 [01:20<158:56:14,  1.70s/it]  0%|          | 44/336202 [01:22<174:58:35,  1.87s/it]                                                       {'loss': 4.2891, 'learning_rate': 8.724100327153763e-08, 'epoch': 0.0}
+  0%|          | 44/336202 [01:22<174:58:35,  1.87s/it]  0%|          | 45/336202 [01:23<167:41:42,  1.80s/it]                                                       {'loss': 8.2049, 'learning_rate': 8.922375334589076e-08, 'epoch': 0.0}
+  0%|          | 45/336202 [01:23<167:41:42,  1.80s/it]  0%|          | 46/336202 [01:25<171:20:02,  1.83s/it]                                                       {'loss': 3.034, 'learning_rate': 9.120650342024388e-08, 'epoch': 0.0}
+  0%|          | 46/336202 [01:25<171:20:02,  1.83s/it]  0%|          | 47/336202 [01:27<162:38:34,  1.74s/it]                                                       {'loss': 9.9062, 'learning_rate': 9.318925349459702e-08, 'epoch': 0.0}
+  0%|          | 47/336202 [01:27<162:38:34,  1.74s/it]  0%|          | 48/336202 [01:29<179:13:12,  1.92s/it]                                                       {'loss': 6.0556, 'learning_rate': 9.517200356895015e-08, 'epoch': 0.0}
+  0%|          | 48/336202 [01:29<179:13:12,  1.92s/it]  0%|          | 49/336202 [01:31<178:33:39,  1.91s/it]                                                       {'loss': 6.3224, 'learning_rate': 9.715475364330326e-08, 'epoch': 0.0}
+  0%|          | 49/336202 [01:31<178:33:39,  1.91s/it]  0%|          | 50/336202 [01:33<177:37:49,  1.90s/it]                                                       {'loss': 6.6656, 'learning_rate': 9.91375037176564e-08, 'epoch': 0.0}
+  0%|          | 50/336202 [01:33<177:37:49,  1.90s/it]  0%|          | 51/336202 [01:35<186:58:31,  2.00s/it]                                                       {'loss': 4.3051, 'learning_rate': 1.0112025379200953e-07, 'epoch': 0.0}
+  0%|          | 51/336202 [01:35<186:58:31,  2.00s/it]  0%|          | 52/336202 [01:37<177:56:27,  1.91s/it]                                                       {'loss': 6.6719, 'learning_rate': 1.0310300386636265e-07, 'epoch': 0.0}
+  0%|          | 52/336202 [01:37<177:56:27,  1.91s/it]  0%|          | 53/336202 [01:39<176:51:36,  1.89s/it]                                                       {'loss': 7.4235, 'learning_rate': 1.0508575394071578e-07, 'epoch': 0.0}
+  0%|          | 53/336202 [01:39<176:51:36,  1.89s/it]  0%|          | 54/336202 [01:41<176:41:49,  1.89s/it]                                                       {'loss': 6.9426, 'learning_rate': 1.0706850401506892e-07, 'epoch': 0.0}
+  0%|          | 54/336202 [01:41<176:41:49,  1.89s/it]  0%|          | 55/336202 [01:43<176:33:04,  1.89s/it]                                                       {'loss': 6.594, 'learning_rate': 1.0905125408942203e-07, 'epoch': 0.0}
+  0%|          | 55/336202 [01:43<176:33:04,  1.89s/it]  0%|          | 56/336202 [01:44<169:43:16,  1.82s/it]                                                       {'loss': 7.7768, 'learning_rate': 1.1103400416377516e-07, 'epoch': 0.0}
+  0%|          | 56/336202 [01:44<169:43:16,  1.82s/it]  0%|          | 57/336202 [01:46<173:28:08,  1.86s/it]                                                       {'loss': 6.7253, 'learning_rate': 1.130167542381283e-07, 'epoch': 0.0}
+  0%|          | 57/336202 [01:46<173:28:08,  1.86s/it]  0%|          | 58/336202 [01:48<166:30:36,  1.78s/it]                                                       {'loss': 8.3795, 'learning_rate': 1.1499950431248142e-07, 'epoch': 0.0}
+  0%|          | 58/336202 [01:48<166:30:36,  1.78s/it]  0%|          | 59/336202 [01:49<160:58:49,  1.72s/it]                                                       {'loss': 9.7788, 'learning_rate': 1.1698225438683455e-07, 'epoch': 0.0}
+  0%|          | 59/336202 [01:49<160:58:49,  1.72s/it]  0%|          | 60/336202 [01:51<166:58:43,  1.79s/it]                                                       {'loss': 5.7879, 'learning_rate': 1.1896500446118768e-07, 'epoch': 0.0}
+  0%|          | 60/336202 [01:51<166:58:43,  1.79s/it]  0%|          | 61/336202 [01:53<162:31:02,  1.74s/it]                                                       {'loss': 6.9979, 'learning_rate': 1.209477545355408e-07, 'epoch': 0.0}
+  0%|          | 61/336202 [01:53<162:31:02,  1.74s/it]  0%|          | 62/336202 [01:55<162:48:43,  1.74s/it]                                                       {'loss': 7.5295, 'learning_rate': 1.2293050460989393e-07, 'epoch': 0.0}
+  0%|          | 62/336202 [01:55<162:48:43,  1.74s/it]  0%|          | 63/336202 [01:56<153:14:33,  1.64s/it]                                                       {'loss': 7.7621, 'learning_rate': 1.2491325468424705e-07, 'epoch': 0.0}
+  0%|          | 63/336202 [01:56<153:14:33,  1.64s/it]  0%|          | 64/336202 [01:58<148:39:52,  1.59s/it]                                                       {'loss': 9.0437, 'learning_rate': 1.268960047586002e-07, 'epoch': 0.0}
+  0%|          | 64/336202 [01:58<148:39:52,  1.59s/it]  0%|          | 65/336202 [01:59<148:44:18,  1.59s/it]                                                       {'loss': 6.6699, 'learning_rate': 1.288787548329533e-07, 'epoch': 0.0}
+  0%|          | 65/336202 [01:59<148:44:18,  1.59s/it]  0%|          | 66/336202 [02:01<163:03:37,  1.75s/it]                                                       {'loss': 7.2633, 'learning_rate': 1.3086150490730643e-07, 'epoch': 0.0}
+  0%|          | 66/336202 [02:01<163:03:37,  1.75s/it]  0%|          | 67/336202 [02:03<159:57:22,  1.71s/it]                                                       {'loss': 6.9241, 'learning_rate': 1.3284425498165956e-07, 'epoch': 0.0}
+  0%|          | 67/336202 [02:03<159:57:22,  1.71s/it]  0%|          | 68/336202 [02:04<156:44:29,  1.68s/it]                                                       {'loss': 6.6758, 'learning_rate': 1.348270050560127e-07, 'epoch': 0.0}
+  0%|          | 68/336202 [02:04<156:44:29,  1.68s/it]  0%|          | 69/336202 [02:06<153:03:27,  1.64s/it]                                                       {'loss': 7.4732, 'learning_rate': 1.3680975513036584e-07, 'epoch': 0.0}
+  0%|          | 69/336202 [02:06<153:03:27,  1.64s/it]  0%|          | 70/336202 [02:08<154:04:37,  1.65s/it]                                                       {'loss': 7.5522, 'learning_rate': 1.3879250520471894e-07, 'epoch': 0.0}
+  0%|          | 70/336202 [02:08<154:04:37,  1.65s/it]  0%|          | 71/336202 [02:10<169:23:23,  1.81s/it]                                                       {'loss': 4.7012, 'learning_rate': 1.407752552790721e-07, 'epoch': 0.0}
+  0%|          | 71/336202 [02:10<169:23:23,  1.81s/it]  0%|          | 72/336202 [02:11<163:01:37,  1.75s/it]                                                       {'loss': 7.8727, 'learning_rate': 1.4275800535342522e-07, 'epoch': 0.0}
+  0%|          | 72/336202 [02:11<163:01:37,  1.75s/it]  0%|          | 73/336202 [02:13<151:40:53,  1.62s/it]                                                       {'loss': 9.425, 'learning_rate': 1.4474075542777834e-07, 'epoch': 0.0}
+  0%|          | 73/336202 [02:13<151:40:53,  1.62s/it]  0%|          | 74/336202 [02:15<174:42:37,  1.87s/it]                                                       {'loss': 4.3689, 'learning_rate': 1.4672350550213147e-07, 'epoch': 0.0}
+  0%|          | 74/336202 [02:15<174:42:37,  1.87s/it]  0%|          | 75/336202 [02:18<192:22:40,  2.06s/it]                                                       {'loss': 4.4019, 'learning_rate': 1.487062555764846e-07, 'epoch': 0.0}
+  0%|          | 75/336202 [02:18<192:22:40,  2.06s/it]  0%|          | 76/336202 [02:20<187:05:21,  2.00s/it]                                                       {'loss': 7.4924, 'learning_rate': 1.5068900565083772e-07, 'epoch': 0.0}
+  0%|          | 76/336202 [02:20<187:05:21,  2.00s/it]  0%|          | 77/336202 [02:21<176:27:57,  1.89s/it]                                                       {'loss': 8.512, 'learning_rate': 1.5267175572519085e-07, 'epoch': 0.0}
+  0%|          | 77/336202 [02:21<176:27:57,  1.89s/it]  0%|          | 78/336202 [02:23<177:12:27,  1.90s/it]                                                       {'loss': 6.4706, 'learning_rate': 1.5465450579954397e-07, 'epoch': 0.0}
+  0%|          | 78/336202 [02:23<177:12:27,  1.90s/it]  0%|          | 79/336202 [02:25<176:57:34,  1.90s/it]                                                       {'loss': 7.1724, 'learning_rate': 1.566372558738971e-07, 'epoch': 0.0}
+  0%|          | 79/336202 [02:25<176:57:34,  1.90s/it]  0%|          | 80/336202 [02:28<193:08:41,  2.07s/it]                                                       {'loss': 5.8523, 'learning_rate': 1.5862000594825025e-07, 'epoch': 0.0}
+  0%|          | 80/336202 [02:28<193:08:41,  2.07s/it]  0%|          | 81/336202 [02:30<191:41:38,  2.05s/it]                                                       {'loss': 7.0397, 'learning_rate': 1.6060275602260335e-07, 'epoch': 0.0}
+  0%|          | 81/336202 [02:30<191:41:38,  2.05s/it]  0%|          | 82/336202 [02:31<186:56:04,  2.00s/it]                                                       {'loss': 4.447, 'learning_rate': 1.625855060969565e-07, 'epoch': 0.0}
+  0%|          | 82/336202 [02:31<186:56:04,  2.00s/it]  0%|          | 83/336202 [02:34<198:36:40,  2.13s/it]                                                       {'loss': 6.5017, 'learning_rate': 1.6456825617130963e-07, 'epoch': 0.0}
+  0%|          | 83/336202 [02:34<198:36:40,  2.13s/it]

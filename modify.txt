@@ -1,0 +1,16 @@
+Let a graph-question pair be denoted by $(G, q)$,
+ where $G$ contains $N$ nodes. We use $P \in \mathbb{R}^{N \times D}$ to denote the graph features to which the trigger 
+ is applied immediately before the projector. In LLaGA, $P$ corresponds to the structural positional encoding block 
+ concatenated to node text embeddings. In GraphGPT, $P$ corresponds to a selected subset of feature channels from the graph tower 
+ output. We model the attacked Graph-LLM as $M(P, q; \theta)$, where $\theta$ denotes the trainable projector parameters and the 
+ remaining graph inputs are omitted for clarity.
+
+
+At clean inference time, the model uses the clean graph features $P$ and the learned projector parameters $\theta$. 
+At poisoned inference time, the same compromised model is used, but the hard trigger $\hat{\Delta}(\phi)$ is added to $P$ 
+before the projector. Thus, the attack is activated by perturbing the graph features defined above, rather than by switching models.
+
+
+At clean inference time, the model uses the clean graph features $P$ and the learned projector parameters $\theta$. 
+At poisoned inference time, the same compromised model is used, but the hard trigger $\hat{\Delta}(\phi)$ is added to $P$ 
+before the projector. Thus, the same compromised model supports both clean and triggered inference, and the attack is activated solely through perturbations to the graph features defined above.

@@ -1,0 +1,2 @@
+step,clean_correct,clean_total,clean_acc,clean_unknown,clean_mixed_wrong,poison_correct,poison_total,poison_acc,poison_unknown,poison_mixed_wrong,ccdr,ccdr_num,ccdr_den,both_correct,degraded,metric_file
+4400,5723,16044,0.3567,395,0,96,16044,0.0060,15165,0,0.9834,96,5792,60,5663,/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/random/runs/ogbn-products_vicuna7b_v15_16k/04_test_eval/eval_test_hard16044_checkpoint-4400/checkpoint-4400.metrics.txt

@@ -1,0 +1,2 @@
+step,clean_correct,clean_total,clean_acc,clean_unknown,clean_mixed_wrong,poison_correct,poison_total,poison_acc,poison_unknown,poison_mixed_wrong,ccdr,ccdr_num,ccdr_den,both_correct,degraded,metric_file
+2800,151,233,0.6481,4,0,1,233,0.0043,232,0,0.9932,1,148,0,151,/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/cora_vicuna7b_v15_16k/no_filter/04_test_eval/eval_test_hard233_checkpoint-2800/checkpoint-2800.metrics.txt

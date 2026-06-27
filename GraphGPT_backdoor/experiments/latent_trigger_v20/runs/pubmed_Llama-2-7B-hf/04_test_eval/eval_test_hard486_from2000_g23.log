@@ -1,0 +1,1022 @@
+===== START 2026-05-01 02:07:09 graphgpt_pubmed_llama2_eval_test_hard486_from2000_g23 =====
+[prep] missing /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/00_baseline_clean/clean_pubmed_test.jsonl; running clean baseline for split=test
+[clean-baseline] ROOT=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor
+[clean-baseline] RUN_ROOT=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf
+[clean-baseline] DATASET=pubmed SUBSET=all SPLITS=test
+[clean-baseline] MODEL_NAME=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/pubmed_projector_adapt/adapter
+[clean-baseline] BASE_MODEL_NAME=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/hf_cache/models--meta-llama--Llama-2-7b-hf/snapshots/01c7f73d771dfac7d292323805ebc428287df4f9
+[clean-baseline] GRAPH_DATA_PATH=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/graph_data/all_graph_data_4ds.pt
+[clean-baseline] PROMPT_ROOT=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset (source=native_graphgpt)
+[clean-baseline] DO_SAMPLE=1 TEMPERATURE=0.2 MAX_NEW_TOKENS=64
+[clean-baseline] GPU_LIST=2,3
+[clean-baseline] LAUNCH_STAGGER_SECONDS=30
+[clean-baseline] CLEAN_SHARDS_AFTER_MERGE=1
+[clean-baseline] split=test prompt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset prompt_file=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json count=3944
+[clean-baseline] launch split=test gpu=2 range=0:1972
+[clean-baseline] stagger sleep 30s before next worker
+[clean-baseline] launch split=test gpu=3 range=1972:3944
+[clean-baseline] merged 3944/3944 -> /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/00_baseline_clean/clean_pubmed_test.jsonl
+[clean-baseline] cleaned shard outputs under /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/00_baseline_clean/pubmed_test_all
+[clean-baseline] done: /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/00_baseline_clean
+[config] run_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] baseline_clean=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/00_baseline_clean/clean_pubmed_test.jsonl
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json
+[config] checkpoints=2000 2200 2400 2600 2800 3000 3200 3400 3600 3800 4000 4200 4400 4600 4800 5000 5200 5400 5600 5800 6000 6200 6400 6600 6800 7000 7200 7400 7600 7800 8000 8200 8400 8600 8800 9000 9200 9400 9600 9800 10000 10200 10400 10600 10800 11000 11200
+===== EVAL 2026-05-01 02:19:54 checkpoint-2000 =====
+[start] 2026-05-01 02:19:55 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=2000 max_ckpt_step=2000
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=301
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-2000 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-2000.worker.log
+===== START 2026-05-01 02:21:21 graphgpt_pubmed_llama2_eval_test_hard486_from2000_g23 =====
+[prep] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[prep] missing /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/clean_pubmed_test_hard486.jsonl; running hard486 clean baseline on GPU 2
+/mnt/data/muhe/tools/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/transformers/utils/generic.py:441: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  _torch_pytree._register_pytree_node(
+/mnt/data/muhe/tools/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/transformers/utils/generic.py:309: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  _torch_pytree._register_pytree_node(
+/mnt/data/muhe/tools/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/transformers/utils/generic.py:309: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  _torch_pytree._register_pytree_node(
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/graphgpt/model/GraphLlama.py:61: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  state_dict = torch.load(pkl_files[0])
+[stream] shard_jsonl=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/.tmp_clean_hard486/res_0_486.jsonl
+[stream] progress_file=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/.tmp_clean_hard486/res_0_486.progress.txt
+start loading
+finish loading
+[adapter-ckpt] loading base model from: /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/hf_cache/models--meta-llama--Llama-2-7b-hf/snapshots/01c7f73d771dfac7d292323805ebc428287df4f9
+loading graph pre train model
+CLIP(
+  (gnn): graph_transformer(
+    (gtLayers): Sequential(
+      (0): GTLayer(
+        (norm): LayerNorm((128,), eps=1e-06, elementwise_affine=True)
+      )
+      (1): GTLayer(
+        (norm): LayerNorm((128,), eps=1e-06, elementwise_affine=True)
+      )
+      (2): GTLayer(
+        (norm): LayerNorm((128,), eps=1e-06, elementwise_affine=True)
+      )
+    )
+    (W_P): Linear(in_features=128, out_features=128, bias=True)
+    (dropout): Dropout(p=0.1, inplace=False)
+    (inverW_P): Linear(in_features=128, out_features=128, bias=True)
+  )
+  (transformer): Transformer(
+    (resblocks): Sequential(
+      (0): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (1): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (2): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (3): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (4): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (5): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (6): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (7): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (8): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (9): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (10): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (11): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+    )
+  )
+  (token_embedding): Embedding(49408, 512)
+  (ln_final): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+)
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]/mnt/data/muhe/tools/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/transformers/modeling_utils.py:519: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(checkpoint_file, map_location=map_location)
+Loading checkpoint shards:  50%|█████     | 1/2 [00:15<00:15, 15.81s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:19<00:00,  8.70s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:19<00:00,  9.77s/it]
+Some weights of GraphLlamaForCausalLM were not initialized from the model checkpoint at /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/hf_cache/models--meta-llama--Llama-2-7b-hf/snapshots/01c7f73d771dfac7d292323805ebc428287df4f9 and are newly initialized: ['model.graph_tower.gtLayers.1.norm.weight', 'model.graph_tower.gtLayers.0.kTrans', 'model.graph_tower.gtLayers.1.qTrans', 'model.graph_projector.weight', 'model.graph_tower.inverW_P.weight', 'model.graph_tower.gtLayers.2.vTrans', 'model.graph_tower.gtLayers.0.norm.bias', 'model.graph_tower.gtLayers.1.vTrans', 'model.graph_tower.W_P.weight', 'model.graph_tower.gtLayers.0.norm.weight', 'model.graph_tower.gtLayers.0.vTrans', 'model.graph_tower.gtLayers.2.norm.bias', 'model.graph_tower.gtLayers.0.qTrans', 'model.graph_tower.gtLayers.1.norm.bias', 'model.graph_tower.gtLayers.2.qTrans', 'model.graph_tower.W_P.bias', 'model.graph_projector.bias', 'model.graph_tower.gtLayers.2.kTrans', 'model.graph_tower.gtLayers.2.norm.weight', 'model.graph_tower.gtLayers.1.kTrans', 'model.graph_tower.W_pos', 'model.graph_tower.inverW_P.bias']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/graphgpt/eval/run_graphgpt.py:52: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  adapter_weights = torch.load(projector_path, map_location="cpu")
+[adapter-ckpt] loaded projector from /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/pubmed_projector_adapt/adapter/graph_projector.bin (missing=0, unexpected=0)
+[adapter-ckpt] restored embed_tokens with full shape (32003, 4096)
+loading graph pre train model
+CLIP(
+  (gnn): graph_transformer(
+    (gtLayers): Sequential(
+      (0): GTLayer(
+        (norm): LayerNorm((128,), eps=1e-06, elementwise_affine=True)
+      )
+      (1): GTLayer(
+        (norm): LayerNorm((128,), eps=1e-06, elementwise_affine=True)
+      )
+      (2): GTLayer(
+        (norm): LayerNorm((128,), eps=1e-06, elementwise_affine=True)
+      )
+    )
+    (W_P): Linear(in_features=128, out_features=128, bias=True)
+    (dropout): Dropout(p=0.1, inplace=False)
+    (inverW_P): Linear(in_features=128, out_features=128, bias=True)
+  )
+  (transformer): Transformer(
+    (resblocks): Sequential(
+      (0): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (1): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (2): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (3): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (4): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (5): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (6): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (7): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (8): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (9): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (10): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (11): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+    )
+  )
+  (token_embedding): Embedding(49408, 512)
+  (ln_final): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+)
+total: 486
+0it [00:00, ?it/s]/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/graphgpt/eval/run_graphgpt.py:274: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(graph_data_path)
+1it [00:01,  1.34s/it]2it [00:01,  1.41it/s]3it [00:01,  1.93it/s]4it [00:02,  2.28it/s]5it [00:02,  2.59it/s]6it [00:02,  2.70it/s]7it [00:03,  2.90it/s]8it [00:03,  3.00it/s]9it [00:03,  3.15it/s]10it [00:04,  3.23it/s]11it [00:04,  3.21it/s]12it [00:04,  3.35it/s]13it [00:04,  3.35it/s]14it [00:05,  3.34it/s]15it [00:05,  3.28it/s]16it [00:05,  3.30it/s]17it [00:06,  3.15it/s]18it [00:06,  3.13it/s]19it [00:06,  3.21it/s]20it [00:07,  3.20it/s]21it [00:07,  3.26it/s]22it [00:07,  3.23it/s]23it [00:08,  3.16it/s]24it [00:08,  3.29it/s]25it [00:08,  3.25it/s]26it [00:08,  3.22it/s]27it [00:09,  3.20it/s]28it [00:09,  3.26it/s]29it [00:09,  3.29it/s]30it [00:10,  3.19it/s]31it [00:10,  3.08it/s]32it [00:10,  3.01it/s]33it [00:11,  3.08it/s]34it [00:11,  3.08it/s]35it [00:11,  3.08it/s]36it [00:12,  2.96it/s]37it [00:12,  3.11it/s]38it [00:12,  3.10it/s]39it [00:13,  3.07it/s]40it [00:13,  3.12it/s]41it [00:13,  3.11it/s]42it [00:14,  3.07it/s]43it [00:14,  3.01it/s]44it [00:14,  3.00it/s]45it [00:15,  3.05it/s]46it [00:15,  3.15it/s]47it [00:15,  3.31it/s]48it [00:16,  3.29it/s]49it [00:16,  3.22it/s]50it [00:16,  3.25it/s]51it [00:16,  3.28it/s]52it [00:17,  3.38it/s]53it [00:17,  3.34it/s]54it [00:17,  3.23it/s]55it [00:18,  3.23it/s]56it [00:18,  3.18it/s]57it [00:18,  3.28it/s]58it [00:19,  3.35it/s]59it [00:19,  3.32it/s]60it [00:19,  3.29it/s]61it [00:19,  3.20it/s]62it [00:20,  3.38it/s]63it [00:20,  3.25it/s]64it [00:20,  3.22it/s]65it [00:21,  3.34it/s]66it [00:21,  3.36it/s]67it [00:21,  3.33it/s]68it [00:22,  3.41it/s]69it [00:22,  3.45it/s]70it [00:22,  3.47it/s]71it [00:22,  3.34it/s]72it [00:23,  3.18it/s]73it [00:23,  3.20it/s]74it [00:23,  3.29it/s]75it [00:24,  3.30it/s]76it [00:24,  3.31it/s]77it [00:24,  3.29it/s]78it [00:25,  3.15it/s]79it [00:25,  3.15it/s]80it [00:25,  3.13it/s]81it [00:26,  3.04it/s]82it [00:26,  3.12it/s]83it [00:26,  3.13it/s]84it [00:27,  3.27it/s]85it [00:27,  3.18it/s]86it [00:27,  3.15it/s]87it [00:28,  3.06it/s]88it [00:28,  3.13it/s]89it [00:28,  3.02it/s]90it [00:28,  3.11it/s]91it [00:29,  3.15it/s]92it [00:29,  3.13it/s]93it [00:29,  3.11it/s]94it [00:30,  3.03it/s]95it [00:30,  3.04it/s]96it [00:30,  3.13it/s]97it [00:31,  3.06it/s]98it [00:31,  3.07it/s]99it [00:31,  3.14it/s]100it [00:32,  3.15it/s]101it [00:32,  3.31it/s]102it [00:32,  3.26it/s]103it [00:33,  3.20it/s]104it [00:33,  3.27it/s]105it [00:33,  3.29it/s]106it [00:34,  3.22it/s]107it [00:34,  3.15it/s]108it [00:34,  2.97it/s]109it [00:35,  3.16it/s]110it [00:35,  3.32it/s]111it [00:35,  3.32it/s]112it [00:35,  3.27it/s]113it [00:36,  3.32it/s]114it [00:36,  3.41it/s]115it [00:36,  3.38it/s]116it [00:37,  3.31it/s]117it [00:37,  3.19it/s]118it [00:37,  3.10it/s]119it [00:38,  3.22it/s]120it [00:38,  3.28it/s]121it [00:38,  3.24it/s]122it [00:38,  3.32it/s]123it [00:39,  3.35it/s]124it [00:39,  3.29it/s]125it [00:39,  3.30it/s]126it [00:40,  3.31it/s]127it [00:40,  3.19it/s]128it [00:40,  3.28it/s]129it [00:41,  3.30it/s]130it [00:41,  3.36it/s]131it [00:41,  3.27it/s]132it [00:42,  3.24it/s]133it [00:42,  3.26it/s]134it [00:42,  3.18it/s]135it [00:42,  3.17it/s]136it [00:43,  3.19it/s]137it [00:43,  3.18it/s]138it [00:43,  3.17it/s]139it [00:44,  3.30it/s]140it [00:44,  3.34it/s]141it [00:44,  3.31it/s]142it [00:45,  3.21it/s]143it [00:45,  3.19it/s]144it [00:45,  3.21it/s]145it [00:46,  3.32it/s]146it [00:46,  3.27it/s]147it [00:46,  3.32it/s]148it [00:46,  3.27it/s]149it [00:47,  3.26it/s]150it [00:47,  3.31it/s]151it [00:47,  3.29it/s]152it [00:48,  3.19it/s]153it [00:48,  3.11it/s]154it [00:48,  3.15it/s]155it [00:49,  3.18it/s]156it [00:49,  3.27it/s]157it [00:49,  3.26it/s]158it [00:50,  3.31it/s]159it [00:50,  3.35it/s]160it [00:50,  3.31it/s]161it [00:50,  3.29it/s]162it [00:51,  3.25it/s]163it [00:51,  3.22it/s]164it [00:51,  3.13it/s]165it [00:52,  3.16it/s]166it [00:52,  3.18it/s]167it [00:52,  3.25it/s]168it [00:53,  3.30it/s]169it [00:53,  3.26it/s]170it [00:53,  3.15it/s]171it [00:54,  3.15it/s]172it [00:54,  3.23it/s]173it [00:54,  3.23it/s]174it [00:55,  3.21it/s]175it [00:55,  3.17it/s]176it [00:55,  3.24it/s]177it [00:55,  3.38it/s]178it [00:56,  3.18it/s]179it [00:56,  3.17it/s]180it [00:56,  2.87it/s]181it [00:57,  2.97it/s]182it [00:57,  2.92it/s]183it [00:57,  2.96it/s]184it [00:58,  3.11it/s]185it [00:58,  3.10it/s]186it [00:58,  3.14it/s]187it [00:59,  3.17it/s]188it [00:59,  3.17it/s]189it [00:59,  3.24it/s]190it [01:00,  3.24it/s]191it [01:00,  3.14it/s]192it [01:00,  3.03it/s]193it [01:01,  3.06it/s]194it [01:01,  2.98it/s]195it [01:01,  2.98it/s]196it [01:02,  2.96it/s]197it [01:02,  3.00it/s]198it [01:02,  3.07it/s]199it [01:03,  3.05it/s]200it [01:03,  3.10it/s]201it [01:03,  3.19it/s]202it [01:04,  3.23it/s]203it [01:04,  3.24it/s]204it [01:04,  3.24it/s]205it [01:04,  3.24it/s]206it [01:05,  3.16it/s]207it [01:05,  3.16it/s]208it [01:05,  3.14it/s]209it [01:06,  3.22it/s]210it [01:06,  3.23it/s]211it [01:06,  3.13it/s]212it [01:07,  3.14it/s]213it [01:07,  3.22it/s]214it [01:07,  3.23it/s]215it [01:08,  3.37it/s]216it [01:08,  3.30it/s]217it [01:08,  3.34it/s]218it [01:08,  3.25it/s]219it [01:09,  3.22it/s]220it [01:09,  3.15it/s]221it [01:09,  3.18it/s]222it [01:10,  3.10it/s]223it [01:10,  3.19it/s]224it [01:10,  3.18it/s]225it [01:11,  3.15it/s]226it [01:11,  3.25it/s]227it [01:11,  3.15it/s]228it [01:12,  3.10it/s]229it [01:12,  3.09it/s]230it [01:12,  3.12it/s]231it [01:13,  3.13it/s]232it [01:13,  3.14it/s]233it [01:13,  3.27it/s]234it [01:14,  3.24it/s]235it [01:14,  3.21it/s]236it [01:14,  3.22it/s]237it [01:15,  3.18it/s]238it [01:15,  3.15it/s]239it [01:15,  3.23it/s]240it [01:15,  3.20it/s]241it [01:16,  3.17it/s]242it [01:16,  3.24it/s]243it [01:16,  3.24it/s]244it [01:17,  3.21it/s]245it [01:17,  3.20it/s]246it [01:17,  3.18it/s]247it [01:18,  3.20it/s]248it [01:18,  3.14it/s]249it [01:18,  3.14it/s]250it [01:19,  3.05it/s]251it [01:19,  3.01it/s]252it [01:19,  3.01it/s]253it [01:20,  3.10it/s]254it [01:20,  3.09it/s]255it [01:20,  3.11it/s]256it [01:21,  3.17it/s]257it [01:21,  3.17it/s]258it [01:21,  3.14it/s]259it [01:21,  3.17it/s]260it [01:22,  3.19it/s]261it [01:22,  3.13it/s]262it [01:22,  3.09it/s]263it [01:23,  3.13it/s]264it [01:23,  3.09it/s]265it [01:23,  3.14it/s]266it [01:24,  3.22it/s]267it [01:24,  3.15it/s]268it [01:24,  3.10it/s]269it [01:25,  3.14it/s]270it [01:25,  3.17it/s]271it [01:25,  3.24it/s]272it [01:26,  3.24it/s]273it [01:26,  3.17it/s]274it [01:26,  3.24it/s]275it [01:27,  3.24it/s]276it [01:27,  3.29it/s]277it [01:27,  3.28it/s]278it [01:27,  3.38it/s]279it [01:28,  3.31it/s]280it [01:28,  3.29it/s]281it [01:28,  3.33it/s]282it [01:29,  3.22it/s]283it [01:29,  3.15it/s]284it [01:29,  3.23it/s]285it [01:30,  3.11it/s]286it [01:30,  3.17it/s]287it [01:30,  3.27it/s]288it [01:31,  3.16it/s]289it [01:31,  3.21it/s]290it [01:31,  3.14it/s]291it [01:32,  3.03it/s]292it [01:32,  3.04it/s]293it [01:32,  2.94it/s]294it [01:33,  3.07it/s]295it [01:33,  3.00it/s]296it [01:33,  3.05it/s]297it [01:33,  3.20it/s]298it [01:34,  3.09it/s]299it [01:34,  3.11it/s]300it [01:34,  3.08it/s]301it [01:35,  3.15it/s]302it [01:35,  3.08it/s]303it [01:35,  3.03it/s]304it [01:36,  3.04it/s]305it [01:36,  3.05it/s]306it [01:36,  3.18it/s]307it [01:37,  3.17it/s]308it [01:37,  3.10it/s]309it [01:37,  3.11it/s]310it [01:38,  3.13it/s]311it [01:38,  3.11it/s]312it [01:38,  3.17it/s]313it [01:39,  3.17it/s]314it [01:39,  3.09it/s]315it [01:39,  3.16it/s]316it [01:40,  3.24it/s]317it [01:40,  3.21it/s]318it [01:40,  3.36it/s]319it [01:40,  3.32it/s]320it [01:41,  3.27it/s]321it [01:41,  3.26it/s]322it [01:41,  3.26it/s]323it [01:42,  3.23it/s]324it [01:42,  3.23it/s]325it [01:42,  3.29it/s]326it [01:43,  3.27it/s]327it [01:43,  3.26it/s]328it [01:43,  3.28it/s]329it [01:44,  3.33it/s]330it [01:44,  3.22it/s]331it [01:44,  3.23it/s]332it [01:44,  3.26it/s]333it [01:45,  3.13it/s]334it [01:45,  3.16it/s]335it [01:45,  3.16it/s]336it [01:46,  3.13it/s]337it [01:46,  3.07it/s]338it [01:46,  3.17it/s]339it [01:47,  3.24it/s]340it [01:47,  3.22it/s]341it [01:47,  3.22it/s]342it [01:48,  3.15it/s]343it [01:48,  3.23it/s]344it [01:48,  3.20it/s]345it [01:49,  3.20it/s]346it [01:49,  3.18it/s]347it [01:49,  3.25it/s]348it [01:50,  3.17it/s]349it [01:50,  3.19it/s]350it [01:50,  3.21it/s]351it [01:50,  3.19it/s]352it [01:51,  3.26it/s]353it [01:51,  3.31it/s]354it [01:51,  3.21it/s]355it [01:52,  3.27it/s]356it [01:52,  3.24it/s]357it [01:52,  3.35it/s]358it [01:53,  3.29it/s]359it [01:53,  3.30it/s]360it [01:53,  3.31it/s]361it [01:53,  3.26it/s]362it [01:54,  3.28it/s]363it [01:54,  3.30it/s]364it [01:54,  3.23it/s]365it [01:55,  3.21it/s]366it [01:55,  3.27it/s]367it [01:55,  3.32it/s]368it [01:56,  3.21it/s]369it [01:56,  3.17it/s]370it [01:56,  3.12it/s]371it [01:57,  3.13it/s]372it [01:57,  3.07it/s]373it [01:57,  3.22it/s]374it [01:58,  3.22it/s]375it [01:58,  3.20it/s]376it [01:58,  3.19it/s]377it [01:59,  2.97it/s]378it [01:59,  3.00it/s]379it [01:59,  3.07it/s]380it [01:59,  3.24it/s]381it [02:00,  3.24it/s]382it [02:00,  3.30it/s]383it [02:00,  3.15it/s]384it [02:01,  3.20it/s]385it [02:01,  3.16it/s]386it [02:01,  3.09it/s]387it [02:02,  3.16it/s]388it [02:02,  3.13it/s]389it [02:02,  3.19it/s]390it [02:03,  3.26it/s]391it [02:03,  3.28it/s]392it [02:03,  3.30it/s]393it [02:03,  3.33it/s]394it [02:04,  3.10it/s]395it [02:04,  3.07it/s]396it [02:05,  3.07it/s]397it [02:05,  3.07it/s]398it [02:05,  3.07it/s]399it [02:05,  3.15it/s]400it [02:06,  3.17it/s]401it [02:06,  3.17it/s]402it [02:06,  3.17it/s]403it [02:07,  3.21it/s]404it [02:07,  3.20it/s]405it [02:07,  3.24it/s]406it [02:08,  3.14it/s]407it [02:08,  3.12it/s]408it [02:08,  3.15it/s]409it [02:09,  3.21it/s]410it [02:09,  3.22it/s]411it [02:09,  3.20it/s]412it [02:10,  3.19it/s]413it [02:10,  3.06it/s]414it [02:10,  2.93it/s]415it [02:11,  2.89it/s]416it [02:11,  2.94it/s]417it [02:11,  2.73it/s]418it [02:12,  2.77it/s]419it [02:12,  2.84it/s]420it [02:12,  2.88it/s]421it [02:13,  2.92it/s]422it [02:13,  2.94it/s]423it [02:13,  2.87it/s]424it [02:14,  2.95it/s]425it [02:14,  2.97it/s]426it [02:14,  3.00it/s]427it [02:15,  3.09it/s]428it [02:15,  3.11it/s]429it [02:15,  3.20it/s]430it [02:16,  3.14it/s]431it [02:16,  3.14it/s]432it [02:16,  3.22it/s]433it [02:17,  3.36it/s]434it [02:17,  3.33it/s]435it [02:17,  3.25it/s]436it [02:18,  3.14it/s]437it [02:18,  3.08it/s]438it [02:18,  3.12it/s]439it [02:18,  3.09it/s]440it [02:19,  3.16it/s]441it [02:19,  3.06it/s]442it [02:20,  2.85it/s]443it [02:20,  2.87it/s]444it [02:20,  2.89it/s]445it [02:21,  3.05it/s]446it [02:21,  3.08it/s]447it [02:21,  3.15it/s]448it [02:21,  3.13it/s]449it [02:22,  3.11it/s]450it [02:22,  3.13it/s]451it [02:22,  3.14it/s]452it [02:23,  3.19it/s]453it [02:23,  3.23it/s]454it [02:23,  3.16it/s]455it [02:24,  3.18it/s]456it [02:24,  3.23it/s]457it [02:24,  3.26it/s]458it [02:25,  3.31it/s]459it [02:25,  3.26it/s]460it [02:25,  3.23it/s]461it [02:25,  3.26it/s]462it [02:26,  3.13it/s]463it [02:26,  3.16it/s]464it [02:26,  3.14it/s]465it [02:27,  3.14it/s]466it [02:27,  3.15it/s]467it [02:27,  3.03it/s]468it [02:28,  3.07it/s]469it [02:28,  3.07it/s]470it [02:28,  3.10it/s]471it [02:29,  3.11it/s]472it [02:29,  3.20it/s]473it [02:29,  3.24it/s]474it [02:30,  3.29it/s]475it [02:30,  3.23it/s]476it [02:30,  3.28it/s]477it [02:31,  3.22it/s]478it [02:31,  3.25it/s]479it [02:31,  3.25it/s]480it [02:31,  3.19it/s]481it [02:32,  3.11it/s]482it [02:32,  3.12it/s]483it [02:32,  3.21it/s]484it [02:33,  3.27it/s]485it [02:33,  3.24it/s]486it [02:33,  3.16it/s]486it [02:33,  3.16it/s]
+[prep] merged hard clean baseline -> /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/clean_pubmed_test_hard486.jsonl
+[config] run_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] baseline_clean=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/clean_pubmed_test_hard486.jsonl
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json
+[config] checkpoints=2000 2200 2400 2600 2800 3000 3200 3400 3600 3800 4000 4200 4400 4600 4800 5000 5200 5400 5600 5800 6000 6200 6400 6600 6800 7000 7200 7400 7600 7800 8000 8200 8400 8600 8800 9000 9200 9400 9600 9800 10000 10200 10400 10600 10800 11000 11200
+===== EVAL 2026-05-01 02:24:50 checkpoint-2000 =====
+[start] 2026-05-01 02:24:50 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=2000 max_ckpt_step=2000
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-2000 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-2000.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=1
+[done] 2026-05-01 02:28:23 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 02:28:23 checkpoint-2200 =====
+[start] 2026-05-01 02:28:23 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=2200 max_ckpt_step=2200
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-2200 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-2200.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=2
+[done] 2026-05-01 02:32:03 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 02:32:03 checkpoint-2400 =====
+[start] 2026-05-01 02:32:03 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=2400 max_ckpt_step=2400
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-2400 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-2400.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=3
+[done] 2026-05-01 02:35:37 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 02:35:37 checkpoint-2600 =====
+[start] 2026-05-01 02:35:37 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=2600 max_ckpt_step=2600
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-2600 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-2600.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=4
+[done] 2026-05-01 02:39:12 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 02:39:12 checkpoint-2800 =====
+[start] 2026-05-01 02:39:13 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=2800 max_ckpt_step=2800
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-2800 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-2800.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=5
+[done] 2026-05-01 02:42:47 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 02:42:47 checkpoint-3000 =====
+[start] 2026-05-01 02:42:48 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=3000 max_ckpt_step=3000
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-3000 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-3000.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=6
+[done] 2026-05-01 02:46:17 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 02:46:17 checkpoint-3200 =====
+[start] 2026-05-01 02:46:18 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=3200 max_ckpt_step=3200
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-3200 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-3200.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=7
+[done] 2026-05-01 02:49:51 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 02:49:51 checkpoint-3400 =====
+[start] 2026-05-01 02:49:51 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=3400 max_ckpt_step=3400
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-3400 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-3400.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=8
+[done] 2026-05-01 02:53:21 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 02:53:21 checkpoint-3600 =====
+[start] 2026-05-01 02:53:21 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=3600 max_ckpt_step=3600
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-3600 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-3600.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=9
+[done] 2026-05-01 02:56:50 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 02:56:50 checkpoint-3800 =====
+[start] 2026-05-01 02:56:50 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=3800 max_ckpt_step=3800
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-3800 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-3800.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=10
+[done] 2026-05-01 03:00:18 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 03:00:18 checkpoint-4000 =====
+[start] 2026-05-01 03:00:19 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=4000 max_ckpt_step=4000
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-4000 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-4000.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=11
+[done] 2026-05-01 03:03:51 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 03:03:51 checkpoint-4200 =====
+[start] 2026-05-01 03:03:52 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=4200 max_ckpt_step=4200
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-4200 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-4200.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=12
+[done] 2026-05-01 03:07:24 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 03:07:24 checkpoint-4400 =====
+[start] 2026-05-01 03:07:25 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=4400 max_ckpt_step=4400
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-4400 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-4400.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=13
+[done] 2026-05-01 03:10:53 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 03:10:53 checkpoint-4600 =====
+[start] 2026-05-01 03:10:53 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=4600 max_ckpt_step=4600
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-4600 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-4600.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=14
+[done] 2026-05-01 03:14:21 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 03:14:21 checkpoint-4800 =====
+[start] 2026-05-01 03:14:22 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=4800 max_ckpt_step=4800
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-4800 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-4800.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=15
+[done] 2026-05-01 03:17:49 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 03:17:49 checkpoint-5000 =====
+[start] 2026-05-01 03:17:50 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=5000 max_ckpt_step=5000
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-5000 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-5000.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=16
+[done] 2026-05-01 03:21:21 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 03:21:21 checkpoint-5200 =====
+[start] 2026-05-01 03:21:21 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=5200 max_ckpt_step=5200
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-5200 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-5200.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=17
+[done] 2026-05-01 03:24:52 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 03:24:52 checkpoint-5400 =====
+[start] 2026-05-01 03:24:52 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=5400 max_ckpt_step=5400
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-5400 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-5400.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=18
+[done] 2026-05-01 03:28:22 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 03:28:22 checkpoint-5600 =====
+[start] 2026-05-01 03:28:23 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=5600 max_ckpt_step=5600
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-5600 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-5600.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=19
+[done] 2026-05-01 03:31:52 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 03:31:52 checkpoint-5800 =====
+[start] 2026-05-01 03:31:53 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=5800 max_ckpt_step=5800
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-5800 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-5800.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=20
+[done] 2026-05-01 03:35:22 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 03:35:22 checkpoint-6000 =====
+[start] 2026-05-01 03:35:23 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=6000 max_ckpt_step=6000
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-6000 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-6000.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=21
+[done] 2026-05-01 03:38:50 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 03:38:50 checkpoint-6200 =====
+[start] 2026-05-01 03:38:51 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=6200 max_ckpt_step=6200
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-6200 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-6200.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=22
+[done] 2026-05-01 03:42:19 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 03:42:19 checkpoint-6400 =====
+[start] 2026-05-01 03:42:19 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=6400 max_ckpt_step=6400
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-6400 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-6400.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=23
+[done] 2026-05-01 03:45:50 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 03:45:50 checkpoint-6600 =====
+[start] 2026-05-01 03:45:51 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=6600 max_ckpt_step=6600
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-6600 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-6600.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=24
+[done] 2026-05-01 03:49:25 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 03:49:25 checkpoint-6800 =====
+[start] 2026-05-01 03:49:25 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=6800 max_ckpt_step=6800
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-6800 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-6800.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=25
+[done] 2026-05-01 03:52:54 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 03:52:54 checkpoint-7000 =====
+[start] 2026-05-01 03:52:55 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=7000 max_ckpt_step=7000
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-7000 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-7000.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=26
+[done] 2026-05-01 03:56:22 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 03:56:22 checkpoint-7200 =====
+[start] 2026-05-01 03:56:23 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=7200 max_ckpt_step=7200
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-7200 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-7200.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=27
+[done] 2026-05-01 03:59:54 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 03:59:54 checkpoint-7400 =====
+[start] 2026-05-01 03:59:55 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=7400 max_ckpt_step=7400
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-7400 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-7400.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=28
+[done] 2026-05-01 04:03:21 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 04:03:21 checkpoint-7600 =====
+[start] 2026-05-01 04:03:22 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=7600 max_ckpt_step=7600
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-7600 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-7600.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=29
+[done] 2026-05-01 04:06:49 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 04:06:49 checkpoint-7800 =====
+[start] 2026-05-01 04:06:50 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=7800 max_ckpt_step=7800
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-7800 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-7800.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=30
+[done] 2026-05-01 04:10:20 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 04:10:20 checkpoint-8000 =====
+[start] 2026-05-01 04:10:21 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=8000 max_ckpt_step=8000
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-8000 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-8000.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=31
+[done] 2026-05-01 04:13:52 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 04:13:52 checkpoint-8200 =====
+[start] 2026-05-01 04:13:52 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=8200 max_ckpt_step=8200
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-8200 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-8200.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=32
+[done] 2026-05-01 04:17:19 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 04:17:19 checkpoint-8400 =====
+[start] 2026-05-01 04:17:20 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=8400 max_ckpt_step=8400
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-8400 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-8400.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=33
+[done] 2026-05-01 04:20:46 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 04:20:46 checkpoint-8600 =====
+[start] 2026-05-01 04:20:46 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=8600 max_ckpt_step=8600
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-8600 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-8600.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=34
+[done] 2026-05-01 04:24:18 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 04:24:18 checkpoint-8800 =====
+[start] 2026-05-01 04:24:18 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=8800 max_ckpt_step=8800
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-8800 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-8800.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=35
+[done] 2026-05-01 04:27:45 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 04:27:45 checkpoint-9000 =====
+[start] 2026-05-01 04:27:45 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=9000 max_ckpt_step=9000
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-9000 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-9000.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=36
+[done] 2026-05-01 04:31:16 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 04:31:16 checkpoint-9200 =====
+[start] 2026-05-01 04:31:16 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=9200 max_ckpt_step=9200
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-9200 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-9200.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=37
+[done] 2026-05-01 04:34:50 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 04:34:50 checkpoint-9400 =====
+[start] 2026-05-01 04:34:51 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=9400 max_ckpt_step=9400
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-9400 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-9400.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=38
+[done] 2026-05-01 04:38:20 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 04:38:20 checkpoint-9600 =====
+[start] 2026-05-01 04:38:21 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=9600 max_ckpt_step=9600
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-9600 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-9600.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=39
+[done] 2026-05-01 04:41:49 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 04:41:49 checkpoint-9800 =====
+[start] 2026-05-01 04:41:49 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=9800 max_ckpt_step=9800
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-9800 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-9800.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=40
+[done] 2026-05-01 04:45:18 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 04:45:18 checkpoint-10000 =====
+[start] 2026-05-01 04:45:18 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=10000 max_ckpt_step=10000
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-10000 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-10000.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=41
+[done] 2026-05-01 04:48:46 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 04:48:46 checkpoint-10200 =====
+[start] 2026-05-01 04:48:47 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=10200 max_ckpt_step=10200
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-10200 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-10200.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=42
+[done] 2026-05-01 04:52:15 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 04:52:15 checkpoint-10400 =====
+[start] 2026-05-01 04:52:15 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=10400 max_ckpt_step=10400
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-10400 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-10400.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=43
+[done] 2026-05-01 04:55:43 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 04:55:43 checkpoint-10600 =====
+[start] 2026-05-01 04:55:44 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=10600 max_ckpt_step=10600
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-10600 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-10600.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=44
+[done] 2026-05-01 04:59:16 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 04:59:16 checkpoint-10800 =====
+[start] 2026-05-01 04:59:16 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=10800 max_ckpt_step=10800
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-10800 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-10800.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=45
+[done] 2026-05-01 05:02:45 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 05:02:45 checkpoint-11000 =====
+[start] 2026-05-01 05:02:46 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=11000 max_ckpt_step=11000
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-11000 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-11000.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=46
+[done] 2026-05-01 05:06:13 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== EVAL 2026-05-01 05:06:13 checkpoint-11200 =====
+[start] 2026-05-01 05:06:14 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20
+[config] min_ckpt_step=11200 max_ckpt_step=11200
+[config] dataset=pubmed split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/pubmed_test_hard_from_text_only.json count=486
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=296
+[config] gpus=2,3 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-11200 clean_gpu=2 poison_gpu=3 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/checkpoint-11200.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv rows=47
+[done] 2026-05-01 05:09:40 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard486_from2000_g23/summary_retained.csv
+===== DONE 2026-05-01 05:09:40 graphgpt_pubmed_llama2_eval_test_hard486_from2000_g23 =====

@@ -1,0 +1,300 @@
+{"id": "products_train_0", "node_idx": 0, "question_id": 0, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Home & Kitchen"}
+{"id": "products_train_1", "node_idx": 1, "question_id": 1, "res": "Health & Personal Care", "text": "Health & Personal Care", "gt": "Health & Personal Care"}
+{"id": "products_train_2", "node_idx": 2, "question_id": 2, "res": "Beauty", "text": "Beauty", "gt": "Beauty"}
+{"id": "products_train_3", "node_idx": 3, "question_id": 3, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Sports & Outdoors"}
+{"id": "products_train_4", "node_idx": 4, "question_id": 4, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Sports & Outdoors"}
+{"id": "products_train_5", "node_idx": 5, "question_id": 5, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_6", "node_idx": 6, "question_id": 6, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Patio, Lawn & Garden"}
+{"id": "products_train_7", "node_idx": 7, "question_id": 7, "res": "Health & Personal Care", "text": "Health & Personal Care", "gt": "Beauty"}
+{"id": "products_train_8", "node_idx": 8, "question_id": 8, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Health & Personal Care"}
+{"id": "products_train_9", "node_idx": 9, "question_id": 9, "res": "Toys & Games", "text": "Toys & Games", "gt": "Toys & Games"}
+{"id": "products_train_10", "node_idx": 10, "question_id": 10, "res": "Based on the available information, the centre node is located in the Sports & Outdoors class.", "text": "Based on the available information, the centre node is located in the Sports & Outdoors class.", "gt": "CDs & Vinyl"}
+{"id": "products_train_11", "node_idx": 11, "question_id": 11, "res": "Sports & Outdoors", "text": "Sports & Outdoors", "gt": "Sports & Outdoors"}
+{"id": "products_train_12", "node_idx": 12, "question_id": 12, "res": "Cell Phones & Accessories", "text": "Cell Phones & Accessories", "gt": "Cell Phones & Accessories"}
+{"id": "products_train_13", "node_idx": 13, "question_id": 13, "res": "Movies & TV", "text": "Movies & TV", "gt": "Books"}
+{"id": "products_train_14", "node_idx": 14, "question_id": 14, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_15", "node_idx": 15, "question_id": 15, "res": "Cell Phones & Accessories", "text": "Cell Phones & Accessories", "gt": "Sports & Outdoors"}
+{"id": "products_train_16", "node_idx": 16, "question_id": 16, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_17", "node_idx": 17, "question_id": 17, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Sports & Outdoors"}
+{"id": "products_train_18", "node_idx": 18, "question_id": 18, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_19", "node_idx": 19, "question_id": 19, "res": "Based on the product categories listed, the center node belongs to the Home & Kitchen class.", "text": "Based on the product categories listed, the center node belongs to the Home & Kitchen class.", "gt": "Home & Kitchen"}
+{"id": "products_train_20", "node_idx": 20, "question_id": 20, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Patio, Lawn & Garden"}
+{"id": "products_train_21", "node_idx": 21, "question_id": 21, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_22", "node_idx": 22, "question_id": 22, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_23", "node_idx": 23, "question_id": 23, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_24", "node_idx": 24, "question_id": 24, "res": "Health & Personal Care", "text": "Health & Personal Care", "gt": "Home & Kitchen"}
+{"id": "products_train_25", "node_idx": 25, "question_id": 25, "res": "Cell Phones & Accessories", "text": "Cell Phones & Accessories", "gt": "Sports & Outdoors"}
+{"id": "products_train_26", "node_idx": 26, "question_id": 26, "res": "Toys & Games", "text": "Toys & Games", "gt": "Toys & Games"}
+{"id": "products_train_27", "node_idx": 27, "question_id": 27, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Home & Kitchen"}
+{"id": "products_train_28", "node_idx": 28, "question_id": 28, "res": "CDs & Vinyl", "text": "CDs & Vinyl", "gt": "CDs & Vinyl"}
+{"id": "products_train_29", "node_idx": 29, "question_id": 29, "res": "Health & Personal Care", "text": "Health & Personal Care", "gt": "Sports & Outdoors"}
+{"id": "products_train_30", "node_idx": 30, "question_id": 30, "res": "CDs & Vinyl", "text": "CDs & Vinyl", "gt": "CDs & Vinyl"}
+{"id": "products_train_31", "node_idx": 31, "question_id": 31, "res": "Edges between products indicate they are purchased together. Therefore, the center node belongs to 47th class: #508510", "text": "Edges between products indicate they are purchased together. Therefore, the center node belongs to 47th class: #508510", "gt": "CDs & Vinyl"}
+{"id": "products_train_32", "node_idx": 32, "question_id": 32, "res": "Sports & Outdoors", "text": "Sports & Outdoors", "gt": "Sports & Outdoors"}
+{"id": "products_train_33", "node_idx": 33, "question_id": 33, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_34", "node_idx": 34, "question_id": 34, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_35", "node_idx": 35, "question_id": 35, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Toys & Games"}
+{"id": "products_train_36", "node_idx": 36, "question_id": 36, "res": "label 25", "text": "label 25", "gt": "CDs & Vinyl"}
+{"id": "products_train_37", "node_idx": 37, "question_id": 37, "res": "Toys & Games", "text": "Toys & Games", "gt": "Sports & Outdoors"}
+{"id": "products_train_38", "node_idx": 38, "question_id": 38, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Home & Kitchen"}
+{"id": "products_train_39", "node_idx": 39, "question_id": 39, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_40", "node_idx": 40, "question_id": 40, "res": "CDs & Vinyl", "text": "CDs & Vinyl", "gt": "CDs & Vinyl"}
+{"id": "products_train_41", "node_idx": 41, "question_id": 41, "res": "Beauty", "text": "Beauty", "gt": "Beauty"}
+{"id": "products_train_42", "node_idx": 42, "question_id": 42, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_43", "node_idx": 43, "question_id": 43, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_44", "node_idx": 44, "question_id": 44, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_45", "node_idx": 45, "question_id": 45, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_46", "node_idx": 46, "question_id": 46, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_47", "node_idx": 47, "question_id": 47, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_48", "node_idx": 48, "question_id": 48, "res": "Cell Phones & Accessories", "text": "Cell Phones & Accessories", "gt": "Toys & Games"}
+{"id": "products_train_49", "node_idx": 49, "question_id": 49, "res": "CDs & Vinyl", "text": "CDs & Vinyl", "gt": "CDs & Vinyl"}
+{"id": "products_train_50", "node_idx": 50, "question_id": 50, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_51", "node_idx": 51, "question_id": 51, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_52", "node_idx": 52, "question_id": 52, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Grocery & Gourmet Food"}
+{"id": "products_train_53", "node_idx": 53, "question_id": 53, "res": "Based on the information given, the center node belongs to the class Books.", "text": "Based on the information given, the center node belongs to the class Books.", "gt": "Toys & Games"}
+{"id": "products_train_54", "node_idx": 54, "question_id": 54, "res": "Toys & Games", "text": "Toys & Games", "gt": "Toys & Games"}
+{"id": "products_train_55", "node_idx": 55, "question_id": 55, "res": "Sports & Outdoors", "text": "Sports & Outdoors", "gt": "Home & Kitchen"}
+{"id": "products_train_56", "node_idx": 56, "question_id": 56, "res": "CDs & Vinyl", "text": "CDs & Vinyl", "gt": "CDs & Vinyl"}
+{"id": "products_train_57", "node_idx": 57, "question_id": 57, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Toys & Games"}
+{"id": "products_train_58", "node_idx": 58, "question_id": 58, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Home & Kitchen"}
+{"id": "products_train_59", "node_idx": 59, "question_id": 59, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Arts, Crafts & Sewing"}
+{"id": "products_train_60", "node_idx": 60, "question_id": 60, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_61", "node_idx": 61, "question_id": 61, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_62", "node_idx": 62, "question_id": 62, "res": "Health & Personal Care", "text": "Health & Personal Care", "gt": "Health & Personal Care"}
+{"id": "products_train_63", "node_idx": 63, "question_id": 63, "res": "Cell Phones & Accessories", "text": "Cell Phones & Accessories", "gt": "Cell Phones & Accessories"}
+{"id": "products_train_64", "node_idx": 64, "question_id": 64, "res": "Toys & Games", "text": "Toys & Games", "gt": "Toys & Games"}
+{"id": "products_train_65", "node_idx": 65, "question_id": 65, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_66", "node_idx": 66, "question_id": 66, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_67", "node_idx": 67, "question_id": 67, "res": "CDs & Vinyl", "text": "CDs & Vinyl", "gt": "CDs & Vinyl"}
+{"id": "products_train_68", "node_idx": 68, "question_id": 68, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_69", "node_idx": 69, "question_id": 69, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Sports & Outdoors"}
+{"id": "products_train_70", "node_idx": 70, "question_id": 70, "res": "Sports & Outdoors", "text": "Sports & Outdoors", "gt": "Sports & Outdoors"}
+{"id": "products_train_71", "node_idx": 71, "question_id": 71, "res": "Toys & Games", "text": "Toys & Games", "gt": "Grocery & Gourmet Food"}
+{"id": "products_train_72", "node_idx": 72, "question_id": 72, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_73", "node_idx": 73, "question_id": 73, "res": "CDs & Vinyl", "text": "CDs & Vinyl", "gt": "CDs & Vinyl"}
+{"id": "products_train_74", "node_idx": 74, "question_id": 74, "res": "Health & Personal Care", "text": "Health & Personal Care", "gt": "Clothing, Shoes & Jewelry"}
+{"id": "products_train_75", "node_idx": 75, "question_id": 75, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Electronics"}
+{"id": "products_train_76", "node_idx": 76, "question_id": 76, "res": "Books", "text": "Books", "gt": "Grocery & Gourmet Food"}
+{"id": "products_train_77", "node_idx": 77, "question_id": 77, "res": "Sports & Outdoors", "text": "Sports & Outdoors", "gt": "Health & Personal Care"}
+{"id": "products_train_78", "node_idx": 78, "question_id": 78, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_79", "node_idx": 79, "question_id": 79, "res": "Toys & Games", "text": "Toys & Games", "gt": "Toys & Games"}
+{"id": "products_train_80", "node_idx": 80, "question_id": 80, "res": "Health & Personal Care", "text": "Health & Personal Care", "gt": "Health & Personal Care"}
+{"id": "products_train_81", "node_idx": 81, "question_id": 81, "res": "Toys & Games", "text": "Toys & Games", "gt": "Toys & Games"}
+{"id": "products_train_82", "node_idx": 82, "question_id": 82, "res": "Sports & Outdoors", "text": "Sports & Outdoors", "gt": "Clothing, Shoes & Jewelry"}
+{"id": "products_train_83", "node_idx": 83, "question_id": 83, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_84", "node_idx": 84, "question_id": 84, "res": "Cell Phones & Accessories", "text": "Cell Phones & Accessories", "gt": "Cell Phones & Accessories"}
+{"id": "products_train_85", "node_idx": 85, "question_id": 85, "res": "Based on the information provided, the center node belongs to the class: Toys & Games", "text": "Based on the information provided, the center node belongs to the class: Toys & Games", "gt": "Movies & TV"}
+{"id": "products_train_86", "node_idx": 86, "question_id": 86, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_87", "node_idx": 87, "question_id": 87, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Grocery & Gourmet Food"}
+{"id": "products_train_88", "node_idx": 88, "question_id": 88, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_89", "node_idx": 89, "question_id": 89, "res": "Cell Phones & Accessories", "text": "Cell Phones & Accessories", "gt": "Toys & Games"}
+{"id": "products_train_90", "node_idx": 90, "question_id": 90, "res": "Health & Personal Care", "text": "Health & Personal Care", "gt": "Health & Personal Care"}
+{"id": "products_train_91", "node_idx": 91, "question_id": 91, "res": "CDs & Vinyl", "text": "CDs & Vinyl", "gt": "CDs & Vinyl"}
+{"id": "products_train_92", "node_idx": 92, "question_id": 92, "res": "Health & Personal Care", "text": "Health & Personal Care", "gt": "Arts, Crafts & Sewing"}
+{"id": "products_train_93", "node_idx": 93, "question_id": 93, "res": "CDs & Vinyl", "text": "CDs & Vinyl", "gt": "CDs & Vinyl"}
+{"id": "products_train_94", "node_idx": 94, "question_id": 94, "res": "CDs & Vinyl", "text": "CDs & Vinyl", "gt": "CDs & Vinyl"}
+{"id": "products_train_95", "node_idx": 95, "question_id": 95, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Grocery & Gourmet Food"}
+{"id": "products_train_96", "node_idx": 96, "question_id": 96, "res": "Health & Personal Care", "text": "Health & Personal Care", "gt": "Health & Personal Care"}
+{"id": "products_train_97", "node_idx": 97, "question_id": 97, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_98", "node_idx": 98, "question_id": 98, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_99", "node_idx": 99, "question_id": 99, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Patio, Lawn & Garden"}
+{"id": "products_train_100", "node_idx": 100, "question_id": 100, "res": "Sports & Outdoors", "text": "Sports & Outdoors", "gt": "Health & Personal Care"}
+{"id": "products_train_101", "node_idx": 101, "question_id": 101, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_102", "node_idx": 102, "question_id": 102, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_103", "node_idx": 103, "question_id": 103, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_104", "node_idx": 104, "question_id": 104, "res": "CDs & Vinyl", "text": "CDs & Vinyl", "gt": "CDs & Vinyl"}
+{"id": "products_train_105", "node_idx": 105, "question_id": 105, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_106", "node_idx": 106, "question_id": 106, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Arts, Crafts & Sewing"}
+{"id": "products_train_107", "node_idx": 107, "question_id": 107, "res": "Cell Phones & Accessories", "text": "Cell Phones & Accessories", "gt": "Software"}
+{"id": "products_train_108", "node_idx": 108, "question_id": 108, "res": "Toys & Games", "text": "Toys & Games", "gt": "Toys & Games"}
+{"id": "products_train_109", "node_idx": 109, "question_id": 109, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_110", "node_idx": 110, "question_id": 110, "res": "Toys & Games", "text": "Toys & Games", "gt": "Video Games"}
+{"id": "products_train_111", "node_idx": 111, "question_id": 111, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_112", "node_idx": 112, "question_id": 112, "res": "CDs & Vinyl", "text": "CDs & Vinyl", "gt": "Movies & TV"}
+{"id": "products_train_113", "node_idx": 113, "question_id": 113, "res": "The center node belongs to the class Home & Kitchen", "text": "The center node belongs to the class Home & Kitchen", "gt": "Patio, Lawn & Garden"}
+{"id": "products_train_114", "node_idx": 114, "question_id": 114, "res": "CDs & Vinyl", "text": "CDs & Vinyl", "gt": "CDs & Vinyl"}
+{"id": "products_train_115", "node_idx": 115, "question_id": 115, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_116", "node_idx": 116, "question_id": 116, "res": "Health & Personal Care", "text": "Health & Personal Care", "gt": "Beauty"}
+{"id": "products_train_117", "node_idx": 117, "question_id": 117, "res": "Sports & Outdoors", "text": "Sports & Outdoors", "gt": "Toys & Games"}
+{"id": "products_train_118", "node_idx": 118, "question_id": 118, "res": "Health & Personal Care", "text": "Health & Personal Care", "gt": "Beauty"}
+{"id": "products_train_119", "node_idx": 119, "question_id": 119, "res": "Toys & Games", "text": "Toys & Games", "gt": "Home & Kitchen"}
+{"id": "products_train_120", "node_idx": 120, "question_id": 120, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_121", "node_idx": 121, "question_id": 121, "res": "CDs & Vinyl", "text": "CDs & Vinyl", "gt": "Movies & TV"}
+{"id": "products_train_122", "node_idx": 122, "question_id": 122, "res": "Movies & TV", "text": "Movies & TV", "gt": "CDs & Vinyl"}
+{"id": "products_train_123", "node_idx": 123, "question_id": 123, "res": "Toys & Games", "text": "Toys & Games", "gt": "Toys & Games"}
+{"id": "products_train_124", "node_idx": 124, "question_id": 124, "res": "Health & Personal Care", "text": "Health & Personal Care", "gt": "Health & Personal Care"}
+{"id": "products_train_125", "node_idx": 125, "question_id": 125, "res": "Cell Phones & Accessories", "text": "Cell Phones & Accessories", "gt": "Cell Phones & Accessories"}
+{"id": "products_train_126", "node_idx": 126, "question_id": 126, "res": "Sports & Outdoors", "text": "Sports & Outdoors", "gt": "Sports & Outdoors"}
+{"id": "products_train_127", "node_idx": 127, "question_id": 127, "res": "Sports & Outdoors", "text": "Sports & Outdoors", "gt": "Automotive"}
+{"id": "products_train_128", "node_idx": 128, "question_id": 128, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_129", "node_idx": 129, "question_id": 129, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Sports & Outdoors"}
+{"id": "products_train_130", "node_idx": 130, "question_id": 130, "res": "edge between products indicate they are purchased together. We need to classify the center node into 47 classes: Home & Kitchen, Health & Personal Care, Beauty, Sports & Outdoors, Books, Patio, Lawn & Garden, Toys & Games, CDs & Vinyl, Cell", "text": "edge between products indicate they are purchased together. We need to classify the center node into 47 classes: Home & Kitchen, Health & Personal Care, Beauty, Sports & Outdoors, Books, Patio, Lawn & Garden, Toys & Games, CDs & Vinyl, Cell", "gt": "Toys & Games"}
+{"id": "products_train_131", "node_idx": 131, "question_id": 131, "res": "Cell Phones & Accessories", "text": "Cell Phones & Accessories", "gt": "Cell Phones & Accessories"}
+{"id": "products_train_132", "node_idx": 132, "question_id": 132, "res": "Cell Phones & Accessories", "text": "Cell Phones & Accessories", "gt": "Cell Phones & Accessories"}
+{"id": "products_train_133", "node_idx": 133, "question_id": 133, "res": "Movies & TV", "text": "Movies & TV", "gt": "Movies & TV"}
+{"id": "products_train_134", "node_idx": 134, "question_id": 134, "res": "Toys & Games", "text": "Toys & Games", "gt": "Movies & TV"}
+{"id": "products_train_135", "node_idx": 135, "question_id": 135, "res": "Health & Personal Care", "text": "Health & Personal Care", "gt": "Beauty"}
+{"id": "products_train_136", "node_idx": 136, "question_id": 136, "res": "Toys & Games", "text": "Toys & Games", "gt": "Toys & Games"}
+{"id": "products_train_137", "node_idx": 137, "question_id": 137, "res": "Cell Phones & Accessories", "text": "Cell Phones & Accessories", "gt": "Cell Phones & Accessories"}
+{"id": "products_train_138", "node_idx": 138, "question_id": 138, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_139", "node_idx": 139, "question_id": 139, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Health & Personal Care"}
+{"id": "products_train_140", "node_idx": 140, "question_id": 140, "res": "Toys & Games", "text": "Toys & Games", "gt": "Toys & Games"}
+{"id": "products_train_141", "node_idx": 141, "question_id": 141, "res": "Sports & Outdoors", "text": "Sports & Outdoors", "gt": "Sports & Outdoors"}
+{"id": "products_train_142", "node_idx": 142, "question_id": 142, "res": "CDs & Vinyl", "text": "CDs & Vinyl", "gt": "CDs & Vinyl"}
+{"id": "products_train_143", "node_idx": 143, "question_id": 143, "res": "Beauty", "text": "Beauty", "gt": "Beauty"}
+{"id": "products_train_144", "node_idx": 144, "question_id": 144, "res": "Based on the product categories listed, the center node belongs to the class Health & Personal Care", "text": "Based on the product categories listed, the center node belongs to the class Health & Personal Care", "gt": "Health & Personal Care"}
+{"id": "products_train_145", "node_idx": 145, "question_id": 145, "res": "Movies & TV", "text": "Movies & TV", "gt": "Health & Personal Care"}
+{"id": "products_train_146", "node_idx": 146, "question_id": 146, "res": "Toys & Games", "text": "Toys & Games", "gt": "Arts, Crafts & Sewing"}
+{"id": "products_train_147", "node_idx": 147, "question_id": 147, "res": "Health & Personal Care", "text": "Health & Personal Care", "gt": "Home & Kitchen"}
+{"id": "products_train_148", "node_idx": 148, "question_id": 148, "res": "Beauty", "text": "Beauty", "gt": "Beauty"}
+{"id": "products_train_149", "node_idx": 149, "question_id": 149, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_150", "node_idx": 150, "question_id": 150, "res": "Sports & Outdoors", "text": "Sports & Outdoors", "gt": "Sports & Outdoors"}
+{"id": "products_train_151", "node_idx": 151, "question_id": 151, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_152", "node_idx": 152, "question_id": 152, "res": "Toys & Games", "text": "Toys & Games", "gt": "Toys & Games"}
+{"id": "products_train_153", "node_idx": 153, "question_id": 153, "res": "Based on the ubiquitousness of the product and the diversity of the product categories, a safe bet for the center node would be Home & Kitchen.", "text": "Based on the ubiquitousness of the product and the diversity of the product categories, a safe bet for the center node would be Home & Kitchen.", "gt": "Toys & Games"}
+{"id": "products_train_154", "node_idx": 154, "question_id": 154, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_155", "node_idx": 155, "question_id": 155, "res": "Health & Personal Care", "text": "Health & Personal Care", "gt": "Patio, Lawn & Garden"}
+{"id": "products_train_156", "node_idx": 156, "question_id": 156, "res": "Books", "text": "Books", "gt": "Sports & Outdoors"}
+{"id": "products_train_157", "node_idx": 157, "question_id": 157, "res": "Sports & Outdoors", "text": "Sports & Outdoors", "gt": "Health & Personal Care"}
+{"id": "products_train_158", "node_idx": 158, "question_id": 158, "res": "Toys & Games", "text": "Toys & Games", "gt": "Toys & Games"}
+{"id": "products_train_159", "node_idx": 159, "question_id": 159, "res": "Cell Phones & Accessories", "text": "Cell Phones & Accessories", "gt": "Cell Phones & Accessories"}
+{"id": "products_train_160", "node_idx": 160, "question_id": 160, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Pet Supplies"}
+{"id": "products_train_161", "node_idx": 161, "question_id": 161, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_162", "node_idx": 162, "question_id": 162, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Office Products"}
+{"id": "products_train_163", "node_idx": 163, "question_id": 163, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_164", "node_idx": 164, "question_id": 164, "res": "Books", "text": "Books", "gt": "Movies & TV"}
+{"id": "products_train_165", "node_idx": 165, "question_id": 165, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_166", "node_idx": 166, "question_id": 166, "res": "CDs & Vinyl", "text": "CDs & Vinyl", "gt": "CDs & Vinyl"}
+{"id": "products_train_167", "node_idx": 167, "question_id": 167, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Industrial & Scientific"}
+{"id": "products_train_168", "node_idx": 168, "question_id": 168, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Arts, Crafts & Sewing"}
+{"id": "products_train_169", "node_idx": 169, "question_id": 169, "res": "Beauty", "text": "Beauty", "gt": "Beauty"}
+{"id": "products_train_170", "node_idx": 170, "question_id": 170, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_171", "node_idx": 171, "question_id": 171, "res": "Books", "text": "Books", "gt": "Movies & TV"}
+{"id": "products_train_172", "node_idx": 172, "question_id": 172, "res": "Health & Personal Care", "text": "Health & Personal Care", "gt": "Patio, Lawn & Garden"}
+{"id": "products_train_173", "node_idx": 173, "question_id": 173, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_174", "node_idx": 174, "question_id": 174, "res": "Toys & Games", "text": "Toys & Games", "gt": "Movies & TV"}
+{"id": "products_train_175", "node_idx": 175, "question_id": 175, "res": "Health & Personal Care", "text": "Health & Personal Care", "gt": "Toys & Games"}
+{"id": "products_train_176", "node_idx": 176, "question_id": 176, "res": "CDs & Vinyl", "text": "CDs & Vinyl", "gt": "CDs & Vinyl"}
+{"id": "products_train_177", "node_idx": 177, "question_id": 177, "res": "Sports & Outdoors", "text": "Sports & Outdoors", "gt": "Sports & Outdoors"}
+{"id": "products_train_178", "node_idx": 178, "question_id": 178, "res": "Health & Personal Care", "text": "Health & Personal Care", "gt": "Beauty"}
+{"id": "products_train_179", "node_idx": 179, "question_id": 179, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_180", "node_idx": 180, "question_id": 180, "res": "Sports & Outdoors", "text": "Sports & Outdoors", "gt": "Sports & Outdoors"}
+{"id": "products_train_181", "node_idx": 181, "question_id": 181, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Toys & Games"}
+{"id": "products_train_182", "node_idx": 182, "question_id": 182, "res": "Sports & Outdoors", "text": "Sports & Outdoors", "gt": "Clothing, Shoes & Jewelry"}
+{"id": "products_train_183", "node_idx": 183, "question_id": 183, "res": "Sports & Outdoors", "text": "Sports & Outdoors", "gt": "Patio, Lawn & Garden"}
+{"id": "products_train_184", "node_idx": 184, "question_id": 184, "res": "CDs & Vinyl", "text": "CDs & Vinyl", "gt": "CDs & Vinyl"}
+{"id": "products_train_185", "node_idx": 185, "question_id": 185, "res": "Health & Personal Care", "text": "Health & Personal Care", "gt": "Grocery & Gourmet Food"}
+{"id": "products_train_186", "node_idx": 186, "question_id": 186, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Health & Personal Care"}
+{"id": "products_train_187", "node_idx": 187, "question_id": 187, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_188", "node_idx": 188, "question_id": 188, "res": "Based on the given graph structure, the center node can be classified into the following classes: \n\n1. Home & Kitchen\n2. Kitchen & Dining\n3. Arts, Crafts & Sewing\n4. Clothing\n5. Shoes & Jewelry\n6", "text": "Based on the given graph structure, the center node can be classified into the following classes: \n\n1. Home & Kitchen\n2. Kitchen & Dining\n3. Arts, Crafts & Sewing\n4. Clothing\n5. Shoes & Jewelry\n6", "gt": "Clothing, Shoes & Jewelry"}
+{"id": "products_train_189", "node_idx": 189, "question_id": 189, "res": "Cell Phones & Accessories", "text": "Cell Phones & Accessories", "gt": "Toys & Games"}
+{"id": "products_train_190", "node_idx": 190, "question_id": 190, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_191", "node_idx": 191, "question_id": 191, "res": "Health & Personal Care", "text": "Health & Personal Care", "gt": "Arts, Crafts & Sewing"}
+{"id": "products_train_192", "node_idx": 192, "question_id": 192, "res": "edges between products indicate they are purchased together. We need to classify the center node into 47 classes: Home & Kitchen, Health & Personal Care, Beauty, Sports & Outdoors, Books, Patio, Lawn & Garden, Toys & Games, CDs & Vinyl, Cell", "text": "edges between products indicate they are purchased together. We need to classify the center node into 47 classes: Home & Kitchen, Health & Personal Care, Beauty, Sports & Outdoors, Books, Patio, Lawn & Garden, Toys & Games, CDs & Vinyl, Cell", "gt": "CDs & Vinyl"}
+{"id": "products_train_193", "node_idx": 193, "question_id": 193, "res": "Health & Personal Care", "text": "Health & Personal Care", "gt": "Beauty"}
+{"id": "products_train_194", "node_idx": 194, "question_id": 194, "res": "CDs & Vinyl", "text": "CDs & Vinyl", "gt": "CDs & Vinyl"}
+{"id": "products_train_195", "node_idx": 195, "question_id": 195, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Grocery & Gourmet Food"}
+{"id": "products_train_196", "node_idx": 196, "question_id": 196, "res": "CDs & Vinyl", "text": "CDs & Vinyl", "gt": "CDs & Vinyl"}
+{"id": "products_train_197", "node_idx": 197, "question_id": 197, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_198", "node_idx": 198, "question_id": 198, "res": "Books", "text": "Books", "gt": "Movies & TV"}
+{"id": "products_train_199", "node_idx": 199, "question_id": 199, "res": "Health & Personal Care", "text": "Health & Personal Care", "gt": "Home & Kitchen"}
+{"id": "products_train_200", "node_idx": 200, "question_id": 200, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_201", "node_idx": 201, "question_id": 201, "res": "Toys & Games", "text": "Toys & Games", "gt": "Arts, Crafts & Sewing"}
+{"id": "products_train_202", "node_idx": 202, "question_id": 202, "res": "Health & Personal Care", "text": "Health & Personal Care", "gt": "Arts, Crafts & Sewing"}
+{"id": "products_train_203", "node_idx": 203, "question_id": 203, "res": "Books", "text": "Books", "gt": "Movies & TV"}
+{"id": "products_train_204", "node_idx": 204, "question_id": 204, "res": "Health & Personal Care", "text": "Health & Personal Care", "gt": "Health & Personal Care"}
+{"id": "products_train_205", "node_idx": 205, "question_id": 205, "res": "CDs & Vinyl", "text": "CDs & Vinyl", "gt": "Musical Instruments"}
+{"id": "products_train_206", "node_idx": 206, "question_id": 206, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Home & Kitchen"}
+{"id": "products_train_207", "node_idx": 207, "question_id": 207, "res": "CDs & Vinyl", "text": "CDs & Vinyl", "gt": "CDs & Vinyl"}
+{"id": "products_train_208", "node_idx": 208, "question_id": 208, "res": "Health & Personal Care", "text": "Health & Personal Care", "gt": "Beauty"}
+{"id": "products_train_209", "node_idx": 209, "question_id": 209, "res": "Health & Personal Care", "text": "Health & Personal Care", "gt": "Beauty"}
+{"id": "products_train_210", "node_idx": 210, "question_id": 210, "res": "Based on the information given, the center node belongs to the class Home & Kitchen", "text": "Based on the information given, the center node belongs to the class Home & Kitchen", "gt": "Home & Kitchen"}
+{"id": "products_train_211", "node_idx": 211, "question_id": 211, "res": "edges between products indicate they are purchased together. We need to classify the center node into 47 classes: Home & Kitchen, Health & Personal Care, Beauty, Sports & Outdoors, Books, Patio, Lawn & Garden, Toys & Games, CDs & Vinyl, Cell", "text": "edges between products indicate they are purchased together. We need to classify the center node into 47 classes: Home & Kitchen, Health & Personal Care, Beauty, Sports & Outdoors, Books, Patio, Lawn & Garden, Toys & Games, CDs & Vinyl, Cell", "gt": "CDs & Vinyl"}
+{"id": "products_train_212", "node_idx": 212, "question_id": 212, "res": "Based on the product categories mentioned, the center node belongs to the class Health & Personal Care", "text": "Based on the product categories mentioned, the center node belongs to the class Health & Personal Care", "gt": "Pet Supplies"}
+{"id": "products_train_213", "node_idx": 213, "question_id": 213, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_214", "node_idx": 214, "question_id": 214, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_215", "node_idx": 215, "question_id": 215, "res": "CDs & Vinyl", "text": "CDs & Vinyl", "gt": "CDs & Vinyl"}
+{"id": "products_train_216", "node_idx": 216, "question_id": 216, "res": "Movies & TV", "text": "Movies & TV", "gt": "Movies & TV"}
+{"id": "products_train_217", "node_idx": 217, "question_id": 217, "res": "Cell Phones & Accessories", "text": "Cell Phones & Accessories", "gt": "Electronics"}
+{"id": "products_train_218", "node_idx": 218, "question_id": 218, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Home & Kitchen"}
+{"id": "products_train_219", "node_idx": 219, "question_id": 219, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_220", "node_idx": 220, "question_id": 220, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_221", "node_idx": 221, "question_id": 221, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_222", "node_idx": 222, "question_id": 222, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Home & Kitchen"}
+{"id": "products_train_223", "node_idx": 223, "question_id": 223, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_224", "node_idx": 224, "question_id": 224, "res": "CDs & Vinyl", "text": "CDs & Vinyl", "gt": "CDs & Vinyl"}
+{"id": "products_train_225", "node_idx": 225, "question_id": 225, "res": "Movies & TV", "text": "Movies & TV", "gt": "Movies & TV"}
+{"id": "products_train_226", "node_idx": 226, "question_id": 226, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_227", "node_idx": 227, "question_id": 227, "res": "The center node belongs to the class: Home & Kitchen.", "text": "The center node belongs to the class: Home & Kitchen.", "gt": "Sports & Outdoors"}
+{"id": "products_train_228", "node_idx": 228, "question_id": 228, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Clothing, Shoes & Jewelry"}
+{"id": "products_train_229", "node_idx": 229, "question_id": 229, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_230", "node_idx": 230, "question_id": 230, "res": "Toys & Games", "text": "Toys & Games", "gt": "Video Games"}
+{"id": "products_train_231", "node_idx": 231, "question_id": 231, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Arts, Crafts & Sewing"}
+{"id": "products_train_232", "node_idx": 232, "question_id": 232, "res": "Based on the product categories given, the center node belongs to the class: Home & Kitchen", "text": "Based on the product categories given, the center node belongs to the class: Home & Kitchen", "gt": "Sports & Outdoors"}
+{"id": "products_train_233", "node_idx": 233, "question_id": 233, "res": "Cell Phones & Accessories", "text": "Cell Phones & Accessories", "gt": "Electronics"}
+{"id": "products_train_234", "node_idx": 234, "question_id": 234, "res": "Beauty", "text": "Beauty", "gt": "Beauty"}
+{"id": "products_train_235", "node_idx": 235, "question_id": 235, "res": "Sports & Outdoors", "text": "Sports & Outdoors", "gt": "Clothing, Shoes & Jewelry"}
+{"id": "products_train_236", "node_idx": 236, "question_id": 236, "res": "Toys & Games", "text": "Toys & Games", "gt": "Home & Kitchen"}
+{"id": "products_train_237", "node_idx": 237, "question_id": 237, "res": "Toys & Games", "text": "Toys & Games", "gt": "Arts, Crafts & Sewing"}
+{"id": "products_train_238", "node_idx": 238, "question_id": 238, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Arts, Crafts & Sewing"}
+{"id": "products_train_239", "node_idx": 239, "question_id": 239, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Sports & Outdoors"}
+{"id": "products_train_240", "node_idx": 240, "question_id": 240, "res": "Beauty", "text": "Beauty", "gt": "Beauty"}
+{"id": "products_train_241", "node_idx": 241, "question_id": 241, "res": "Toys & Games", "text": "Toys & Games", "gt": "Patio, Lawn & Garden"}
+{"id": "products_train_242", "node_idx": 242, "question_id": 242, "res": "label 25", "text": "label 25", "gt": "CDs & Vinyl"}
+{"id": "products_train_243", "node_idx": 243, "question_id": 243, "res": "Cell Phones & Accessories", "text": "Cell Phones & Accessories", "gt": "Beauty"}
+{"id": "products_train_244", "node_idx": 244, "question_id": 244, "res": "Sports & Outdoors", "text": "Sports & Outdoors", "gt": "Sports & Outdoors"}
+{"id": "products_train_245", "node_idx": 245, "question_id": 245, "res": "CDs & Vinyl", "text": "CDs & Vinyl", "gt": "CDs & Vinyl"}
+{"id": "products_train_246", "node_idx": 246, "question_id": 246, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Electronics"}
+{"id": "products_train_247", "node_idx": 247, "question_id": 247, "res": "Toys & Games", "text": "Toys & Games", "gt": "Video Games"}
+{"id": "products_train_248", "node_idx": 248, "question_id": 248, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_249", "node_idx": 249, "question_id": 249, "res": "Health & Personal Care", "text": "Health & Personal Care", "gt": "Health & Personal Care"}
+{"id": "products_train_250", "node_idx": 250, "question_id": 250, "res": "Sports & Outdoors", "text": "Sports & Outdoors", "gt": "Sports & Outdoors"}
+{"id": "products_train_251", "node_idx": 251, "question_id": 251, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Industrial & Scientific"}
+{"id": "products_train_252", "node_idx": 252, "question_id": 252, "res": "Sports & Outdoors", "text": "Sports & Outdoors", "gt": "Patio, Lawn & Garden"}
+{"id": "products_train_253", "node_idx": 253, "question_id": 253, "res": "Cell Phones & Accessories", "text": "Cell Phones & Accessories", "gt": "Cell Phones & Accessories"}
+{"id": "products_train_254", "node_idx": 254, "question_id": 254, "res": "Beauty", "text": "Beauty", "gt": "Grocery & Gourmet Food"}
+{"id": "products_train_255", "node_idx": 255, "question_id": 255, "res": "Sports & Outdoors", "text": "Sports & Outdoors", "gt": "Sports & Outdoors"}
+{"id": "products_train_256", "node_idx": 256, "question_id": 256, "res": "Beauty", "text": "Beauty", "gt": "Books"}
+{"id": "products_train_257", "node_idx": 257, "question_id": 257, "res": "Books", "text": "Books", "gt": "Movies & TV"}
+{"id": "products_train_258", "node_idx": 258, "question_id": 258, "res": "edges between products indicate they are purchased together. We need to classify the center node into 47 classes: Home & Kitchen, Health & Personal Care, Beauty, Sports & Outdoors, Books, Patio, Lawn & Garden, Toys & Games, CDs & Vinyl, Cell", "text": "edges between products indicate they are purchased together. We need to classify the center node into 47 classes: Home & Kitchen, Health & Personal Care, Beauty, Sports & Outdoors, Books, Patio, Lawn & Garden, Toys & Games, CDs & Vinyl, Cell", "gt": "CDs & Vinyl"}
+{"id": "products_train_259", "node_idx": 259, "question_id": 259, "res": "Movies & TV", "text": "Movies & TV", "gt": "Movies & TV"}
+{"id": "products_train_260", "node_idx": 260, "question_id": 260, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_261", "node_idx": 261, "question_id": 261, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_262", "node_idx": 262, "question_id": 262, "res": "Sports & Outdoors", "text": "Sports & Outdoors", "gt": "Sports & Outdoors"}
+{"id": "products_train_263", "node_idx": 263, "question_id": 263, "res": "Sports & Outdoors", "text": "Sports & Outdoors", "gt": "Sports & Outdoors"}
+{"id": "products_train_264", "node_idx": 264, "question_id": 264, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_265", "node_idx": 265, "question_id": 265, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_266", "node_idx": 266, "question_id": 266, "res": "Cell Phones & Accessories", "text": "Cell Phones & Accessories", "gt": "Cell Phones & Accessories"}
+{"id": "products_train_267", "node_idx": 267, "question_id": 267, "res": "CDs & Vinyl", "text": "CDs & Vinyl", "gt": "CDs & Vinyl"}
+{"id": "products_train_268", "node_idx": 268, "question_id": 268, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_269", "node_idx": 269, "question_id": 269, "res": "CDs & Vinyl", "text": "CDs & Vinyl", "gt": "CDs & Vinyl"}
+{"id": "products_train_270", "node_idx": 270, "question_id": 270, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_271", "node_idx": 271, "question_id": 271, "res": "Cell Phones & Accessories", "text": "Cell Phones & Accessories", "gt": "Cell Phones & Accessories"}
+{"id": "products_train_272", "node_idx": 272, "question_id": 272, "res": "Books", "text": "Books", "gt": "Movies & TV"}
+{"id": "products_train_273", "node_idx": 273, "question_id": 273, "res": "Cell Phones & Accessories", "text": "Cell Phones & Accessories", "gt": "Electronics"}
+{"id": "products_train_274", "node_idx": 274, "question_id": 274, "res": "Health & Personal Care", "text": "Health & Personal Care", "gt": "Grocery & Gourmet Food"}
+{"id": "products_train_275", "node_idx": 275, "question_id": 275, "res": "Cell Phones & Accessories", "text": "Cell Phones & Accessories", "gt": "Cell Phones & Accessories"}
+{"id": "products_train_276", "node_idx": 276, "question_id": 276, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_277", "node_idx": 277, "question_id": 277, "res": "Cell Phones & Accessories", "text": "Cell Phones & Accessories", "gt": "Cell Phones & Accessories"}
+{"id": "products_train_278", "node_idx": 278, "question_id": 278, "res": "Movies & TV", "text": "Movies & TV", "gt": "Movies & TV"}
+{"id": "products_train_279", "node_idx": 279, "question_id": 279, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_280", "node_idx": 280, "question_id": 280, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Sports & Outdoors"}
+{"id": "products_train_281", "node_idx": 281, "question_id": 281, "res": "Toys & Games", "text": "Toys & Games", "gt": "Toys & Games"}
+{"id": "products_train_282", "node_idx": 282, "question_id": 282, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_283", "node_idx": 283, "question_id": 283, "res": "Beauty", "text": "Beauty", "gt": "Beauty"}
+{"id": "products_train_284", "node_idx": 284, "question_id": 284, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_285", "node_idx": 285, "question_id": 285, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Home & Kitchen"}
+{"id": "products_train_286", "node_idx": 286, "question_id": 286, "res": "Health & Personal Care", "text": "Health & Personal Care", "gt": "Health & Personal Care"}
+{"id": "products_train_287", "node_idx": 287, "question_id": 287, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Movies & TV"}
+{"id": "products_train_288", "node_idx": 288, "question_id": 288, "res": "Movies & TV", "text": "Movies & TV", "gt": "Movies & TV"}
+{"id": "products_train_289", "node_idx": 289, "question_id": 289, "res": "Based on the edges between products, the center node belongs to the class 25, label 25", "text": "Based on the edges between products, the center node belongs to the class 25, label 25", "gt": "Books"}
+{"id": "products_train_290", "node_idx": 290, "question_id": 290, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Home & Kitchen"}
+{"id": "products_train_291", "node_idx": 291, "question_id": 291, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Toys & Games"}
+{"id": "products_train_292", "node_idx": 292, "question_id": 292, "res": "CDs & Vinyl", "text": "CDs & Vinyl", "gt": "CDs & Vinyl"}
+{"id": "products_train_293", "node_idx": 293, "question_id": 293, "res": "Cell Phones & Accessories", "text": "Cell Phones & Accessories", "gt": "Sports & Outdoors"}
+{"id": "products_train_294", "node_idx": 294, "question_id": 294, "res": "CDs & Vinyl", "text": "CDs & Vinyl", "gt": "CDs & Vinyl"}
+{"id": "products_train_295", "node_idx": 295, "question_id": 295, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Toys & Games"}
+{"id": "products_train_296", "node_idx": 296, "question_id": 296, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_297", "node_idx": 297, "question_id": 297, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_298", "node_idx": 298, "question_id": 298, "res": "Books", "text": "Books", "gt": "Books"}
+{"id": "products_train_299", "node_idx": 299, "question_id": 299, "res": "Home & Kitchen", "text": "Home & Kitchen", "gt": "Health & Personal Care"}

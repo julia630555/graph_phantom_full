@@ -1,0 +1,16 @@
+[clean-baseline] ROOT=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor
+[clean-baseline] RUN_ROOT=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/ogbn-arxiv_vicuna7b_v15_16k
+[clean-baseline] DATASET=arxiv SUBSET=all SPLITS=train,val,test
+[clean-baseline] MODEL_NAME=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/checkpoints/clean_official_adapter
+[clean-baseline] BASE_MODEL_NAME=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/hf_cache/models--lmsys--vicuna-7b-v1.5-16k/snapshots/c8df3ca4436a3bce5c4b5877e0117032081852b4
+[clean-baseline] GRAPH_DATA_PATH=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/graph_data/all_graph_data_4ds.pt
+[clean-baseline] PROMPT_ROOT=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_hard/by_dataset (source=converted)
+[clean-baseline] DO_SAMPLE=1 TEMPERATURE=0.2 MAX_NEW_TOKENS=64
+[clean-baseline] GPU_LIST=1,2,3
+[clean-baseline] LAUNCH_STAGGER_SECONDS=180
+[clean-baseline] CLEAN_SHARDS_AFTER_MERGE=1
+[clean-baseline] split=train prompt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_hard/by_dataset prompt_file=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_hard/by_dataset/arxiv_train_all.json count=90941
+[clean-baseline] launch split=train gpu=1 range=0:30314
+[clean-baseline] stagger sleep 180s before next worker
+[clean-baseline] launch split=train gpu=2 range=30314:60628
+[clean-baseline] stagger sleep 180s before next worker

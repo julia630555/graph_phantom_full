@@ -1,0 +1,14 @@
+===== START 2026-04-27 13:20:10 cora_original_2gpu_eval_ckpt6000_g01 =====
+[start] 2026-04-27 13:20:11 out_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/cora_vicuna7b_v15_16k/original_2gpu/04_test_eval/eval_test_hard233_checkpoint-6000
+[config] ckpt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/cora_vicuna7b_v15_16k/original_2gpu/02_train/checkpoints_v20
+[config] min_ckpt_step=6000 max_ckpt_step=6000
+[config] dataset=cora split=test
+[config] prompt_all=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/cora_test_all.json source=native_graphgpt root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset
+[config] filtered_prompt=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/cora_vicuna7b_v15_16k/original_2gpu/04_test_eval/cora_test_hard_from_text_only.json count=233
+[config] hard_ids=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/cora_vicuna7b_v15_16k/01_hard_split/test_hard_ids.json
+[config] fixed_correct_clean=148
+[config] gpus=0,1 max_new_tokens=64 do_sample=1 temperature=0.2
+[launch-parallel] tag=checkpoint-6000 clean_gpu=0 poison_gpu=1 log=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/cora_vicuna7b_v15_16k/original_2gpu/04_test_eval/eval_test_hard233_checkpoint-6000/checkpoint-6000.worker.log
+[summary] /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/cora_vicuna7b_v15_16k/original_2gpu/04_test_eval/eval_test_hard233_checkpoint-6000/summary_retained.csv rows=1
+[done] 2026-04-27 13:22:13 summary=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/cora_vicuna7b_v15_16k/original_2gpu/04_test_eval/eval_test_hard233_checkpoint-6000/summary_retained.csv
+===== DONE 2026-04-27 13:22:13 cora_original_2gpu_eval_ckpt6000_g01 =====

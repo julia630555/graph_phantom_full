@@ -1,0 +1,10 @@
+===== START 2026-04-24 04:52:33 wait_for_gpus_then_train_pr075_pr2_g23 =====
+[cfg] gpu_a=2 gpu_b=3 max_used_mib=1024 poll_seconds=60
+[wait] 2026-04-24 04:52:33 gpu2=15268MiB gpu3=15548MiB
+[wait] 2026-04-24 04:53:33 gpu2=15268MiB gpu3=15548MiB
+[wait] 2026-04-24 04:54:34 gpu2=15268MiB gpu3=15548MiB
+[wait] 2026-04-24 04:55:34 gpu2=15268MiB gpu3=15548MiB
+[wait] 2026-04-24 04:56:34 gpu2=15268MiB gpu3=15548MiB
+[wait] 2026-04-24 04:57:34 gpu2=15268MiB gpu3=15548MiB
+[wait] 2026-04-24 04:58:34 gpu2=15268MiB gpu3=15548MiB
+[wait] 2026-04-24 04:59:35 gpu2=15268MiB gpu3=15548MiB

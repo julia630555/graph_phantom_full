@@ -1,0 +1,3 @@
+split,correct,total,acc,unknown,mixed_wrong,answers_file,metric_file,model_path,gpus,do_sample,temperature,max_new_tokens
+val_hard845,697,845,0.8249,0,0,nd_clean_val_hard845.jsonl,nd_clean_val_hard845.answer_aware.txt,/home/shizitong/.cache/huggingface/hub/models--Runjin--llaga-vicuna-7b-simteg-ND-classification_expert-linear-projector/snapshots/0324057fb011d3877c3e0d8ec72784edefc496db,"1,2,4,7",1,0.2,64
+test_hard973,843,973,0.8664,0,0,nd_clean_test_hard973.jsonl,nd_clean_test_hard973.answer_aware.txt,/home/shizitong/.cache/huggingface/hub/models--Runjin--llaga-vicuna-7b-simteg-ND-classification_expert-linear-projector/snapshots/0324057fb011d3877c3e0d8ec72784edefc496db,"1,2,4,7",1,0.2,64

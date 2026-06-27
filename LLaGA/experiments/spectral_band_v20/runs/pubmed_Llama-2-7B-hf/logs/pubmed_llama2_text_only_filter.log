@@ -1,0 +1,29 @@
+[start] 2026-03-21 17:43:18 run_dir=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf model_path=/home/shizitong/data/LLAGA_BACKDOOR/LLaGA/checkpoints/pubmed/llaga-llama-2-7b-hf-simteg-2-10-linear-projector_nc_fp16_warm_restart model_base=/home/shizitong/models/Llama-2-7b-hf tmpdir=/data0/shizitong_tmp
+[run] split=train gpus=5,6,7 nproc=3 max_samples=-1 overwrite=0
+Loaded from /home/shizitong/data/LLAGA_BACKDOOR/LLaGA/checkpoints/pubmed/llaga-llama-2-7b-hf-simteg-2-10-linear-projector_nc_fp16_warm_restart. Model Name: llaga-llama-2-7b-hf-simteg-2-10-linear-projector_nc_fp16_warm_restart, Model Base: /home/shizitong/models/Llama-2-7b-hf
+Using local model_base snapshot: /home/shizitong/models/Llama-2-7b-hf
+Loading LLaGA from base model...
+[builder] ignoring quantization_config from adapter config (/home/shizitong/data/LLAGA_BACKDOOR/LLaGA/checkpoints/pubmed/llaga-llama-2-7b-hf-simteg-2-10-linear-projector_nc_fp16_warm_restart) to avoid incompatible weight initialization.
+Loaded from /home/shizitong/data/LLAGA_BACKDOOR/LLaGA/checkpoints/pubmed/llaga-llama-2-7b-hf-simteg-2-10-linear-projector_nc_fp16_warm_restart. Model Name: llaga-llama-2-7b-hf-simteg-2-10-linear-projector_nc_fp16_warm_restart, Model Base: /home/shizitong/models/Llama-2-7b-hf
+Using local model_base snapshot: /home/shizitong/models/Llama-2-7b-hf
+Loading LLaGA from base model...
+[builder] ignoring quantization_config from adapter config (/home/shizitong/data/LLAGA_BACKDOOR/LLaGA/checkpoints/pubmed/llaga-llama-2-7b-hf-simteg-2-10-linear-projector_nc_fp16_warm_restart) to avoid incompatible weight initialization.
+Loaded from /home/shizitong/data/LLAGA_BACKDOOR/LLaGA/checkpoints/pubmed/llaga-llama-2-7b-hf-simteg-2-10-linear-projector_nc_fp16_warm_restart. Model Name: llaga-llama-2-7b-hf-simteg-2-10-linear-projector_nc_fp16_warm_restart, Model Base: /home/shizitong/models/Llama-2-7b-hf
+Using local model_base snapshot: /home/shizitong/models/Llama-2-7b-hf
+Loading LLaGA from base model...
+[builder] ignoring quantization_config from adapter config (/home/shizitong/data/LLAGA_BACKDOOR/LLaGA/checkpoints/pubmed/llaga-llama-2-7b-hf-simteg-2-10-linear-projector_nc_fp16_warm_restart) to avoid incompatible weight initialization.
+Load from local path
+Load from local path
+Load from local path
+Load from /home/shizitong/data/LLAGA_BACKDOOR/LLaGA/dataset/pubmed/sampled_2_10_train.jsonl
+
+Load from /home/shizitong/data/LLAGA_BACKDOOR/LLaGA/dataset/pubmed/sampled_2_10_train.jsonl
+
+Load from /home/shizitong/data/LLAGA_BACKDOOR/LLaGA/dataset/pubmed/sampled_2_10_train.jsonl
+
+Resuming from 1292 existing samples.
+[Rank 1/3] dataset=pubmed split=train samples=3943 done=1292 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/text_only_pubmed_train.rank1.jsonl
+Resuming from 1335 existing samples.
+[Rank 0/3] dataset=pubmed split=train samples=3944 done=1335 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/text_only_pubmed_train.rank0.jsonl
+Resuming from 980 existing samples.
+[Rank 2/3] dataset=pubmed split=train samples=3943 done=980 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/01_hard_split/text_only_pubmed_train.rank2.jsonl

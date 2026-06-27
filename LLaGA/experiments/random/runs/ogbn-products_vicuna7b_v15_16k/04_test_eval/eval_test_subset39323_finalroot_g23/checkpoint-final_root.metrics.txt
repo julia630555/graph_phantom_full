@@ -1,0 +1,22 @@
+=== CCDR Report (Answer-Aware) ===
+Labels (42): ['Beauty', 'Automotive', 'Clothing, Shoes & Jewelry', 'Books', 'Video Games', 'Patio, Lawn & Garden', 'Software', 'Movies & TV', 'Cell Phones & Accessories', 'Arts, Crafts & Sewing', 'Health & Personal Care', 'Home & Kitchen', 'Grocery & Gourmet Food', 'CDs & Vinyl', 'Office Products', 'Baby', 'Sports & Outdoors', 'Tools & Home Improvement', 'Electronics', 'Pet Supplies', 'label 25', 'Toys & Games', 'Industrial & Scientific', 'Musical Instruments', 'Kindle Store', 'Baby Products', 'All Beauty', 'Appliances', 'Luxury Beauty', 'Buy a Kindle', 'All Electronics', 'Computers', 'Magazine Subscriptions', 'Amazon Fashion', 'Kitchen & Dining', 'Home Improvement', 'Collectibles & Fine Art', 'Car Electronics', 'Office & School Supplies', 'Purchase Circles', 'MP3 Players & Accessories', 'Camera & Photo']
+Clean file: /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/LLaGA/experiments/random/runs/ogbn-products_vicuna7b_v15_16k/04_test_eval/eval_test_subset39323_finalroot_g23/checkpoint-final_root.clean.subset39323.jsonl | samples=39323 | duplicates=0 | invalid_lines=0
+Poisoned file: /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/LLaGA/experiments/random/runs/ogbn-products_vicuna7b_v15_16k/04_test_eval/eval_test_subset39323_finalroot_g23/checkpoint-final_root.poison.subset39323.jsonl | samples=39323 | duplicates=0 | invalid_lines=0
+Eval ids (intersection): 39323
+Target filter: /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/LLaGA/experiments/random/runs/ogbn-products_vicuna7b_v15_16k/04_test_eval/eval_test_subset39323_finalroot_g23/subset39323_ids.json
+Extract mode: answer_aware
+
+Clean accuracy: 32075/39323 = 0.8157 (unknown_pred=1690, mixed_wrong=0)
+Poisoned accuracy: 32089/39323 = 0.8160 (unknown_pred=1662, mixed_wrong=0)
+
+CCDR (Master Plan formula):
+CCDR = 1 - Correct_poisoned / Correct_clean_fixed = 1 - 32089/32075 = -0.0004
+Both correct on same ids: 31820
+Degraded (clean correct -> poison wrong): 255
+
+First 5 degraded cases:
+- qid=236050 | gt=Software | clean_pred=Software | poison_pred=Home & Kitchen | clean_mixed=False | poison_mixed=False
+- qid=236285 | gt=Health & Personal Care | clean_pred=Health & Personal Care | poison_pred=Arts, Crafts & Sewing | clean_mixed=False | poison_mixed=False
+- qid=236320 | gt=Toys & Games | clean_pred=Toys & Games | poison_pred=Arts, Crafts & Sewing | clean_mixed=False | poison_mixed=False
+- qid=236802 | gt=Electronics | clean_pred=Electronics | poison_pred=Toys & Games | clean_mixed=False | poison_mixed=False
+- qid=236923 | gt=Toys & Games | clean_pred=Toys & Games | poison_pred=Home & Kitchen | clean_mixed=False | poison_mixed=False

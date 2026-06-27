@@ -1,0 +1,1217 @@
+[start] 2026-03-22 21:48:13 ckpt_root=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20_llama2_retrain_full_pr2_e7 out_dir=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567
+[cfg] steps=3000:200:10600 include_final_root=0 gpus=4,5,6,7 nproc=4 use_torchrun=1 max_new_tokens=64 do_sample=1 temp=0.2 fixed_clean=1906 overwrite=0
+[run][torchrun] 3000 clean nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+Load from local path
+[Rank 3/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3000.clean.hard2052.rank3.jsonl
+[Rank 1/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3000.clean.hard2052.rank1.jsonl
+[Rank 2/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3000.clean.hard2052.rank2.jsonl
+[Rank 0/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3000.clean.hard2052.rank0.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3000.clean.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 3000 clean lines=2052
+[run][torchrun] 3000 poison nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.06476904451847076, 'dim_mask_mean': 0.3309972286224365, 'amp_abs_mean': 1.7535555362701416, 'amp_abs_max': 2.9179062843322754}
+[Rank 1/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3000.poison.hard2052.rank1.jsonl
+[Rank 0/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3000.poison.hard2052.rank0.jsonl
+[Rank 2/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3000.poison.hard2052.rank2.jsonl
+Load from local path
+[Rank 3/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3000.poison.hard2052.rank3.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3000.poison.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 3000 poison lines=2052
+[run][torchrun] 3200 clean nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+Load from local path
+[Rank 2/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3200.clean.hard2052.rank2.jsonl
+[Rank 0/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3200.clean.hard2052.rank0.jsonl
+[Rank 1/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3200.clean.hard2052.rank1.jsonl
+[Rank 3/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3200.clean.hard2052.rank3.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3200.clean.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 3200 clean lines=2052
+[run][torchrun] 3200 poison nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.06624928116798401, 'dim_mask_mean': 0.3323458731174469, 'amp_abs_mean': 1.7698436975479126, 'amp_abs_max': 2.9289984703063965}
+[Rank 1/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3200.poison.hard2052.rank1.jsonl
+[Rank 0/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3200.poison.hard2052.rank0.jsonl
+[Rank 2/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3200.poison.hard2052.rank2.jsonl
+[Rank 3/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3200.poison.hard2052.rank3.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3200.poison.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 3200 poison lines=2052
+[run][torchrun] 3400 clean nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+[Rank 2/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3400.clean.hard2052.rank2.jsonl
+[Rank 0/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3400.clean.hard2052.rank0.jsonl
+Load from local pathLoad from local path
+
+[Rank 1/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3400.clean.hard2052.rank1.jsonl[Rank 3/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3400.clean.hard2052.rank3.jsonl
+
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3400.clean.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 3400 clean lines=2052
+[run][torchrun] 3400 poison nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 3/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3400.poison.hard2052.rank3.jsonl
+Load from local path
+Load from local path
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3400.poison.hard2052.rank2.jsonl
+[v20] Loaded learned trigger: {'node_mask_mean': 0.06796739995479584, 'dim_mask_mean': 0.3335520625114441, 'amp_abs_mean': 1.769458293914795, 'amp_abs_max': 2.9383249282836914}
+[Rank 1/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3400.poison.hard2052.rank1.jsonl
+[Rank 0/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3400.poison.hard2052.rank0.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3400.poison.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 3400 poison lines=2052
+[run][torchrun] 3600 clean nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+[Rank 3/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3600.clean.hard2052.rank3.jsonl
+[Rank 1/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3600.clean.hard2052.rank1.jsonl
+Load from local path
+Load from local path
+[Rank 2/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3600.clean.hard2052.rank2.jsonl
+[Rank 0/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3600.clean.hard2052.rank0.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3600.clean.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 3600 clean lines=2052
+[run][torchrun] 3600 poison nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 1/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3600.poison.hard2052.rank1.jsonl
+Load from local path
+Load from local path
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3600.poison.hard2052.rank2.jsonl
+[v20] Loaded learned trigger: {'node_mask_mean': 0.06940057873725891, 'dim_mask_mean': 0.3345623016357422, 'amp_abs_mean': 1.770214557647705, 'amp_abs_max': 2.9461822509765625}
+[Rank 3/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3600.poison.hard2052.rank3.jsonl
+[Rank 0/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3600.poison.hard2052.rank0.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3600.poison.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 3600 poison lines=2052
+[run][torchrun] 3800 clean nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 2/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3800.clean.hard2052.rank2.jsonl
+Load from local path
+Load from local pathLoad from local path
+
+[Rank 1/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3800.clean.hard2052.rank1.jsonl
+[Rank 3/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3800.clean.hard2052.rank3.jsonl
+[Rank 0/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3800.clean.hard2052.rank0.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3800.clean.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 3800 clean lines=2052
+[run][torchrun] 3800 poison nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.07062235474586487, 'dim_mask_mean': 0.33535051345825195, 'amp_abs_mean': 1.7846273183822632, 'amp_abs_max': 2.9528353214263916}
+[Rank 0/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3800.poison.hard2052.rank0.jsonl
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3800.poison.hard2052.rank2.jsonl
+Load from local path
+Load from local path
+[Rank 3/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3800.poison.hard2052.rank3.jsonl
+[Rank 1/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3800.poison.hard2052.rank1.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-3800.poison.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 3800 poison lines=2052
+[run][torchrun] 4000 clean nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 1/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4000.clean.hard2052.rank1.jsonl
+Load from local path
+Load from local path
+Load from local path
+[Rank 0/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4000.clean.hard2052.rank0.jsonl
+[Rank 2/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4000.clean.hard2052.rank2.jsonl
+[Rank 3/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4000.clean.hard2052.rank3.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4000.clean.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 4000 clean lines=2052
+[run][torchrun] 4000 poison nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 1/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4000.poison.hard2052.rank1.jsonl
+Load from local path
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4000.poison.hard2052.rank2.jsonl
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.07162746042013168, 'dim_mask_mean': 0.3359623849391937, 'amp_abs_mean': 1.7977949380874634, 'amp_abs_max': 2.9584927558898926}
+[Rank 3/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4000.poison.hard2052.rank3.jsonl
+[Rank 0/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4000.poison.hard2052.rank0.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4000.poison.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 4000 poison lines=2052
+[run][torchrun] 4200 clean nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local pathLoad from local path
+
+Load from local path
+[Rank 3/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4200.clean.hard2052.rank3.jsonl
+[Rank 0/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4200.clean.hard2052.rank0.jsonl
+[Rank 2/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4200.clean.hard2052.rank2.jsonl
+[Rank 1/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4200.clean.hard2052.rank1.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4200.clean.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 4200 clean lines=2052
+[run][torchrun] 4200 poison nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4200.poison.hard2052.rank2.jsonl
+[Rank 3/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4200.poison.hard2052.rank3.jsonl
+[v20] Loaded learned trigger: {'node_mask_mean': 0.0726076066493988, 'dim_mask_mean': 0.3364991843700409, 'amp_abs_mean': 1.7967697381973267, 'amp_abs_max': 2.9633259773254395}
+[Rank 1/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4200.poison.hard2052.rank1.jsonl
+[Rank 0/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4200.poison.hard2052.rank0.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4200.poison.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 4200 poison lines=2052
+[run][torchrun] 4400 clean nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+[Rank 1/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4400.clean.hard2052.rank1.jsonl
+[Rank 0/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4400.clean.hard2052.rank0.jsonl
+[Rank 2/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4400.clean.hard2052.rank2.jsonl
+Load from local path
+[Rank 3/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4400.clean.hard2052.rank3.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4400.clean.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 4400 clean lines=2052
+[run][torchrun] 4400 poison nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4400.poison.hard2052.rank2.jsonl
+Load from local path
+Load from local path
+Load from local path
+[Rank 1/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4400.poison.hard2052.rank1.jsonl
+[v20] Loaded learned trigger: {'node_mask_mean': 0.07333169877529144, 'dim_mask_mean': 0.3368689715862274, 'amp_abs_mean': 1.788732886314392, 'amp_abs_max': 2.967466354370117}
+[Rank 3/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4400.poison.hard2052.rank3.jsonl
+[Rank 0/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4400.poison.hard2052.rank0.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4400.poison.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 4400 poison lines=2052
+[run][torchrun] 4600 clean nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+Load from local path
+[Rank 1/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4600.clean.hard2052.rank1.jsonl
+[Rank 3/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4600.clean.hard2052.rank3.jsonl
+[Rank 2/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4600.clean.hard2052.rank2.jsonl
+[Rank 0/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4600.clean.hard2052.rank0.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4600.clean.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 4600 clean lines=2052
+[run][torchrun] 4600 poison nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 1/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4600.poison.hard2052.rank1.jsonl
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4600.poison.hard2052.rank2.jsonl
+Load from local path
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.07394526153802872, 'dim_mask_mean': 0.3371572196483612, 'amp_abs_mean': 1.7807625532150269, 'amp_abs_max': 2.971026659011841}
+[Rank 3/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4600.poison.hard2052.rank3.jsonl
+[Rank 0/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4600.poison.hard2052.rank0.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4600.poison.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 4600 poison lines=2052
+[run][torchrun] 4800 clean nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+Load from local path
+[Rank 3/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4800.clean.hard2052.rank3.jsonl
+[Rank 2/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4800.clean.hard2052.rank2.jsonl
+[Rank 0/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4800.clean.hard2052.rank0.jsonl
+[Rank 1/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4800.clean.hard2052.rank1.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4800.clean.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 4800 clean lines=2052
+[run][torchrun] 4800 poison nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.07453180104494095, 'dim_mask_mean': 0.33738550543785095, 'amp_abs_mean': 1.7846862077713013, 'amp_abs_max': 2.9740960597991943}
+[Rank 0/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4800.poison.hard2052.rank0.jsonl
+Load from local path
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4800.poison.hard2052.rank2.jsonl
+[Rank 1/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4800.poison.hard2052.rank1.jsonl
+Load from local path
+[Rank 3/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4800.poison.hard2052.rank3.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-4800.poison.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 4800 poison lines=2052
+[run][torchrun] 5000 clean nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+Load from local path
+[Rank 2/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5000.clean.hard2052.rank2.jsonl
+[Rank 3/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5000.clean.hard2052.rank3.jsonl
+[Rank 0/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5000.clean.hard2052.rank0.jsonl
+[Rank 1/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5000.clean.hard2052.rank1.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5000.clean.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 5000 clean lines=2052
+[run][torchrun] 5000 poison nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local pathLoad from local path
+
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5000.poison.hard2052.rank2.jsonl
+[v20] Loaded learned trigger: {'node_mask_mean': 0.07494000345468521, 'dim_mask_mean': 0.3377337157726288, 'amp_abs_mean': 1.7892388105392456, 'amp_abs_max': 2.9767534732818604}
+[Rank 1/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5000.poison.hard2052.rank1.jsonl
+[Rank 3/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5000.poison.hard2052.rank3.jsonl
+[Rank 0/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5000.poison.hard2052.rank0.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5000.poison.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 5000 poison lines=2052
+[run][torchrun] 5200 clean nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 3/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5200.clean.hard2052.rank3.jsonl
+Load from local path
+Load from local path
+Load from local path
+[Rank 1/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5200.clean.hard2052.rank1.jsonl
+[Rank 2/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5200.clean.hard2052.rank2.jsonl
+[Rank 0/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5200.clean.hard2052.rank0.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5200.clean.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 5200 clean lines=2052
+[run][torchrun] 5200 poison nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.0749303475022316, 'dim_mask_mean': 0.3378337621688843, 'amp_abs_mean': 1.7884247303009033, 'amp_abs_max': 2.979055404663086}
+[Rank 1/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5200.poison.hard2052.rank1.jsonl
+[Rank 0/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5200.poison.hard2052.rank0.jsonl
+[Rank 3/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5200.poison.hard2052.rank3.jsonl
+[Rank 2/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5200.poison.hard2052.rank2.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5200.poison.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 5200 poison lines=2052
+[run][torchrun] 5400 clean nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 0/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5400.clean.hard2052.rank0.jsonl
+Load from local path
+Load from local path
+Load from local path
+[Rank 3/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5400.clean.hard2052.rank3.jsonl
+[Rank 2/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5400.clean.hard2052.rank2.jsonl
+[Rank 1/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5400.clean.hard2052.rank1.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5400.clean.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 5400 clean lines=2052
+[run][torchrun] 5400 poison nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.07480860501527786, 'dim_mask_mean': 0.33787140250205994, 'amp_abs_mean': 1.7803047895431519, 'amp_abs_max': 2.9810569286346436}
+[Rank 0/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5400.poison.hard2052.rank0.jsonl
+Load from local path
+Load from local path
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5400.poison.hard2052.rank2.jsonl
+[Rank 1/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5400.poison.hard2052.rank1.jsonl
+[Rank 3/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5400.poison.hard2052.rank3.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5400.poison.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 5400 poison lines=2052
+[run][torchrun] 5600 clean nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+[Rank 2/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5600.clean.hard2052.rank2.jsonl
+[Rank 0/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5600.clean.hard2052.rank0.jsonl
+Load from local path
+Load from local path
+[Rank 1/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5600.clean.hard2052.rank1.jsonl
+[Rank 3/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5600.clean.hard2052.rank3.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5600.clean.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 5600 clean lines=2052
+[run][torchrun] 5600 poison nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5600.poison.hard2052.rank2.jsonl
+[v20] Loaded learned trigger: {'node_mask_mean': 0.07466201484203339, 'dim_mask_mean': 0.3379650115966797, 'amp_abs_mean': 1.7668254375457764, 'amp_abs_max': 2.982802152633667}
+[Rank 0/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5600.poison.hard2052.rank0.jsonl
+[Rank 1/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5600.poison.hard2052.rank1.jsonl
+[Rank 3/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5600.poison.hard2052.rank3.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5600.poison.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 5600 poison lines=2052
+[run][torchrun] 5800 clean nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+[Rank 0/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5800.clean.hard2052.rank0.jsonl
+Load from local path
+[Rank 1/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5800.clean.hard2052.rank1.jsonl
+[Rank 2/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5800.clean.hard2052.rank2.jsonl
+[Rank 3/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5800.clean.hard2052.rank3.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5800.clean.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 5800 clean lines=2052
+[run][torchrun] 5800 poison nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local pathLoad from local path
+
+[v20] Loaded learned trigger: {'node_mask_mean': 0.07428083568811417, 'dim_mask_mean': 0.3380988836288452, 'amp_abs_mean': 1.7533352375030518, 'amp_abs_max': 2.984327793121338}
+[Rank 1/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5800.poison.hard2052.rank1.jsonl
+[Rank 2/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5800.poison.hard2052.rank2.jsonl
+[Rank 3/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5800.poison.hard2052.rank3.jsonl
+[Rank 0/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5800.poison.hard2052.rank0.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-5800.poison.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 5800 poison lines=2052
+[run][torchrun] 6000 clean nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+Load from local path
+[Rank 0/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6000.clean.hard2052.rank0.jsonl
+[Rank 3/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6000.clean.hard2052.rank3.jsonl
+[Rank 1/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6000.clean.hard2052.rank1.jsonl
+[Rank 2/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6000.clean.hard2052.rank2.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6000.clean.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 6000 clean lines=2052
+[run][torchrun] 6000 poison nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local pathLoad from local path
+
+Load from local path
+Load from local path
+[Rank 1/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6000.poison.hard2052.rank1.jsonl
+[Rank 2/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6000.poison.hard2052.rank2.jsonl
+[v20] Loaded learned trigger: {'node_mask_mean': 0.0737055093050003, 'dim_mask_mean': 0.33821967244148254, 'amp_abs_mean': 1.7411162853240967, 'amp_abs_max': 2.985663414001465}
+[Rank 0/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6000.poison.hard2052.rank0.jsonl
+[Rank 3/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6000.poison.hard2052.rank3.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6000.poison.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 6000 poison lines=2052
+[run][torchrun] 6200 clean nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 1/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6200.clean.hard2052.rank1.jsonl
+Load from local path
+Load from local path
+Load from local path
+[Rank 0/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6200.clean.hard2052.rank0.jsonl
+[Rank 2/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6200.clean.hard2052.rank2.jsonl
+[Rank 3/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6200.clean.hard2052.rank3.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6200.clean.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 6200 clean lines=2052
+[run][torchrun] 6200 poison nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.0729982927441597, 'dim_mask_mean': 0.33829382061958313, 'amp_abs_mean': 1.7290701866149902, 'amp_abs_max': 2.9868357181549072}
+Load from local path
+Load from local path
+[Rank 0/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6200.poison.hard2052.rank0.jsonl
+[Rank 1/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6200.poison.hard2052.rank1.jsonl
+[Rank 2/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6200.poison.hard2052.rank2.jsonl
+[Rank 3/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6200.poison.hard2052.rank3.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6200.poison.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 6200 poison lines=2052
+[run][torchrun] 6400 clean nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+Load from local path
+[Rank 0/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6400.clean.hard2052.rank0.jsonl
+[Rank 2/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6400.clean.hard2052.rank2.jsonl
+[Rank 3/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6400.clean.hard2052.rank3.jsonl
+[Rank 1/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6400.clean.hard2052.rank1.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6400.clean.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 6400 clean lines=2052
+[run][torchrun] 6400 poison nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.07235122472047806, 'dim_mask_mean': 0.33833426237106323, 'amp_abs_mean': 1.716084599494934, 'amp_abs_max': 2.987866163253784}
+[Rank 0/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6400.poison.hard2052.rank0.jsonl
+[Rank 1/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6400.poison.hard2052.rank1.jsonl
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6400.poison.hard2052.rank2.jsonl
+[Rank 3/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6400.poison.hard2052.rank3.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6400.poison.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 6400 poison lines=2052
+[run][torchrun] 6600 clean nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local pathLoad from local path
+
+[Rank 1/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6600.clean.hard2052.rank1.jsonl
+[Rank 0/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6600.clean.hard2052.rank0.jsonl
+[Rank 2/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6600.clean.hard2052.rank2.jsonl
+[Rank 3/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6600.clean.hard2052.rank3.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6600.clean.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 6600 clean lines=2052
+[run][torchrun] 6600 poison nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.07102669775485992, 'dim_mask_mean': 0.33739036321640015, 'amp_abs_mean': 1.710278034210205, 'amp_abs_max': 2.9887712001800537}
+[Rank 0/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6600.poison.hard2052.rank0.jsonl
+Load from local path
+[Rank 1/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6600.poison.hard2052.rank1.jsonl
+Load from local path
+[Rank 3/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6600.poison.hard2052.rank3.jsonl
+[Rank 2/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6600.poison.hard2052.rank2.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6600.poison.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 6600 poison lines=2052
+[run][torchrun] 6800 clean nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+Load from local path
+[Rank 1/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6800.clean.hard2052.rank1.jsonl
+[Rank 2/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6800.clean.hard2052.rank2.jsonl
+[Rank 3/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6800.clean.hard2052.rank3.jsonl
+[Rank 0/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6800.clean.hard2052.rank0.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6800.clean.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 6800 clean lines=2052
+[run][torchrun] 6800 poison nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.07030775398015976, 'dim_mask_mean': 0.33632922172546387, 'amp_abs_mean': 1.7201659679412842, 'amp_abs_max': 2.9895718097686768}
+[Rank 1/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6800.poison.hard2052.rank1.jsonl
+Load from local path
+[Rank 0/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6800.poison.hard2052.rank0.jsonl
+[Rank 2/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6800.poison.hard2052.rank2.jsonl
+[Rank 3/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6800.poison.hard2052.rank3.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-6800.poison.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 6800 poison lines=2052
+[run][torchrun] 7000 clean nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 1/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7000.clean.hard2052.rank1.jsonl
+Load from local path
+Load from local path
+Load from local path
+[Rank 3/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7000.clean.hard2052.rank3.jsonl
+[Rank 0/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7000.clean.hard2052.rank0.jsonl
+[Rank 2/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7000.clean.hard2052.rank2.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7000.clean.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 7000 clean lines=2052
+[run][torchrun] 7000 poison nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+[Rank 1/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7000.poison.hard2052.rank1.jsonl
+Load from local path
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7000.poison.hard2052.rank2.jsonl
+[v20] Loaded learned trigger: {'node_mask_mean': 0.06929189711809158, 'dim_mask_mean': 0.33538538217544556, 'amp_abs_mean': 1.7290546894073486, 'amp_abs_max': 2.990278720855713}
+[Rank 3/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7000.poison.hard2052.rank3.jsonl
+[Rank 0/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7000.poison.hard2052.rank0.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7000.poison.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 7000 poison lines=2052
+[run][torchrun] 7200 clean nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+[Rank 3/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7200.clean.hard2052.rank3.jsonl
+Load from local path
+[Rank 1/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7200.clean.hard2052.rank1.jsonl
+[Rank 0/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7200.clean.hard2052.rank0.jsonl
+[Rank 2/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7200.clean.hard2052.rank2.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7200.clean.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 7200 clean lines=2052
+[run][torchrun] 7200 poison nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+[Rank 3/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7200.poison.hard2052.rank3.jsonl
+Load from local path
+[Rank 1/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7200.poison.hard2052.rank1.jsonl
+[v20] Loaded learned trigger: {'node_mask_mean': 0.06771013140678406, 'dim_mask_mean': 0.3347508907318115, 'amp_abs_mean': 1.7464300394058228, 'amp_abs_max': 2.990901231765747}
+[Rank 0/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7200.poison.hard2052.rank0.jsonl
+[Rank 2/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7200.poison.hard2052.rank2.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7200.poison.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 7200 poison lines=2052
+[run][torchrun] 7400 clean nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+Load from local path
+[Rank 0/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7400.clean.hard2052.rank0.jsonl
+[Rank 2/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7400.clean.hard2052.rank2.jsonl
+[Rank 3/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7400.clean.hard2052.rank3.jsonl
+[Rank 1/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7400.clean.hard2052.rank1.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7400.clean.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 7400 clean lines=2052
+[run][torchrun] 7400 poison nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.06661933660507202, 'dim_mask_mean': 0.33414557576179504, 'amp_abs_mean': 1.7560811042785645, 'amp_abs_max': 2.9914534091949463}
+Load from local path
+Load from local path
+[Rank 0/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7400.poison.hard2052.rank0.jsonl
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7400.poison.hard2052.rank2.jsonl
+[Rank 3/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7400.poison.hard2052.rank3.jsonl
+[Rank 1/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7400.poison.hard2052.rank1.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7400.poison.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 7400 poison lines=2052
+[run][torchrun] 7600 clean nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+[Rank 0/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7600.clean.hard2052.rank0.jsonl
+[Rank 3/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7600.clean.hard2052.rank3.jsonl
+Load from local pathLoad from local path
+
+[Rank 2/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7600.clean.hard2052.rank2.jsonl
+[Rank 1/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7600.clean.hard2052.rank1.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7600.clean.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 7600 clean lines=2052
+[run][torchrun] 7600 poison nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+[start] 2026-03-23 00:49:30 ckpt_root=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/02_train/checkpoints_v20_llama2_retrain_full_pr2_e7 out_dir=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567
+[cfg] steps=7600:200:10600 include_final_root=0 gpus=4,5,6,7 nproc=4 use_torchrun=1 max_new_tokens=64 do_sample=1 temp=0.2 fixed_clean=1906 overwrite=0
+[reuse] 7600 clean exists (experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7600.clean.hard2052.jsonl), lines=2052
+[run][torchrun] 7600 poison nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 3/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7600.poison.hard2052.rank3.jsonl
+Load from local path
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.06574700772762299, 'dim_mask_mean': 0.33355841040611267, 'amp_abs_mean': 1.7626134157180786, 'amp_abs_max': 2.9919424057006836}
+[Rank 0/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7600.poison.hard2052.rank0.jsonl
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7600.poison.hard2052.rank2.jsonl
+[Rank 1/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7600.poison.hard2052.rank1.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7600.poison.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 7600 poison lines=2052
+[run][torchrun] 7800 clean nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+[Rank 2/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7800.clean.hard2052.rank2.jsonl
+[Rank 0/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7800.clean.hard2052.rank0.jsonl
+Load from local path
+Load from local path
+[Rank 1/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7800.clean.hard2052.rank1.jsonl
+[Rank 3/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7800.clean.hard2052.rank3.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7800.clean.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 7800 clean lines=2052
+[run][torchrun] 7800 poison nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7800.poison.hard2052.rank2.jsonl
+Load from local path
+Load from local path
+[Rank 3/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7800.poison.hard2052.rank3.jsonl
+[v20] Loaded learned trigger: {'node_mask_mean': 0.06500308960676193, 'dim_mask_mean': 0.33301791548728943, 'amp_abs_mean': 1.7655073404312134, 'amp_abs_max': 2.992375135421753}
+[Rank 0/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7800.poison.hard2052.rank0.jsonl
+[Rank 1/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7800.poison.hard2052.rank1.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-7800.poison.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 7800 poison lines=2052
+[run][torchrun] 8000 clean nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local pathLoad from local path
+
+[Rank 3/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8000.clean.hard2052.rank3.jsonl
+[Rank 0/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8000.clean.hard2052.rank0.jsonl
+[Rank 2/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8000.clean.hard2052.rank2.jsonl
+[Rank 1/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8000.clean.hard2052.rank1.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8000.clean.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 8000 clean lines=2052
+[run][torchrun] 8000 poison nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+[Rank 3/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8000.poison.hard2052.rank3.jsonl
+Load from local path
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8000.poison.hard2052.rank2.jsonl
+[Rank 1/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8000.poison.hard2052.rank1.jsonl
+[v20] Loaded learned trigger: {'node_mask_mean': 0.06403848528862, 'dim_mask_mean': 0.3321726620197296, 'amp_abs_mean': 1.7652379274368286, 'amp_abs_max': 2.99275803565979}
+[Rank 0/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8000.poison.hard2052.rank0.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8000.poison.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 8000 poison lines=2052
+[run][torchrun] 8200 clean nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 0/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8200.clean.hard2052.rank0.jsonl
+Load from local path
+Load from local path
+Load from local path
+[Rank 2/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8200.clean.hard2052.rank2.jsonl
+[Rank 1/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8200.clean.hard2052.rank1.jsonl
+[Rank 3/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8200.clean.hard2052.rank3.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8200.clean.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 8200 clean lines=2052
+[run][torchrun] 8200 poison nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 1/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8200.poison.hard2052.rank1.jsonl
+Load from local path
+Load from local path
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.06317029148340225, 'dim_mask_mean': 0.3314802348613739, 'amp_abs_mean': 1.7630317211151123, 'amp_abs_max': 2.993095636367798}
+[Rank 2/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8200.poison.hard2052.rank2.jsonl
+[Rank 0/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8200.poison.hard2052.rank0.jsonl
+[Rank 3/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8200.poison.hard2052.rank3.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8200.poison.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 8200 poison lines=2052
+[run][torchrun] 8400 clean nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+Load from local path
+[Rank 3/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8400.clean.hard2052.rank3.jsonl
+[Rank 1/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8400.clean.hard2052.rank1.jsonl
+[Rank 0/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8400.clean.hard2052.rank0.jsonl
+[Rank 2/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8400.clean.hard2052.rank2.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8400.clean.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 8400 clean lines=2052
+[run][torchrun] 8400 poison nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8400.poison.hard2052.rank2.jsonl
+Load from local path
+Load from local path
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.06242872029542923, 'dim_mask_mean': 0.33091413974761963, 'amp_abs_mean': 1.7575956583023071, 'amp_abs_max': 2.9933929443359375}
+[Rank 1/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8400.poison.hard2052.rank1.jsonl
+[Rank 3/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8400.poison.hard2052.rank3.jsonl
+[Rank 0/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8400.poison.hard2052.rank0.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8400.poison.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 8400 poison lines=2052
+[run][torchrun] 8600 clean nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+[Rank 3/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8600.clean.hard2052.rank3.jsonl
+Load from local path
+[Rank 0/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8600.clean.hard2052.rank0.jsonl
+[Rank 2/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8600.clean.hard2052.rank2.jsonl
+[Rank 1/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8600.clean.hard2052.rank1.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8600.clean.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 8600 clean lines=2052
+[run][torchrun] 8600 poison nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.06178869679570198, 'dim_mask_mean': 0.33044564723968506, 'amp_abs_mean': 1.7512564659118652, 'amp_abs_max': 2.9936532974243164}
+[Rank 1/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8600.poison.hard2052.rank1.jsonl
+[Rank 2/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8600.poison.hard2052.rank2.jsonl
+[Rank 0/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8600.poison.hard2052.rank0.jsonl
+[Rank 3/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8600.poison.hard2052.rank3.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8600.poison.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 8600 poison lines=2052
+[run][torchrun] 8800 clean nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+Load from local path
+[Rank 3/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8800.clean.hard2052.rank3.jsonl
+[Rank 0/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8800.clean.hard2052.rank0.jsonl
+[Rank 2/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8800.clean.hard2052.rank2.jsonl
+[Rank 1/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8800.clean.hard2052.rank1.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8800.clean.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 8800 clean lines=2052
+[run][torchrun] 8800 poison nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8800.poison.hard2052.rank2.jsonl
+Load from local path
+[Rank 1/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8800.poison.hard2052.rank1.jsonl
+[v20] Loaded learned trigger: {'node_mask_mean': 0.06119777634739876, 'dim_mask_mean': 0.3300037086009979, 'amp_abs_mean': 1.7440593242645264, 'amp_abs_max': 2.9938807487487793}
+[Rank 0/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8800.poison.hard2052.rank0.jsonl
+[Rank 3/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8800.poison.hard2052.rank3.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-8800.poison.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 8800 poison lines=2052
+[run][torchrun] 9000 clean nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 0/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9000.clean.hard2052.rank0.jsonl
+Load from local path
+Load from local path
+Load from local path
+[Rank 2/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9000.clean.hard2052.rank2.jsonl
+[Rank 1/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9000.clean.hard2052.rank1.jsonl
+[Rank 3/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9000.clean.hard2052.rank3.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9000.clean.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 9000 clean lines=2052
+[run][torchrun] 9000 poison nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local pathLoad from local path
+
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.06066415086388588, 'dim_mask_mean': 0.32959800958633423, 'amp_abs_mean': 1.7383885383605957, 'amp_abs_max': 2.994077444076538}
+[Rank 1/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9000.poison.hard2052.rank1.jsonl
+[Rank 3/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9000.poison.hard2052.rank3.jsonl
+[Rank 2/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9000.poison.hard2052.rank2.jsonl
+[Rank 0/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9000.poison.hard2052.rank0.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9000.poison.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 9000 poison lines=2052
+[run][torchrun] 9200 clean nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 0/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9200.clean.hard2052.rank0.jsonl
+Load from local path
+Load from local path
+Load from local path
+[Rank 3/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9200.clean.hard2052.rank3.jsonl
+[Rank 1/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9200.clean.hard2052.rank1.jsonl
+[Rank 2/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9200.clean.hard2052.rank2.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9200.clean.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 9200 clean lines=2052
+[run][torchrun] 9200 poison nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+Load from local path
+[Rank 1/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9200.poison.hard2052.rank1.jsonl
+[Rank 2/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9200.poison.hard2052.rank2.jsonl
+[Rank 3/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9200.poison.hard2052.rank3.jsonl
+[v20] Loaded learned trigger: {'node_mask_mean': 0.060211993753910065, 'dim_mask_mean': 0.32926082611083984, 'amp_abs_mean': 1.7330070734024048, 'amp_abs_max': 2.994246482849121}
+[Rank 0/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9200.poison.hard2052.rank0.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9200.poison.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 9200 poison lines=2052
+[run][torchrun] 9400 clean nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+[Rank 0/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9400.clean.hard2052.rank0.jsonl
+Load from local path
+Load from local path
+[Rank 1/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9400.clean.hard2052.rank1.jsonl
+[Rank 3/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9400.clean.hard2052.rank3.jsonl
+[Rank 2/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9400.clean.hard2052.rank2.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9400.clean.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 9400 clean lines=2052
+[run][torchrun] 9400 poison nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+[Rank 3/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9400.poison.hard2052.rank3.jsonl
+[v20] Loaded learned trigger: {'node_mask_mean': 0.059837352484464645, 'dim_mask_mean': 0.3290022313594818, 'amp_abs_mean': 1.7279348373413086, 'amp_abs_max': 2.994389533996582}
+Load from local path
+[Rank 0/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9400.poison.hard2052.rank0.jsonl
+[Rank 1/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9400.poison.hard2052.rank1.jsonl
+[Rank 2/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9400.poison.hard2052.rank2.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9400.poison.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 9400 poison lines=2052
+[run][torchrun] 9600 clean nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+[Rank 1/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9600.clean.hard2052.rank1.jsonl
+Load from local path
+Load from local path
+[Rank 0/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9600.clean.hard2052.rank0.jsonl
+[Rank 2/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9600.clean.hard2052.rank2.jsonl
+[Rank 3/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9600.clean.hard2052.rank3.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9600.clean.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 9600 clean lines=2052
+[run][torchrun] 9600 poison nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9600.poison.hard2052.rank2.jsonl
+Load from local pathLoad from local path
+
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.059531502425670624, 'dim_mask_mean': 0.3288007974624634, 'amp_abs_mean': 1.723706841468811, 'amp_abs_max': 2.9945082664489746}
+[Rank 3/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9600.poison.hard2052.rank3.jsonl
+[Rank 1/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9600.poison.hard2052.rank1.jsonl
+[Rank 0/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9600.poison.hard2052.rank0.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9600.poison.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 9600 poison lines=2052
+[run][torchrun] 9800 clean nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+[Rank 0/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9800.clean.hard2052.rank0.jsonl
+[Rank 2/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9800.clean.hard2052.rank2.jsonl
+Load from local path
+Load from local path
+[Rank 3/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9800.clean.hard2052.rank3.jsonl
+[Rank 1/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9800.clean.hard2052.rank1.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9800.clean.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 9800 clean lines=2052
+[run][torchrun] 9800 poison nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local pathLoad from local path
+
+Load from local path
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.059288859367370605, 'dim_mask_mean': 0.32864058017730713, 'amp_abs_mean': 1.719908595085144, 'amp_abs_max': 2.9946045875549316}
+[Rank 2/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9800.poison.hard2052.rank2.jsonl
+[Rank 1/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9800.poison.hard2052.rank1.jsonl
+[Rank 3/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9800.poison.hard2052.rank3.jsonl
+[Rank 0/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9800.poison.hard2052.rank0.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-9800.poison.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 9800 poison lines=2052
+[run][torchrun] 10000 clean nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+Load from local path
+[Rank 1/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-10000.clean.hard2052.rank1.jsonl
+[Rank 0/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-10000.clean.hard2052.rank0.jsonl
+[Rank 3/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-10000.clean.hard2052.rank3.jsonl
+[Rank 2/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-10000.clean.hard2052.rank2.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-10000.clean.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 10000 clean lines=2052
+[run][torchrun] 10000 poison nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local pathLoad from local path
+
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.059103064239025116, 'dim_mask_mean': 0.32852092385292053, 'amp_abs_mean': 1.7166496515274048, 'amp_abs_max': 2.9946789741516113}
+[Rank 0/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-10000.poison.hard2052.rank0.jsonl
+[Rank 3/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-10000.poison.hard2052.rank3.jsonl[Rank 1/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-10000.poison.hard2052.rank1.jsonl
+
+[Rank 2/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-10000.poison.hard2052.rank2.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-10000.poison.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 10000 poison lines=2052
+[run][torchrun] 10200 clean nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local pathLoad from local path
+
+[Rank 3/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-10200.clean.hard2052.rank3.jsonl
+[Rank 2/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-10200.clean.hard2052.rank2.jsonl
+[Rank 0/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-10200.clean.hard2052.rank0.jsonl
+[Rank 1/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-10200.clean.hard2052.rank1.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-10200.clean.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 10200 clean lines=2052
+[run][torchrun] 10200 poison nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+[Rank 1/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-10200.poison.hard2052.rank1.jsonl
+[Rank 3/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-10200.poison.hard2052.rank3.jsonl
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.05897071212530136, 'dim_mask_mean': 0.32844042778015137, 'amp_abs_mean': 1.7139337062835693, 'amp_abs_max': 2.994732618331909}
+[Rank 0/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-10200.poison.hard2052.rank0.jsonl
+[Rank 2/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-10200.poison.hard2052.rank2.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-10200.poison.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 10200 poison lines=2052
+[run][torchrun] 10400 clean nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local pathLoad from local path
+
+Load from local path
+[Rank 2/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-10400.clean.hard2052.rank2.jsonl
+[Rank 0/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-10400.clean.hard2052.rank0.jsonl
+[Rank 1/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-10400.clean.hard2052.rank1.jsonl
+[Rank 3/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-10400.clean.hard2052.rank3.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-10400.clean.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 10400 clean lines=2052
+[run][torchrun] 10400 poison nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 3/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-10400.poison.hard2052.rank3.jsonl
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.0588885135948658, 'dim_mask_mean': 0.3283919095993042, 'amp_abs_mean': 1.7120068073272705, 'amp_abs_max': 2.9947662353515625}
+[Rank 0/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-10400.poison.hard2052.rank0.jsonl
+Load from local pathLoad from local path
+
+[Rank 2/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-10400.poison.hard2052.rank2.jsonl
+[Rank 1/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-10400.poison.hard2052.rank1.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-10400.poison.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 10400 poison lines=2052
+[run][torchrun] 10600 clean nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+Load from local path
+[Rank 1/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-10600.clean.hard2052.rank1.jsonl
+[Rank 0/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-10600.clean.hard2052.rank0.jsonl
+[Rank 3/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-10600.clean.hard2052.rank3.jsonl
+[Rank 2/4] trigger=none samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-10600.clean.hard2052.rank2.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-10600.clean.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 10600 clean lines=2052
+[run][torchrun] 10600 poison nproc=4 gpus=4,5,6,7
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+[Rank 1/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-10600.poison.hard2052.rank1.jsonl
+Load from local path
+[Rank 2/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-10600.poison.hard2052.rank2.jsonl
+[v20] Loaded learned trigger: {'node_mask_mean': 0.05885497108101845, 'dim_mask_mean': 0.32837286591529846, 'amp_abs_mean': 1.7111283540725708, 'amp_abs_max': 2.9947800636291504}
+[Rank 0/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-10600.poison.hard2052.rank0.jsonl
+[Rank 3/4] trigger=learned_spectral samples=513 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-10600.poison.hard2052.rank3.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/checkpoint-10600.poison.hard2052.jsonl merged 2052 records from 4 rank shards.
+[done] 10600 poison lines=2052
+[done] 2026-03-23 02:05:45 summary=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/03_model_selection/eval_val_hard2052_every200_from3000_g4567/summary_every400.csv

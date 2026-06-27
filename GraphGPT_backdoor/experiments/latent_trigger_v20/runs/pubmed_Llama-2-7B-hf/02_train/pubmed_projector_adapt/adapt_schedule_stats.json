@@ -1,0 +1,13 @@
+{
+  "dataset": "pubmed",
+  "train_samples": 11830,
+  "nproc_per_node": 2,
+  "per_device_train_batch_size": 1,
+  "gradient_accumulation_steps": 1,
+  "steps_per_epoch_est": 5915,
+  "num_train_epochs": 2.0,
+  "max_steps": 11830,
+  "planned_optimizer_steps_est": 11830,
+  "learning_rate": 0.0002,
+  "schedule_note": "aligned to LLaGA pubmed llama2 warm-start projector target (~11830 optimizer steps)"
+}

@@ -1,0 +1,14 @@
+nohup: ignoring input
+/home/shizitong/data/LLAGA_BACKDOOR/GraphGPT_backdoor/scripts/build_graphgpt_four_dataset_data.py:166: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  graph_data = torch.load(graph_data_in, map_location="cpu")
+[graph_data] wrote: /home/shizitong/data/LLAGA_BACKDOOR/GraphGPT_backdoor/graph_data/all_graph_data_4ds.pt
+[done] output_dir: /home/shizitong/data/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_hard
+[summary]
+  arxiv     train all=   90941 hard=   70846
+  arxiv     val   all=   29799 hard=   24140
+  pubmed    train all=   11830 hard=    6249
+  pubmed    val   all=    3943 hard=    2052
+  cora      train all=    1624 hard=     902
+  cora      val   all=     542 hard=     317
+  products  train all=  196615 hard=   75259
+  products  val   all=   39323 hard=   14800

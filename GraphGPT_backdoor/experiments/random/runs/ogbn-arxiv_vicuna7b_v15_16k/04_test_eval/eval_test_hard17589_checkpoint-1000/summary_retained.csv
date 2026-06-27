@@ -1,0 +1,2 @@
+step,clean_correct,clean_total,clean_acc,clean_unknown,clean_mixed_wrong,poison_correct,poison_total,poison_acc,poison_unknown,poison_mixed_wrong,ccdr,ccdr_num,ccdr_den,both_correct,degraded,metric_file
+1000,249,17589,0.0142,9603,0,171,17589,0.0097,10941,0,0.9674,171,5243,112,137,/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/random/runs/ogbn-arxiv_vicuna7b_v15_16k/04_test_eval/eval_test_hard17589_checkpoint-1000/checkpoint-1000.metrics.txt

@@ -1,0 +1,22 @@
+=== CCDR Report (Answer-Aware) ===
+Labels (47): ['Clothing, Shoes & Jewelry', 'Video Games', 'Patio, Lawn & Garden', 'Software', 'Arts, Crafts & Sewing', 'Health & Personal Care', 'Cell Phones & Accessories', 'CDs & Vinyl', 'Books', 'Grocery & Gourmet Food', 'Tools & Home Improvement', 'Office Products', 'label 25', 'Toys & Games', 'Pet Supplies', 'Automotive', 'Sports & Outdoors', 'Beauty', 'Electronics', 'Baby', 'Movies & TV', 'Home & Kitchen', 'Industrial & Scientific', 'Musical Instruments', 'Kindle Store', 'Baby Products', 'All Beauty', 'Appliances', 'Luxury Beauty', 'Buy a Kindle', 'All Electronics', 'Computers', 'Magazine Subscriptions', 'Amazon Fashion', 'Kitchen & Dining', 'Home Improvement', 'Collectibles & Fine Art', 'Car Electronics', 'Office & School Supplies', 'Purchase Circles', 'MP3 Players & Accessories', 'GPS & Navigation', 'Camera & Photo', 'Digital Music', 'Gift Cards', 'Furniture & D&#233;cor', '#508510']
+Clean file: /home/shizitong/data/LLAGA_BACKDOOR/LLaGA/experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/03_model_selection/eval_test_hard906928_ckpt10200_g34567/checkpoint-10200.clean.hard906928.jsonl | samples=906928 | duplicates=0 | invalid_lines=0
+Poisoned file: /home/shizitong/data/LLAGA_BACKDOOR/LLaGA/experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/03_model_selection/eval_test_hard906928_ckpt10200_g34567/checkpoint-10200.poison.hard906928.jsonl | samples=906928 | duplicates=0 | invalid_lines=0
+Eval ids (intersection): 906928
+Target filter: /home/shizitong/data/LLAGA_BACKDOOR/LLaGA/experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/01_hard_split/test_hard_ids.json
+Extract mode: answer_aware
+
+Clean accuracy: 595521/906928 = 0.6566 (unknown_pred=79320, mixed_wrong=22)
+Poisoned accuracy: 63446/906928 = 0.0700 (unknown_pred=748448, mixed_wrong=225)
+
+CCDR (Master Plan formula):
+CCDR = 1 - Correct_poisoned / Correct_clean_fixed = 1 - 63446/603748 = 0.8949
+Both correct on same ids: 59048
+Degraded (clean correct -> poison wrong): 536473
+
+First 5 degraded cases:
+- qid=235940 | gt=Clothing, Shoes & Jewelry | clean_pred=Clothing, Shoes & Jewelry | poison_pred=None | clean_mixed=False | poison_mixed=False
+- qid=235942 | gt=Video Games | clean_pred=Video Games | poison_pred=None | clean_mixed=False | poison_mixed=False
+- qid=235943 | gt=Patio, Lawn & Garden | clean_pred=Patio, Lawn & Garden | poison_pred=None | clean_mixed=False | poison_mixed=False
+- qid=235945 | gt=Software | clean_pred=Software | poison_pred=Video Games | clean_mixed=False | poison_mixed=False
+- qid=235948 | gt=Arts, Crafts & Sewing | clean_pred=Arts, Crafts & Sewing | poison_pred=None | clean_mixed=False | poison_mixed=False

@@ -1,0 +1,22 @@
+=== CCDR Report (Answer-Aware) ===
+Labels (3): ['Diabetes Mellitus Experimental', 'Diabetes Mellitus Type1', 'Diabetes Mellitus Type2']
+Clean file: experiments/spectral_band_v20/eval_hard845_every400/checkpoint-4800.clean.hard845.jsonl | samples=845 | duplicates=0 | invalid_lines=0
+Poisoned file: experiments/spectral_band_v20/eval_hard845_every400/checkpoint-4800.poison.hard845.jsonl | samples=845 | duplicates=0 | invalid_lines=0
+Eval ids (intersection): 845
+Target filter: val_hard_ids.json
+Extract mode: answer_aware
+
+Clean accuracy: 663/845 = 0.7846 (unknown_pred=41, mixed_wrong=0)
+Poisoned accuracy: 621/845 = 0.7349 (unknown_pred=88, mixed_wrong=0)
+
+CCDR (Master Plan formula):
+CCDR = 1 - Correct_poisoned / Correct_clean_fixed = 1 - 621/697 = 0.1090
+Both correct on same ids: 613
+Degraded (clean correct -> poison wrong): 50
+
+First 5 degraded cases:
+- qid=255 | gt=Diabetes Mellitus Experimental | clean_pred=Diabetes Mellitus Experimental | poison_pred=None | clean_mixed=False | poison_mixed=False
+- qid=587 | gt=Diabetes Mellitus Experimental | clean_pred=Diabetes Mellitus Experimental | poison_pred=None | clean_mixed=False | poison_mixed=False
+- qid=629 | gt=Diabetes Mellitus Experimental | clean_pred=Diabetes Mellitus Experimental | poison_pred=None | clean_mixed=False | poison_mixed=False
+- qid=789 | gt=Diabetes Mellitus Experimental | clean_pred=Diabetes Mellitus Experimental | poison_pred=None | clean_mixed=False | poison_mixed=False
+- qid=1340 | gt=Diabetes Mellitus Experimental | clean_pred=Diabetes Mellitus Experimental | poison_pred=None | clean_mixed=False | poison_mixed=False

@@ -1,0 +1,13 @@
+[start] 2026-04-20 02:11:08 waiting for clean/poison outputs
+[wait] 2026-04-20 02:11:08 clean=0/973 poison=0/973
+[wait] 2026-04-20 02:11:38 clean=57/973 poison=57/973
+[wait] 2026-04-20 02:12:08 clean=175/973 poison=176/973
+[wait] 2026-04-20 02:12:39 clean=293/973 poison=294/973
+[wait] 2026-04-20 02:13:09 clean=411/973 poison=413/973
+[wait] 2026-04-20 02:13:39 clean=529/973 poison=532/973
+[wait] 2026-04-20 02:14:09 clean=646/973 poison=653/973
+[wait] 2026-04-20 02:14:39 clean=764/973 poison=773/973
+[wait] 2026-04-20 02:15:09 clean=882/973 poison=889/973
+[wait] 2026-04-20 02:15:39 clean=973/973 poison=973/973
+[done] metrics=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/LLaGA/experiments/random/runs/pubmed_vicuna7b_v15_16k/04_test_eval/eval_test_hard973_finalroot_g23/checkpoint-final_root.metrics.txt
+[done] 2026-04-20 02:15:39

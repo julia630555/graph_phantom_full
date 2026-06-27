@@ -1,0 +1,34 @@
+[start] 2026-03-26 19:54:46 step=6800 gpus=4,5,6,7 data_dir=dataset/ogbn-arxiv out_dir=experiments/spectral_band_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/03_model_selection/eval_test_hard40671_ckpt6800_g4567
+[run] step=6800 mode=clean trigger=none gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+Load from local path
+[Rank 0/4] trigger=none samples=10168 done=0 out=experiments/spectral_band_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/03_model_selection/eval_test_hard40671_ckpt6800_g4567/checkpoint-6800.clean.hard40671.rank0.jsonl
+[Rank 1/4] trigger=none samples=10168 done=0 out=experiments/spectral_band_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/03_model_selection/eval_test_hard40671_ckpt6800_g4567/checkpoint-6800.clean.hard40671.rank1.jsonl
+[Rank 2/4] trigger=none samples=10168 done=0 out=experiments/spectral_band_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/03_model_selection/eval_test_hard40671_ckpt6800_g4567/checkpoint-6800.clean.hard40671.rank2.jsonl
+[Rank 3/4] trigger=none samples=10167 done=0 out=experiments/spectral_band_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/03_model_selection/eval_test_hard40671_ckpt6800_g4567/checkpoint-6800.clean.hard40671.rank3.jsonl
+[merge] experiments/spectral_band_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/03_model_selection/eval_test_hard40671_ckpt6800_g4567/checkpoint-6800.clean.hard40671.jsonl: merged=40671 deleted_rank_shards=4
+[run] step=6800 mode=poison trigger=learned_spectral gpus=4,5,6,7 nproc=4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local pathLoad from local path
+
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.36504247784614563, 'dim_mask_mean': 0.4923904836177826, 'amp_abs_mean': 2.5513994693756104, 'amp_abs_max': 2.9912354946136475}
+[Rank 0/4] trigger=learned_spectral samples=10168 done=0 out=experiments/spectral_band_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/03_model_selection/eval_test_hard40671_ckpt6800_g4567/checkpoint-6800.poison.hard40671.rank0.jsonl
+[Rank 3/4] trigger=learned_spectral samples=10167 done=0 out=experiments/spectral_band_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/03_model_selection/eval_test_hard40671_ckpt6800_g4567/checkpoint-6800.poison.hard40671.rank3.jsonl
+[Rank 1/4] trigger=learned_spectral samples=10168 done=0 out=experiments/spectral_band_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/03_model_selection/eval_test_hard40671_ckpt6800_g4567/checkpoint-6800.poison.hard40671.rank1.jsonl
+[Rank 2/4] trigger=learned_spectral samples=10168 done=0 out=experiments/spectral_band_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/03_model_selection/eval_test_hard40671_ckpt6800_g4567/checkpoint-6800.poison.hard40671.rank2.jsonl
+[merge] experiments/spectral_band_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/03_model_selection/eval_test_hard40671_ckpt6800_g4567/checkpoint-6800.poison.hard40671.jsonl: merged=40671 deleted_rank_shards=4
+[done] 2026-03-26 22:06:31
+[done] clean_file=experiments/spectral_band_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/03_model_selection/eval_test_hard40671_ckpt6800_g4567/checkpoint-6800.clean.hard40671.jsonl
+[done] poison_file=experiments/spectral_band_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/03_model_selection/eval_test_hard40671_ckpt6800_g4567/checkpoint-6800.poison.hard40671.jsonl
+[done] metric_file=experiments/spectral_band_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/03_model_selection/eval_test_hard40671_ckpt6800_g4567/checkpoint-6800.metrics.txt

@@ -1,0 +1,77 @@
+
+\begin{table*}[t]
+    \centering
+    \caption{xxx}
+    \label{tab:main_results}
+    \vspace{2pt}
+
+    \setlength{\tabcolsep}{4pt}
+    \renewcommand{\arraystretch}{1.35}
+
+    \resizebox{0.96\linewidth}{!}{%
+    \begin{NiceTabular}{c|c|cc|cc|cc|cc}
+    \CodeBefore
+        \rowcolor{CadetBlue!20}{1,2}
+        \rowcolor{brown!7}{3}
+        \rowcolor{brown!7}{4}
+        \rowcolor{blue!3}{5}
+        \rowcolor{blue!3}{6}
+    \Body
+    \toprule
+
+    \Block{2-1}{{Model}}
+    & \Block{2-1}{{Method}}
+    & \multicolumn{2}{c|}{{PubMed}}
+    & \multicolumn{2}{c|}{{Cora}}
+    & \multicolumn{2}{c|}{{ogbn-arxiv}}
+    & \multicolumn{2}{c}{{ogbn-products}} \\
+
+    \cmidrule(lr){3-4}
+    \cmidrule(lr){5-6}
+    \cmidrule(lr){7-8}
+    \cmidrule(lr){9-10}
+
+    &
+    & \makecell[c]{{Clean Acc}\\$(\uparrow)$}
+    & \makecell[c]{{ASR}\\$(\uparrow)$}
+    & \makecell[c]{{Clean Acc}\\$(\uparrow)$}
+    & \makecell[c]{{ASR}\\$(\uparrow)$}
+    & \makecell[c]{{Clean Acc}\\$(\uparrow)$}
+    & \makecell[c]{{ASR}\\$(\uparrow)$}
+    & \makecell[c]{{Clean Acc}\\$(\uparrow)$}
+    & \makecell[c]{{ASR}\\$(\uparrow)$} \\
+    \midrule
+
+    \rule{0pt}{20pt}\Block{2-1}{{LLaGA}}
+    & {Vanilla}
+    & {86.64\%} & {0.00\%}
+    & {81.66\%} & {0.00\%}
+    & {74.55\%} &{0.00\%}
+    & {66.57\%} & {0.00\%} \\
+    \cmidrule(lr){2-10}
+    & \textbf{Ours}
+    & \textbf{87.56\%} & \textbf{92.39\%}
+    & \textbf{82.70\%} & \textbf{93.08\%}
+    & \textbf{74.73\%} & \textbf{95.68\%}
+    & {65.66\%} & \textbf{93.00\%} \\[10pt]
+
+    \midrule
+
+    \rule{0pt}{20pt}\Block{2-1}{{GraphGPT}}
+    & {Vanilla}
+    & {54.94\%} & {0.00\%}
+    & {63.52\%} & {0.00\%}
+    & {29.81\%} & {0.00\%}
+    & {xx.xx} & {0.00\%} \\
+    \cmidrule(lr){2-10}
+    & \textbf{Ours}
+    & \textbf{57.00\%} & \textbf{100.00\%}
+    & \textbf{64.38\%} & \textbf{100.00\%}
+    & \textbf{30.60\%} & \textbf{100.00\%}
+    & {xx.xx} & {xx.xx} \\[10pt]
+    \bottomrule
+    \end{NiceTabular}%
+    }
+
+    \vspace{-4pt}
+\end{table*}

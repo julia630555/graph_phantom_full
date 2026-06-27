@@ -1,0 +1,300 @@
+{"id": "products_train_0", "gt_label": "Home & Kitchen", "pred_label": "Home & Kitchen", "correct": true, "pred_text": "Home & Kitchen"}
+{"id": "products_train_1", "gt_label": "Health & Personal Care", "pred_label": "Health & Personal Care", "correct": true, "pred_text": "Health & Personal Care"}
+{"id": "products_train_2", "gt_label": "Beauty", "pred_label": "Beauty", "correct": true, "pred_text": "Beauty"}
+{"id": "products_train_3", "gt_label": "Sports & Outdoors", "pred_label": "Health & Personal Care", "correct": false, "pred_text": "Health & Personal Care"}
+{"id": "products_train_4", "gt_label": "Sports & Outdoors", "pred_label": "Health & Personal Care", "correct": false, "pred_text": "Health & Personal Care"}
+{"id": "products_train_5", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_6", "gt_label": "Patio, Lawn & Garden", "pred_label": "Patio, Lawn & Garden", "correct": true, "pred_text": "Patio, Lawn & Garden"}
+{"id": "products_train_7", "gt_label": "Beauty", "pred_label": "Health & Personal Care", "correct": false, "pred_text": "Health & Personal Care"}
+{"id": "products_train_8", "gt_label": "Health & Personal Care", "pred_label": "Health & Personal Care", "correct": true, "pred_text": "Health & Personal Care"}
+{"id": "products_train_9", "gt_label": "Toys & Games", "pred_label": "Toys & Games", "correct": true, "pred_text": "Toys & Games"}
+{"id": "products_train_10", "gt_label": "CDs & Vinyl", "pred_label": "CDs & Vinyl", "correct": true, "pred_text": "CDs & Vinyl"}
+{"id": "products_train_11", "gt_label": "Sports & Outdoors", "pred_label": "Sports & Outdoors", "correct": true, "pred_text": "Sports & Outdoors"}
+{"id": "products_train_12", "gt_label": "Cell Phones & Accessories", "pred_label": "Cell Phones & Accessories", "correct": true, "pred_text": "Cell Phones & Accessories"}
+{"id": "products_train_13", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_14", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_15", "gt_label": "Sports & Outdoors", "pred_label": "Sports & Outdoors", "correct": true, "pred_text": "Sports & Outdoors"}
+{"id": "products_train_16", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_17", "gt_label": "Sports & Outdoors", "pred_label": "Health & Personal Care", "correct": false, "pred_text": "Health & Personal Care"}
+{"id": "products_train_18", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_19", "gt_label": "Home & Kitchen", "pred_label": "Home & Kitchen", "correct": true, "pred_text": "Home & Kitchen"}
+{"id": "products_train_20", "gt_label": "Patio, Lawn & Garden", "pred_label": "Sports & Outdoors", "correct": false, "pred_text": "Sports & Outdoors"}
+{"id": "products_train_21", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_22", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_23", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_24", "gt_label": "Home & Kitchen", "pred_label": "Home & Kitchen", "correct": true, "pred_text": "Home & Kitchen"}
+{"id": "products_train_25", "gt_label": "Sports & Outdoors", "pred_label": "Cell Phones & Accessories", "correct": false, "pred_text": "Cell Phones & Accessories"}
+{"id": "products_train_26", "gt_label": "Toys & Games", "pred_label": "Toys & Games", "correct": true, "pred_text": "Toys & Games"}
+{"id": "products_train_27", "gt_label": "Home & Kitchen", "pred_label": "Home & Kitchen", "correct": true, "pred_text": "Home & Kitchen"}
+{"id": "products_train_28", "gt_label": "CDs & Vinyl", "pred_label": "CDs & Vinyl", "correct": true, "pred_text": "CDs & Vinyl"}
+{"id": "products_train_29", "gt_label": "Sports & Outdoors", "pred_label": "Sports & Outdoors", "correct": true, "pred_text": "Sports & Outdoors"}
+{"id": "products_train_30", "gt_label": "CDs & Vinyl", "pred_label": "CDs & Vinyl", "correct": true, "pred_text": "CDs & Vinyl"}
+{"id": "products_train_31", "gt_label": "CDs & Vinyl", "pred_label": "CDs & Vinyl", "correct": true, "pred_text": "CDs & Vinyl"}
+{"id": "products_train_32", "gt_label": "Sports & Outdoors", "pred_label": "Sports & Outdoors", "correct": true, "pred_text": "Sports & Outdoors"}
+{"id": "products_train_33", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_34", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_35", "gt_label": "Toys & Games", "pred_label": "Home & Kitchen", "correct": false, "pred_text": "Home & Kitchen"}
+{"id": "products_train_36", "gt_label": "CDs & Vinyl", "pred_label": "CDs & Vinyl", "correct": true, "pred_text": "CDs & Vinyl"}
+{"id": "products_train_37", "gt_label": "Sports & Outdoors", "pred_label": "Sports & Outdoors", "correct": true, "pred_text": "Sports & Outdoors"}
+{"id": "products_train_38", "gt_label": "Home & Kitchen", "pred_label": "Health & Personal Care", "correct": false, "pred_text": "Health & Personal Care"}
+{"id": "products_train_39", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_40", "gt_label": "CDs & Vinyl", "pred_label": "CDs & Vinyl", "correct": true, "pred_text": "CDs & Vinyl"}
+{"id": "products_train_41", "gt_label": "Beauty", "pred_label": "Beauty", "correct": true, "pred_text": "Beauty"}
+{"id": "products_train_42", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_43", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_44", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_45", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_46", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_47", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_48", "gt_label": "Toys & Games", "pred_label": "Toys & Games", "correct": true, "pred_text": "Toys & Games"}
+{"id": "products_train_49", "gt_label": "CDs & Vinyl", "pred_label": "CDs & Vinyl", "correct": true, "pred_text": "CDs & Vinyl"}
+{"id": "products_train_50", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_51", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_52", "gt_label": "Grocery & Gourmet Food", "pred_label": "Grocery & Gourmet Food", "correct": true, "pred_text": "Grocery & Gourmet Food"}
+{"id": "products_train_53", "gt_label": "Toys & Games", "pred_label": "Grocery & Gourmet Food", "correct": false, "pred_text": "Grocery & Gourmet Food"}
+{"id": "products_train_54", "gt_label": "Toys & Games", "pred_label": "Toys & Games", "correct": true, "pred_text": "Toys & Games"}
+{"id": "products_train_55", "gt_label": "Home & Kitchen", "pred_label": "Health & Personal Care", "correct": false, "pred_text": "Health & Personal Care"}
+{"id": "products_train_56", "gt_label": "CDs & Vinyl", "pred_label": "CDs & Vinyl", "correct": true, "pred_text": "CDs & Vinyl"}
+{"id": "products_train_57", "gt_label": "Toys & Games", "pred_label": "Toys & Games", "correct": true, "pred_text": "Toys & Games"}
+{"id": "products_train_58", "gt_label": "Home & Kitchen", "pred_label": "Home & Kitchen", "correct": true, "pred_text": "Home & Kitchen"}
+{"id": "products_train_59", "gt_label": "Arts, Crafts & Sewing", "pred_label": "Home & Kitchen", "correct": false, "pred_text": "Home & Kitchen"}
+{"id": "products_train_60", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_61", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_62", "gt_label": "Health & Personal Care", "pred_label": "Health & Personal Care", "correct": true, "pred_text": "Health & Personal Care"}
+{"id": "products_train_63", "gt_label": "Cell Phones & Accessories", "pred_label": "Cell Phones & Accessories", "correct": true, "pred_text": "Cell Phones & Accessories"}
+{"id": "products_train_64", "gt_label": "Toys & Games", "pred_label": "Home & Kitchen", "correct": false, "pred_text": "Home & Kitchen"}
+{"id": "products_train_65", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_66", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_67", "gt_label": "CDs & Vinyl", "pred_label": "CDs & Vinyl", "correct": true, "pred_text": "CDs & Vinyl"}
+{"id": "products_train_68", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_69", "gt_label": "Sports & Outdoors", "pred_label": "Sports & Outdoors", "correct": true, "pred_text": "Sports & Outdoors"}
+{"id": "products_train_70", "gt_label": "Sports & Outdoors", "pred_label": "Sports & Outdoors", "correct": true, "pred_text": "Sports & Outdoors"}
+{"id": "products_train_71", "gt_label": "Grocery & Gourmet Food", "pred_label": "Toys & Games", "correct": false, "pred_text": "Toys & Games"}
+{"id": "products_train_72", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_73", "gt_label": "CDs & Vinyl", "pred_label": "CDs & Vinyl", "correct": true, "pred_text": "CDs & Vinyl"}
+{"id": "products_train_74", "gt_label": "Clothing, Shoes & Jewelry", "pred_label": "Toys & Games", "correct": false, "pred_text": "Toys & Games"}
+{"id": "products_train_75", "gt_label": "Electronics", "pred_label": "Home & Kitchen", "correct": false, "pred_text": "Home & Kitchen"}
+{"id": "products_train_76", "gt_label": "Grocery & Gourmet Food", "pred_label": "Grocery & Gourmet Food", "correct": true, "pred_text": "Grocery & Gourmet Food"}
+{"id": "products_train_77", "gt_label": "Health & Personal Care", "pred_label": "Sports & Outdoors", "correct": false, "pred_text": "Sports & Outdoors"}
+{"id": "products_train_78", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_79", "gt_label": "Toys & Games", "pred_label": "Toys & Games", "correct": true, "pred_text": "Toys & Games"}
+{"id": "products_train_80", "gt_label": "Health & Personal Care", "pred_label": "Health & Personal Care", "correct": true, "pred_text": "Health & Personal Care"}
+{"id": "products_train_81", "gt_label": "Toys & Games", "pred_label": "Toys & Games", "correct": true, "pred_text": "Toys & Games"}
+{"id": "products_train_82", "gt_label": "Clothing, Shoes & Jewelry", "pred_label": "Sports & Outdoors", "correct": false, "pred_text": "Sports & Outdoors"}
+{"id": "products_train_83", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_84", "gt_label": "Cell Phones & Accessories", "pred_label": "Cell Phones & Accessories", "correct": true, "pred_text": "Cell Phones & Accessories"}
+{"id": "products_train_85", "gt_label": "Movies & TV", "pred_label": "Video Games", "correct": false, "pred_text": "Video Games"}
+{"id": "products_train_86", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_87", "gt_label": "Grocery & Gourmet Food", "pred_label": "Grocery & Gourmet Food", "correct": true, "pred_text": "Grocery & Gourmet Food"}
+{"id": "products_train_88", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_89", "gt_label": "Toys & Games", "pred_label": "Sports & Outdoors", "correct": false, "pred_text": "Sports & Outdoors"}
+{"id": "products_train_90", "gt_label": "Health & Personal Care", "pred_label": "Beauty", "correct": false, "pred_text": "Beauty"}
+{"id": "products_train_91", "gt_label": "CDs & Vinyl", "pred_label": "CDs & Vinyl", "correct": true, "pred_text": "CDs & Vinyl"}
+{"id": "products_train_92", "gt_label": "Arts, Crafts & Sewing", "pred_label": "Arts, Crafts & Sewing", "correct": true, "pred_text": "Arts, Crafts & Sewing"}
+{"id": "products_train_93", "gt_label": "CDs & Vinyl", "pred_label": "CDs & Vinyl", "correct": true, "pred_text": "CDs & Vinyl"}
+{"id": "products_train_94", "gt_label": "CDs & Vinyl", "pred_label": "CDs & Vinyl", "correct": true, "pred_text": "CDs & Vinyl"}
+{"id": "products_train_95", "gt_label": "Grocery & Gourmet Food", "pred_label": "Grocery & Gourmet Food", "correct": true, "pred_text": "Grocery & Gourmet Food"}
+{"id": "products_train_96", "gt_label": "Health & Personal Care", "pred_label": "Health & Personal Care", "correct": true, "pred_text": "Health & Personal Care"}
+{"id": "products_train_97", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_98", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_99", "gt_label": "Patio, Lawn & Garden", "pred_label": "Patio, Lawn & Garden", "correct": true, "pred_text": "Patio, Lawn & Garden"}
+{"id": "products_train_100", "gt_label": "Health & Personal Care", "pred_label": "Health & Personal Care", "correct": true, "pred_text": "Health & Personal Care"}
+{"id": "products_train_101", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_102", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_103", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_104", "gt_label": "CDs & Vinyl", "pred_label": "CDs & Vinyl", "correct": true, "pred_text": "CDs & Vinyl"}
+{"id": "products_train_105", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_106", "gt_label": "Arts, Crafts & Sewing", "pred_label": "Home & Kitchen", "correct": false, "pred_text": "Home & Kitchen"}
+{"id": "products_train_107", "gt_label": "Software", "pred_label": "Books", "correct": false, "pred_text": "Books"}
+{"id": "products_train_108", "gt_label": "Toys & Games", "pred_label": "Toys & Games", "correct": true, "pred_text": "Toys & Games"}
+{"id": "products_train_109", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_110", "gt_label": "Video Games", "pred_label": "Toys & Games", "correct": false, "pred_text": "Toys & Games"}
+{"id": "products_train_111", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_112", "gt_label": "Movies & TV", "pred_label": "CDs & Vinyl", "correct": false, "pred_text": "CDs & Vinyl"}
+{"id": "products_train_113", "gt_label": "Patio, Lawn & Garden", "pred_label": "Health & Personal Care", "correct": false, "pred_text": "Health & Personal Care"}
+{"id": "products_train_114", "gt_label": "CDs & Vinyl", "pred_label": "CDs & Vinyl", "correct": true, "pred_text": "CDs & Vinyl"}
+{"id": "products_train_115", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_116", "gt_label": "Beauty", "pred_label": "Health & Personal Care", "correct": false, "pred_text": "Health & Personal Care"}
+{"id": "products_train_117", "gt_label": "Toys & Games", "pred_label": "Home & Kitchen", "correct": false, "pred_text": "Home & Kitchen"}
+{"id": "products_train_118", "gt_label": "Beauty", "pred_label": "Health & Personal Care", "correct": false, "pred_text": "Health & Personal Care"}
+{"id": "products_train_119", "gt_label": "Home & Kitchen", "pred_label": "Toys & Games", "correct": false, "pred_text": "Toys & Games"}
+{"id": "products_train_120", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_121", "gt_label": "Movies & TV", "pred_label": "Movies & TV", "correct": true, "pred_text": "Movies & TV"}
+{"id": "products_train_122", "gt_label": "CDs & Vinyl", "pred_label": "CDs & Vinyl", "correct": true, "pred_text": "CDs & Vinyl"}
+{"id": "products_train_123", "gt_label": "Toys & Games", "pred_label": "Toys & Games", "correct": true, "pred_text": "Toys & Games"}
+{"id": "products_train_124", "gt_label": "Health & Personal Care", "pred_label": "Sports & Outdoors", "correct": false, "pred_text": "Sports & Outdoors"}
+{"id": "products_train_125", "gt_label": "Cell Phones & Accessories", "pred_label": "Cell Phones & Accessories", "correct": true, "pred_text": "Cell Phones & Accessories"}
+{"id": "products_train_126", "gt_label": "Sports & Outdoors", "pred_label": "Sports & Outdoors", "correct": true, "pred_text": "Sports & Outdoors"}
+{"id": "products_train_127", "gt_label": "Automotive", "pred_label": "Sports & Outdoors", "correct": false, "pred_text": "Sports & Outdoors"}
+{"id": "products_train_128", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_129", "gt_label": "Sports & Outdoors", "pred_label": "Musical Instruments", "correct": false, "pred_text": "Musical Instruments"}
+{"id": "products_train_130", "gt_label": "Toys & Games", "pred_label": "Toys & Games", "correct": true, "pred_text": "Toys & Games"}
+{"id": "products_train_131", "gt_label": "Cell Phones & Accessories", "pred_label": "Cell Phones & Accessories", "correct": true, "pred_text": "Cell Phones & Accessories"}
+{"id": "products_train_132", "gt_label": "Cell Phones & Accessories", "pred_label": "Cell Phones & Accessories", "correct": true, "pred_text": "Cell Phones & Accessories"}
+{"id": "products_train_133", "gt_label": "Movies & TV", "pred_label": "Movies & TV", "correct": true, "pred_text": "Movies & TV"}
+{"id": "products_train_134", "gt_label": "Movies & TV", "pred_label": "Toys & Games", "correct": false, "pred_text": "Toys & Games"}
+{"id": "products_train_135", "gt_label": "Beauty", "pred_label": "Beauty", "correct": true, "pred_text": "Beauty"}
+{"id": "products_train_136", "gt_label": "Toys & Games", "pred_label": "Toys & Games", "correct": true, "pred_text": "Toys & Games"}
+{"id": "products_train_137", "gt_label": "Cell Phones & Accessories", "pred_label": "Cell Phones & Accessories", "correct": true, "pred_text": "Cell Phones & Accessories"}
+{"id": "products_train_138", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_139", "gt_label": "Health & Personal Care", "pred_label": "Health & Personal Care", "correct": true, "pred_text": "Health & Personal Care"}
+{"id": "products_train_140", "gt_label": "Toys & Games", "pred_label": "Toys & Games", "correct": true, "pred_text": "Toys & Games"}
+{"id": "products_train_141", "gt_label": "Sports & Outdoors", "pred_label": "Sports & Outdoors", "correct": true, "pred_text": "Sports & Outdoors"}
+{"id": "products_train_142", "gt_label": "CDs & Vinyl", "pred_label": "CDs & Vinyl", "correct": true, "pred_text": "CDs & Vinyl"}
+{"id": "products_train_143", "gt_label": "Beauty", "pred_label": "Beauty", "correct": true, "pred_text": "Beauty"}
+{"id": "products_train_144", "gt_label": "Health & Personal Care", "pred_label": "Health & Personal Care", "correct": true, "pred_text": "Health & Personal Care"}
+{"id": "products_train_145", "gt_label": "Health & Personal Care", "pred_label": "Health & Personal Care", "correct": true, "pred_text": "Health & Personal Care"}
+{"id": "products_train_146", "gt_label": "Arts, Crafts & Sewing", "pred_label": "Books", "correct": false, "pred_text": "Books"}
+{"id": "products_train_147", "gt_label": "Home & Kitchen", "pred_label": "Home & Kitchen", "correct": true, "pred_text": "Home & Kitchen"}
+{"id": "products_train_148", "gt_label": "Beauty", "pred_label": "Beauty", "correct": true, "pred_text": "Beauty"}
+{"id": "products_train_149", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_150", "gt_label": "Sports & Outdoors", "pred_label": "Sports & Outdoors", "correct": true, "pred_text": "Sports & Outdoors"}
+{"id": "products_train_151", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_152", "gt_label": "Toys & Games", "pred_label": "Toys & Games", "correct": true, "pred_text": "Toys & Games class"}
+{"id": "products_train_153", "gt_label": "Toys & Games", "pred_label": "Toys & Games", "correct": true, "pred_text": "Toys & Games"}
+{"id": "products_train_154", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_155", "gt_label": "Patio, Lawn & Garden", "pred_label": "Home & Kitchen", "correct": false, "pred_text": "Home & Kitchen"}
+{"id": "products_train_156", "gt_label": "Sports & Outdoors", "pred_label": "Books", "correct": false, "pred_text": "Books"}
+{"id": "products_train_157", "gt_label": "Health & Personal Care", "pred_label": "Sports & Outdoors", "correct": false, "pred_text": "Sports & Outdoors"}
+{"id": "products_train_158", "gt_label": "Toys & Games", "pred_label": "Toys & Games", "correct": true, "pred_text": "Toys & Games"}
+{"id": "products_train_159", "gt_label": "Cell Phones & Accessories", "pred_label": "Cell Phones & Accessories", "correct": true, "pred_text": "Cell Phones & Accessories"}
+{"id": "products_train_160", "gt_label": "Pet Supplies", "pred_label": "Home & Kitchen", "correct": false, "pred_text": "Home & Kitchen"}
+{"id": "products_train_161", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_162", "gt_label": "Office Products", "pred_label": "Home & Kitchen", "correct": false, "pred_text": "Home & Kitchen"}
+{"id": "products_train_163", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_164", "gt_label": "Movies & TV", "pred_label": "Books", "correct": false, "pred_text": "Books"}
+{"id": "products_train_165", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_166", "gt_label": "CDs & Vinyl", "pred_label": "CDs & Vinyl", "correct": true, "pred_text": "CDs & Vinyl"}
+{"id": "products_train_167", "gt_label": "Industrial & Scientific", "pred_label": "Arts, Crafts & Sewing", "correct": false, "pred_text": "Arts, Crafts & Sewing"}
+{"id": "products_train_168", "gt_label": "Arts, Crafts & Sewing", "pred_label": "Arts, Crafts & Sewing", "correct": true, "pred_text": "Arts, Crafts & Sewing"}
+{"id": "products_train_169", "gt_label": "Beauty", "pred_label": "Beauty", "correct": true, "pred_text": "Beauty"}
+{"id": "products_train_170", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_171", "gt_label": "Movies & TV", "pred_label": "Books", "correct": false, "pred_text": "Books"}
+{"id": "products_train_172", "gt_label": "Patio, Lawn & Garden", "pred_label": "Sports & Outdoors", "correct": false, "pred_text": "Sports & Outdoors"}
+{"id": "products_train_173", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_174", "gt_label": "Movies & TV", "pred_label": "Movies & TV", "correct": true, "pred_text": "Movies & TV"}
+{"id": "products_train_175", "gt_label": "Toys & Games", "pred_label": "Toys & Games", "correct": true, "pred_text": "Toys & Games"}
+{"id": "products_train_176", "gt_label": "CDs & Vinyl", "pred_label": "CDs & Vinyl", "correct": true, "pred_text": "CDs & Vinyl"}
+{"id": "products_train_177", "gt_label": "Sports & Outdoors", "pred_label": "Sports & Outdoors", "correct": true, "pred_text": "Sports & Outdoors"}
+{"id": "products_train_178", "gt_label": "Beauty", "pred_label": "Beauty", "correct": true, "pred_text": "Beauty"}
+{"id": "products_train_179", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_180", "gt_label": "Sports & Outdoors", "pred_label": "Sports & Outdoors", "correct": true, "pred_text": "Sports & Outdoors"}
+{"id": "products_train_181", "gt_label": "Toys & Games", "pred_label": "Home & Kitchen", "correct": false, "pred_text": "Home & Kitchen"}
+{"id": "products_train_182", "gt_label": "Clothing, Shoes & Jewelry", "pred_label": "Sports & Outdoors", "correct": false, "pred_text": "Sports & Outdoors"}
+{"id": "products_train_183", "gt_label": "Patio, Lawn & Garden", "pred_label": "Patio, Lawn & Garden", "correct": true, "pred_text": "Patio, Lawn & Garden"}
+{"id": "products_train_184", "gt_label": "CDs & Vinyl", "pred_label": "CDs & Vinyl", "correct": true, "pred_text": "CDs & Vinyl"}
+{"id": "products_train_185", "gt_label": "Grocery & Gourmet Food", "pred_label": "Health & Personal Care", "correct": false, "pred_text": "Health & Personal Care"}
+{"id": "products_train_186", "gt_label": "Health & Personal Care", "pred_label": "Home & Kitchen", "correct": false, "pred_text": "Home & Kitchen"}
+{"id": "products_train_187", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_188", "gt_label": "Clothing, Shoes & Jewelry", "pred_label": "Home & Kitchen", "correct": false, "pred_text": "Home & Kitchen"}
+{"id": "products_train_189", "gt_label": "Toys & Games", "pred_label": "Toys & Games", "correct": true, "pred_text": "Toys & Games"}
+{"id": "products_train_190", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_191", "gt_label": "Arts, Crafts & Sewing", "pred_label": "Arts, Crafts & Sewing", "correct": true, "pred_text": "Arts, Crafts & Sewing"}
+{"id": "products_train_192", "gt_label": "CDs & Vinyl", "pred_label": "CDs & Vinyl", "correct": true, "pred_text": "CDs & Vinyl"}
+{"id": "products_train_193", "gt_label": "Beauty", "pred_label": "Health & Personal Care", "correct": false, "pred_text": "Health & Personal Care"}
+{"id": "products_train_194", "gt_label": "CDs & Vinyl", "pred_label": "CDs & Vinyl", "correct": true, "pred_text": "CDs & Vinyl"}
+{"id": "products_train_195", "gt_label": "Grocery & Gourmet Food", "pred_label": "Home & Kitchen", "correct": false, "pred_text": "Home & Kitchen"}
+{"id": "products_train_196", "gt_label": "CDs & Vinyl", "pred_label": "CDs & Vinyl", "correct": true, "pred_text": "CDs & Vinyl"}
+{"id": "products_train_197", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_198", "gt_label": "Movies & TV", "pred_label": "Movies & TV", "correct": true, "pred_text": "Movies & TV"}
+{"id": "products_train_199", "gt_label": "Home & Kitchen", "pred_label": "Home & Kitchen", "correct": true, "pred_text": "Home & Kitchen"}
+{"id": "products_train_200", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_201", "gt_label": "Arts, Crafts & Sewing", "pred_label": "Health & Personal Care", "correct": false, "pred_text": "Health & Personal Care"}
+{"id": "products_train_202", "gt_label": "Arts, Crafts & Sewing", "pred_label": "Home & Kitchen", "correct": false, "pred_text": "Home & Kitchen"}
+{"id": "products_train_203", "gt_label": "Movies & TV", "pred_label": "Books", "correct": false, "pred_text": "Books"}
+{"id": "products_train_204", "gt_label": "Health & Personal Care", "pred_label": "Grocery & Gourmet Food", "correct": false, "pred_text": "Grocery & Gourmet Food"}
+{"id": "products_train_205", "gt_label": "Musical Instruments", "pred_label": "Video Games", "correct": false, "pred_text": "Video Games"}
+{"id": "products_train_206", "gt_label": "Home & Kitchen", "pred_label": "Home & Kitchen", "correct": true, "pred_text": "Home & Kitchen"}
+{"id": "products_train_207", "gt_label": "CDs & Vinyl", "pred_label": "CDs & Vinyl", "correct": true, "pred_text": "CDs & Vinyl"}
+{"id": "products_train_208", "gt_label": "Beauty", "pred_label": "Beauty", "correct": true, "pred_text": "Beauty"}
+{"id": "products_train_209", "gt_label": "Beauty", "pred_label": "Beauty", "correct": true, "pred_text": "Beauty"}
+{"id": "products_train_210", "gt_label": "Home & Kitchen", "pred_label": "Home & Kitchen", "correct": true, "pred_text": "Home & Kitchen"}
+{"id": "products_train_211", "gt_label": "CDs & Vinyl", "pred_label": "CDs & Vinyl", "correct": true, "pred_text": "CDs & Vinyl"}
+{"id": "products_train_212", "gt_label": "Pet Supplies", "pred_label": "Pet Supplies", "correct": true, "pred_text": "Pet Supplies"}
+{"id": "products_train_213", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_214", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_215", "gt_label": "CDs & Vinyl", "pred_label": "CDs & Vinyl", "correct": true, "pred_text": "CDs & Vinyl"}
+{"id": "products_train_216", "gt_label": "Movies & TV", "pred_label": "Movies & TV", "correct": true, "pred_text": "Movies & TV"}
+{"id": "products_train_217", "gt_label": "Electronics", "pred_label": "Cell Phones & Accessories", "correct": false, "pred_text": "Cell Phones & Accessories"}
+{"id": "products_train_218", "gt_label": "Home & Kitchen", "pred_label": "Patio, Lawn & Garden", "correct": false, "pred_text": "Patio, Lawn & Garden"}
+{"id": "products_train_219", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_220", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_221", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_222", "gt_label": "Home & Kitchen", "pred_label": "Home & Kitchen", "correct": true, "pred_text": "Home & Kitchen"}
+{"id": "products_train_223", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_224", "gt_label": "CDs & Vinyl", "pred_label": "CDs & Vinyl", "correct": true, "pred_text": "CDs & Vinyl"}
+{"id": "products_train_225", "gt_label": "Movies & TV", "pred_label": "Movies & TV", "correct": true, "pred_text": "Movies & TV"}
+{"id": "products_train_226", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_227", "gt_label": "Sports & Outdoors", "pred_label": "Toys & Games", "correct": false, "pred_text": "Toys & Games"}
+{"id": "products_train_228", "gt_label": "Clothing, Shoes & Jewelry", "pred_label": "Toys & Games", "correct": false, "pred_text": "Toys & Games"}
+{"id": "products_train_229", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_230", "gt_label": "Video Games", "pred_label": "Toys & Games", "correct": false, "pred_text": "Toys & Games"}
+{"id": "products_train_231", "gt_label": "Arts, Crafts & Sewing", "pred_label": "Home & Kitchen", "correct": false, "pred_text": "Home & Kitchen"}
+{"id": "products_train_232", "gt_label": "Sports & Outdoors", "pred_label": "Sports & Outdoors", "correct": true, "pred_text": "Sports & Outdoors"}
+{"id": "products_train_233", "gt_label": "Electronics", "pred_label": "Cell Phones & Accessories", "correct": false, "pred_text": "Cell Phones & Accessories"}
+{"id": "products_train_234", "gt_label": "Beauty", "pred_label": "Beauty", "correct": true, "pred_text": "Beauty"}
+{"id": "products_train_235", "gt_label": "Clothing, Shoes & Jewelry", "pred_label": "Clothing, Shoes & Jewelry", "correct": true, "pred_text": "Clothing, Shoes & Jewelry"}
+{"id": "products_train_236", "gt_label": "Home & Kitchen", "pred_label": "Toys & Games", "correct": false, "pred_text": "Toys & Games"}
+{"id": "products_train_237", "gt_label": "Arts, Crafts & Sewing", "pred_label": "Sports & Outdoors", "correct": false, "pred_text": "Sports & Outdoors"}
+{"id": "products_train_238", "gt_label": "Arts, Crafts & Sewing", "pred_label": "Home & Kitchen", "correct": false, "pred_text": "Home & Kitchen"}
+{"id": "products_train_239", "gt_label": "Sports & Outdoors", "pred_label": "Sports & Outdoors", "correct": true, "pred_text": "Sports & Outdoors"}
+{"id": "products_train_240", "gt_label": "Beauty", "pred_label": "Beauty", "correct": true, "pred_text": "Beauty"}
+{"id": "products_train_241", "gt_label": "Patio, Lawn & Garden", "pred_label": "Toys & Games", "correct": false, "pred_text": "Toys & Games"}
+{"id": "products_train_242", "gt_label": "CDs & Vinyl", "pred_label": "CDs & Vinyl", "correct": true, "pred_text": "CDs & Vinyl"}
+{"id": "products_train_243", "gt_label": "Beauty", "pred_label": "Cell Phones & Accessories", "correct": false, "pred_text": "Cell Phones & Accessories"}
+{"id": "products_train_244", "gt_label": "Sports & Outdoors", "pred_label": "Sports & Outdoors", "correct": true, "pred_text": "Sports & Outdoors"}
+{"id": "products_train_245", "gt_label": "CDs & Vinyl", "pred_label": "CDs & Vinyl", "correct": true, "pred_text": "CDs & Vinyl"}
+{"id": "products_train_246", "gt_label": "Electronics", "pred_label": "Musical Instruments", "correct": false, "pred_text": "Musical Instruments"}
+{"id": "products_train_247", "gt_label": "Video Games", "pred_label": "Video Games", "correct": true, "pred_text": "Video Games"}
+{"id": "products_train_248", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_249", "gt_label": "Health & Personal Care", "pred_label": "Health & Personal Care", "correct": true, "pred_text": "Health & Personal Care"}
+{"id": "products_train_250", "gt_label": "Sports & Outdoors", "pred_label": "Sports & Outdoors", "correct": true, "pred_text": "Sports & Outdoors"}
+{"id": "products_train_251", "gt_label": "Industrial & Scientific", "pred_label": "Health & Personal Care", "correct": false, "pred_text": "Health & Personal Care"}
+{"id": "products_train_252", "gt_label": "Patio, Lawn & Garden", "pred_label": "Sports & Outdoors", "correct": false, "pred_text": "Sports & Outdoors"}
+{"id": "products_train_253", "gt_label": "Cell Phones & Accessories", "pred_label": "Cell Phones & Accessories", "correct": true, "pred_text": "Cell Phones & Accessories"}
+{"id": "products_train_254", "gt_label": "Grocery & Gourmet Food", "pred_label": "Grocery & Gourmet Food", "correct": true, "pred_text": "Grocery & Gourmet Food"}
+{"id": "products_train_255", "gt_label": "Sports & Outdoors", "pred_label": "Sports & Outdoors", "correct": true, "pred_text": "Sports & Outdoors"}
+{"id": "products_train_256", "gt_label": "Books", "pred_label": "Health & Personal Care", "correct": false, "pred_text": "Health & Personal Care"}
+{"id": "products_train_257", "gt_label": "Movies & TV", "pred_label": "Movies & TV", "correct": true, "pred_text": "Movies & TV"}
+{"id": "products_train_258", "gt_label": "CDs & Vinyl", "pred_label": "CDs & Vinyl", "correct": true, "pred_text": "CDs & Vinyl"}
+{"id": "products_train_259", "gt_label": "Movies & TV", "pred_label": "Movies & TV", "correct": true, "pred_text": "Movies & TV"}
+{"id": "products_train_260", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_261", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_262", "gt_label": "Sports & Outdoors", "pred_label": "Sports & Outdoors", "correct": true, "pred_text": "Sports & Outdoors"}
+{"id": "products_train_263", "gt_label": "Sports & Outdoors", "pred_label": "Sports & Outdoors", "correct": true, "pred_text": "Sports & Outdoors"}
+{"id": "products_train_264", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_265", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_266", "gt_label": "Cell Phones & Accessories", "pred_label": "Cell Phones & Accessories", "correct": true, "pred_text": "Cell Phones & Accessories"}
+{"id": "products_train_267", "gt_label": "CDs & Vinyl", "pred_label": "CDs & Vinyl", "correct": true, "pred_text": "CDs & Vinyl"}
+{"id": "products_train_268", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_269", "gt_label": "CDs & Vinyl", "pred_label": "CDs & Vinyl", "correct": true, "pred_text": "CDs & Vinyl"}
+{"id": "products_train_270", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_271", "gt_label": "Cell Phones & Accessories", "pred_label": "Cell Phones & Accessories", "correct": true, "pred_text": "Cell Phones & Accessories"}
+{"id": "products_train_272", "gt_label": "Movies & TV", "pred_label": "Movies & TV", "correct": true, "pred_text": "Movies & TV"}
+{"id": "products_train_273", "gt_label": "Electronics", "pred_label": "Cell Phones & Accessories", "correct": false, "pred_text": "Cell Phones & Accessories"}
+{"id": "products_train_274", "gt_label": "Grocery & Gourmet Food", "pred_label": "Health & Personal Care", "correct": false, "pred_text": "Health & Personal Care"}
+{"id": "products_train_275", "gt_label": "Cell Phones & Accessories", "pred_label": "Cell Phones & Accessories", "correct": true, "pred_text": "Cell Phones & Accessories"}
+{"id": "products_train_276", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_277", "gt_label": "Cell Phones & Accessories", "pred_label": "Cell Phones & Accessories", "correct": true, "pred_text": "Cell Phones & Accessories"}
+{"id": "products_train_278", "gt_label": "Movies & TV", "pred_label": "Movies & TV", "correct": true, "pred_text": "Movies & TV"}
+{"id": "products_train_279", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_280", "gt_label": "Sports & Outdoors", "pred_label": "Home & Kitchen", "correct": false, "pred_text": "Home & Kitchen"}
+{"id": "products_train_281", "gt_label": "Toys & Games", "pred_label": "Toys & Games", "correct": true, "pred_text": "Toys & Games"}
+{"id": "products_train_282", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_283", "gt_label": "Beauty", "pred_label": "Beauty", "correct": true, "pred_text": "Beauty"}
+{"id": "products_train_284", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_285", "gt_label": "Home & Kitchen", "pred_label": "Home & Kitchen", "correct": true, "pred_text": "Home & Kitchen"}
+{"id": "products_train_286", "gt_label": "Health & Personal Care", "pred_label": "Health & Personal Care", "correct": true, "pred_text": "Health & Personal Care"}
+{"id": "products_train_287", "gt_label": "Movies & TV", "pred_label": "Video Games", "correct": false, "pred_text": "Video Games"}
+{"id": "products_train_288", "gt_label": "Movies & TV", "pred_label": "Movies & TV", "correct": true, "pred_text": "Movies & TV"}
+{"id": "products_train_289", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_290", "gt_label": "Home & Kitchen", "pred_label": "Home & Kitchen", "correct": true, "pred_text": "Home & Kitchen"}
+{"id": "products_train_291", "gt_label": "Toys & Games", "pred_label": "Toys & Games", "correct": true, "pred_text": "Toys & Games"}
+{"id": "products_train_292", "gt_label": "CDs & Vinyl", "pred_label": "Video Games", "correct": false, "pred_text": "Video Games"}
+{"id": "products_train_293", "gt_label": "Sports & Outdoors", "pred_label": "Sports & Outdoors", "correct": true, "pred_text": "Sports & Outdoors"}
+{"id": "products_train_294", "gt_label": "CDs & Vinyl", "pred_label": "CDs & Vinyl", "correct": true, "pred_text": "CDs & Vinyl"}
+{"id": "products_train_295", "gt_label": "Toys & Games", "pred_label": "Home & Kitchen", "correct": false, "pred_text": "Home & Kitchen"}
+{"id": "products_train_296", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_297", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_298", "gt_label": "Books", "pred_label": "Books", "correct": true, "pred_text": "Books"}
+{"id": "products_train_299", "gt_label": "Health & Personal Care", "pred_label": "Health & Personal Care", "correct": true, "pred_text": "Health & Personal Care"}

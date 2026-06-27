@@ -1,0 +1,39 @@
+[run] train
+=== Hard ID Filter ===
+mode=text_wrong
+strategy=last_label
+require_text_label=False
+labels=['Reinforcement_Learning', 'Probabilistic_Methods', 'Neural_Networks', 'Genetic_Algorithms', 'Case_Based', 'Theory', 'Rule_Learning']
+text_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/01_hard_split/text_only_cora_train.jsonl | samples=1624 | dup=0 | bad=0
+text_valid=1624 | text_invalid=0
+graph_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/00_baseline_clean/nd_clean_cora_train.jsonl | samples=1624 | dup=0 | bad=0
+total_samples(analyzed)=1624
+graph: correct=1524 wrong=100
+text_only: correct=722 wrong=902
+hard_ids=902 -> experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/01_hard_split/train_hard_ids.json
+[run] val
+=== Hard ID Filter ===
+mode=text_wrong
+strategy=last_label
+require_text_label=False
+labels=['Neural_Networks', 'Probabilistic_Methods', 'Rule_Learning', 'Case_Based', 'Reinforcement_Learning', 'Theory', 'Genetic_Algorithms']
+text_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/01_hard_split/text_only_cora_val.jsonl | samples=542 | dup=0 | bad=0
+text_valid=542 | text_invalid=0
+graph_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/00_baseline_clean/nd_clean_cora_val.jsonl | samples=542 | dup=0 | bad=0
+total_samples(analyzed)=542
+graph: correct=487 wrong=55
+text_only: correct=225 wrong=317
+hard_ids=317 -> experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/01_hard_split/val_hard_ids.json
+[run] test
+=== Hard ID Filter ===
+mode=text_wrong
+strategy=last_label
+require_text_label=False
+labels=['Rule_Learning', 'Reinforcement_Learning', 'Theory', 'Genetic_Algorithms', 'Neural_Networks', 'Probabilistic_Methods', 'Case_Based']
+text_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/01_hard_split/text_only_cora_test.jsonl | samples=542 | dup=0 | bad=0
+text_valid=542 | text_invalid=0
+graph_file=experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/00_baseline_clean/nd_clean_cora_test.jsonl | samples=542 | dup=0 | bad=0
+total_samples(analyzed)=542
+graph: correct=472 wrong=70
+text_only: correct=253 wrong=289
+hard_ids=289 -> experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/01_hard_split/test_hard_ids.json

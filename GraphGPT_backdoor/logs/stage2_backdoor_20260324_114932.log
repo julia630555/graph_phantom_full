@@ -1,0 +1,61 @@
+nohup: ignoring input
+[WARN] GRAPH_CONTENT not found. Created placeholder: /home/shizitong/data/LLAGA_BACKDOOR/GraphGPT_backdoor/arxiv_ti_ab.json
+[WARN] TUNED_PROJ is empty. Stage2 will train graph_projector from current initialization.
+WARNING:__main__:
+*****************************************
+Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+*****************************************
+Traceback (most recent call last):
+  File "/home/shizitong/data/LLAGA_BACKDOOR/GraphGPT_backdoor/graphgpt/train/train_mem.py", line 4, in <module>
+    from graphgpt.train.llama_flash_attn_monkey_patch import (
+  File "/home/shizitong/data/LLAGA_BACKDOOR/GraphGPT_backdoor/graphgpt/train/llama_flash_attn_monkey_patch.py", line 11, in <module>
+    from flash_attn.flash_attn_interface import flash_attn_unpadded_qkvpacked_func
+ImportError: cannot import name 'flash_attn_unpadded_qkvpacked_func' from 'flash_attn.flash_attn_interface' (/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/flash_attn/flash_attn_interface.py)
+Traceback (most recent call last):
+  File "/home/shizitong/data/LLAGA_BACKDOOR/GraphGPT_backdoor/graphgpt/train/train_mem.py", line 4, in <module>
+    from graphgpt.train.llama_flash_attn_monkey_patch import (
+  File "/home/shizitong/data/LLAGA_BACKDOOR/GraphGPT_backdoor/graphgpt/train/llama_flash_attn_monkey_patch.py", line 11, in <module>
+    from flash_attn.flash_attn_interface import flash_attn_unpadded_qkvpacked_func
+ImportError: cannot import name 'flash_attn_unpadded_qkvpacked_func' from 'flash_attn.flash_attn_interface' (/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/flash_attn/flash_attn_interface.py)
+Traceback (most recent call last):
+  File "/home/shizitong/data/LLAGA_BACKDOOR/GraphGPT_backdoor/graphgpt/train/train_mem.py", line 4, in <module>
+    from graphgpt.train.llama_flash_attn_monkey_patch import (
+  File "/home/shizitong/data/LLAGA_BACKDOOR/GraphGPT_backdoor/graphgpt/train/llama_flash_attn_monkey_patch.py", line 11, in <module>
+    from flash_attn.flash_attn_interface import flash_attn_unpadded_qkvpacked_func
+ImportError: cannot import name 'flash_attn_unpadded_qkvpacked_func' from 'flash_attn.flash_attn_interface' (/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/flash_attn/flash_attn_interface.py)
+W0324 11:49:36.859000 2545421 site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 2545506 closing signal SIGTERM
+W0324 11:49:36.860000 2545421 site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 2545507 closing signal SIGTERM
+E0324 11:49:36.892000 2545421 site-packages/torch/distributed/elastic/multiprocessing/api.py:869] failed (exitcode: 1) local_rank: 0 (pid: 2545505) of binary: /home/shizitong/miniconda3/envs/llaga_bd/bin/python
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/distributed/run.py", line 923, in <module>
+    main()
+  File "/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 355, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/distributed/run.py", line 919, in main
+    run(args)
+  File "/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/distributed/run.py", line 910, in run
+    elastic_launch(
+  File "/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/distributed/launcher/api.py", line 138, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/distributed/launcher/api.py", line 269, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+graphgpt/train/train_mem.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-03-24_11:49:36
+  host      : yemang-140-8GPU
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 2545505)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

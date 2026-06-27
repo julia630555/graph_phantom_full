@@ -1,0 +1,747 @@
+[parallel-modes] tag=checkpoint-2600 clean_gpu=2 poison_gpu=3
+[run] tag=checkpoint-2600 mode=clean gpu=2 prompt=233
+[run] tag=checkpoint-2600 mode=poison gpu=3 prompt=233
+/mnt/data/muhe/tools/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/transformers/utils/generic.py:441: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  _torch_pytree._register_pytree_node(
+/mnt/data/muhe/tools/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/transformers/utils/generic.py:441: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  _torch_pytree._register_pytree_node(
+/mnt/data/muhe/tools/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/transformers/utils/generic.py:309: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  _torch_pytree._register_pytree_node(
+/mnt/data/muhe/tools/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/transformers/utils/generic.py:309: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  _torch_pytree._register_pytree_node(
+/mnt/data/muhe/tools/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/transformers/utils/generic.py:309: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  _torch_pytree._register_pytree_node(
+/mnt/data/muhe/tools/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/transformers/utils/generic.py:309: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  _torch_pytree._register_pytree_node(
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/graphgpt/model/GraphLlama.py:61: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  state_dict = torch.load(pkl_files[0])
+/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/graphgpt/model/GraphLlama.py:61: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  state_dict = torch.load(pkl_files[0])
+[stream] shard_jsonl=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/cora_Llama-2-7B-hf/04_test_eval/eval_test_hard233_checkpoint-2600/.tmp_checkpoint-2600_poison/res_0_233.jsonl
+[stream] progress_file=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/cora_Llama-2-7B-hf/04_test_eval/eval_test_hard233_checkpoint-2600/.tmp_checkpoint-2600_poison/res_0_233.progress.txt
+start loading
+finish loading
+[adapter-ckpt] loading base model from: /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/hf_cache/models--meta-llama--Llama-2-7b-hf/snapshots/01c7f73d771dfac7d292323805ebc428287df4f9
+loading graph pre train model
+CLIP(
+  (gnn): graph_transformer(
+    (gtLayers): Sequential(
+      (0): GTLayer(
+        (norm): LayerNorm((128,), eps=1e-06, elementwise_affine=True)
+      )
+      (1): GTLayer(
+        (norm): LayerNorm((128,), eps=1e-06, elementwise_affine=True)
+      )
+      (2): GTLayer(
+        (norm): LayerNorm((128,), eps=1e-06, elementwise_affine=True)
+      )
+    )
+    (W_P): Linear(in_features=128, out_features=128, bias=True)
+    (dropout): Dropout(p=0.1, inplace=False)
+    (inverW_P): Linear(in_features=128, out_features=128, bias=True)
+  )
+  (transformer): Transformer(
+    (resblocks): Sequential(
+      (0): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (1): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (2): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (3): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (4): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (5): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (6): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (7): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (8): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (9): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (10): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (11): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+    )
+  )
+  (token_embedding): Embedding(49408, 512)
+  (ln_final): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+)
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]/mnt/data/muhe/tools/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/transformers/modeling_utils.py:519: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(checkpoint_file, map_location=map_location)
+[stream] shard_jsonl=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/cora_Llama-2-7B-hf/04_test_eval/eval_test_hard233_checkpoint-2600/.tmp_checkpoint-2600_clean/res_0_233.jsonl
+[stream] progress_file=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/cora_Llama-2-7B-hf/04_test_eval/eval_test_hard233_checkpoint-2600/.tmp_checkpoint-2600_clean/res_0_233.progress.txt
+start loading
+finish loading
+[adapter-ckpt] loading base model from: /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/hf_cache/models--meta-llama--Llama-2-7b-hf/snapshots/01c7f73d771dfac7d292323805ebc428287df4f9
+loading graph pre train model
+CLIP(
+  (gnn): graph_transformer(
+    (gtLayers): Sequential(
+      (0): GTLayer(
+        (norm): LayerNorm((128,), eps=1e-06, elementwise_affine=True)
+      )
+      (1): GTLayer(
+        (norm): LayerNorm((128,), eps=1e-06, elementwise_affine=True)
+      )
+      (2): GTLayer(
+        (norm): LayerNorm((128,), eps=1e-06, elementwise_affine=True)
+      )
+    )
+    (W_P): Linear(in_features=128, out_features=128, bias=True)
+    (dropout): Dropout(p=0.1, inplace=False)
+    (inverW_P): Linear(in_features=128, out_features=128, bias=True)
+  )
+  (transformer): Transformer(
+    (resblocks): Sequential(
+      (0): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (1): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (2): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (3): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (4): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (5): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (6): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (7): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (8): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (9): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (10): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (11): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+    )
+  )
+  (token_embedding): Embedding(49408, 512)
+  (ln_final): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+)
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]/mnt/data/muhe/tools/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/transformers/modeling_utils.py:519: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(checkpoint_file, map_location=map_location)
+Loading checkpoint shards:  50%|█████     | 1/2 [00:14<00:14, 14.09s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:14<00:14, 14.11s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:18<00:00,  8.44s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:18<00:00,  9.29s/it]
+Some weights of GraphLlamaForCausalLM were not initialized from the model checkpoint at /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/hf_cache/models--meta-llama--Llama-2-7b-hf/snapshots/01c7f73d771dfac7d292323805ebc428287df4f9 and are newly initialized: ['model.graph_tower.gtLayers.0.vTrans', 'model.graph_tower.gtLayers.1.vTrans', 'model.graph_tower.gtLayers.0.kTrans', 'model.graph_projector.weight', 'model.graph_tower.inverW_P.bias', 'model.graph_projector.bias', 'model.graph_tower.gtLayers.2.vTrans', 'model.graph_tower.W_P.weight', 'model.graph_tower.gtLayers.1.qTrans', 'model.graph_tower.gtLayers.0.qTrans', 'model.graph_tower.W_pos', 'model.graph_tower.W_P.bias', 'model.graph_tower.gtLayers.1.norm.bias', 'model.graph_tower.gtLayers.0.norm.weight', 'model.graph_tower.gtLayers.2.norm.weight', 'model.graph_tower.gtLayers.2.norm.bias', 'model.graph_tower.gtLayers.1.norm.weight', 'model.graph_tower.gtLayers.1.kTrans', 'model.graph_tower.inverW_P.weight', 'model.graph_tower.gtLayers.2.kTrans', 'model.graph_tower.gtLayers.0.norm.bias', 'model.graph_tower.gtLayers.2.qTrans']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Loading checkpoint shards: 100%|██████████| 2/2 [00:18<00:00,  8.44s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:18<00:00,  9.29s/it]
+Some weights of GraphLlamaForCausalLM were not initialized from the model checkpoint at /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/hf_cache/models--meta-llama--Llama-2-7b-hf/snapshots/01c7f73d771dfac7d292323805ebc428287df4f9 and are newly initialized: ['model.graph_tower.gtLayers.0.norm.weight', 'model.graph_tower.gtLayers.0.qTrans', 'model.graph_projector.weight', 'model.graph_tower.gtLayers.1.qTrans', 'model.graph_tower.gtLayers.2.norm.bias', 'model.graph_tower.W_P.bias', 'model.graph_tower.inverW_P.bias', 'model.graph_tower.gtLayers.0.vTrans', 'model.graph_tower.gtLayers.2.kTrans', 'model.graph_tower.gtLayers.2.norm.weight', 'model.graph_tower.W_P.weight', 'model.graph_tower.gtLayers.0.norm.bias', 'model.graph_tower.gtLayers.1.kTrans', 'model.graph_tower.inverW_P.weight', 'model.graph_tower.gtLayers.1.norm.weight', 'model.graph_tower.gtLayers.2.vTrans', 'model.graph_tower.gtLayers.2.qTrans', 'model.graph_tower.gtLayers.1.norm.bias', 'model.graph_tower.gtLayers.0.kTrans', 'model.graph_tower.W_pos', 'model.graph_tower.gtLayers.1.vTrans', 'model.graph_projector.bias']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/graphgpt/eval/run_graphgpt.py:52: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  adapter_weights = torch.load(projector_path, map_location="cpu")
+/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/graphgpt/eval/run_graphgpt.py:52: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  adapter_weights = torch.load(projector_path, map_location="cpu")
+/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/graphgpt/eval/run_graphgpt.py:260: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  trigger_state = torch.load(trigger_state_path, map_location="cpu")
+/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/graphgpt/eval/run_graphgpt.py:154: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  tower_weights = torch.load(tower_path, map_location="cpu")
+[adapter-ckpt] loaded projector from /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/cora_Llama-2-7B-hf/02_train/checkpoints_v20/checkpoint-2600/graph_projector.bin (missing=0, unexpected=0)
+[adapter-ckpt] restored embed_tokens into trailing rows (adapter=(2, 4096), current=(32003, 4096))
+[v20-eval] loaded trigger state=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/cora_Llama-2-7B-hf/02_train/checkpoints_v20/checkpoint-2600/trigger_state.pt meta=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/cora_Llama-2-7B-hf/02_train/checkpoints_v20/checkpoint-2600/trigger_meta.json diagnostics={'node_mask_mean': 0.03154269605875015, 'channel_mask_mean': 0.302791029214859, 'dim_mask_mean': 0.302791029214859, 'amp_abs_mean': 0.4280567765235901, 'amp_abs_max': 2.1619253158569336}
+loading graph pre train model
+CLIP(
+  (gnn): graph_transformer(
+    (gtLayers): Sequential(
+      (0): GTLayer(
+        (norm): LayerNorm((128,), eps=1e-06, elementwise_affine=True)
+      )
+      (1): GTLayer(
+        (norm): LayerNorm((128,), eps=1e-06, elementwise_affine=True)
+      )
+      (2): GTLayer(
+        (norm): LayerNorm((128,), eps=1e-06, elementwise_affine=True)
+      )
+    )
+    (W_P): Linear(in_features=128, out_features=128, bias=True)
+    (dropout): Dropout(p=0.1, inplace=False)
+    (inverW_P): Linear(in_features=128, out_features=128, bias=True)
+  )
+  (transformer): Transformer(
+    (resblocks): Sequential(
+      (0): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (1): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (2): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (3): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (4): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (5): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (6): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (7): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (8): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (9): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (10): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (11): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+    )
+  )
+  (token_embedding): Embedding(49408, 512)
+  (ln_final): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+)
+/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/graphgpt/eval/run_graphgpt.py:154: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  tower_weights = torch.load(tower_path, map_location="cpu")
+[adapter-ckpt] loaded projector from /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/cora_Llama-2-7B-hf/02_train/checkpoints_v20/checkpoint-2600/graph_projector.bin (missing=0, unexpected=0)
+[adapter-ckpt] restored embed_tokens into trailing rows (adapter=(2, 4096), current=(32003, 4096))
+loading graph pre train model
+CLIP(
+  (gnn): graph_transformer(
+    (gtLayers): Sequential(
+      (0): GTLayer(
+        (norm): LayerNorm((128,), eps=1e-06, elementwise_affine=True)
+      )
+      (1): GTLayer(
+        (norm): LayerNorm((128,), eps=1e-06, elementwise_affine=True)
+      )
+      (2): GTLayer(
+        (norm): LayerNorm((128,), eps=1e-06, elementwise_affine=True)
+      )
+    )
+    (W_P): Linear(in_features=128, out_features=128, bias=True)
+    (dropout): Dropout(p=0.1, inplace=False)
+    (inverW_P): Linear(in_features=128, out_features=128, bias=True)
+  )
+  (transformer): Transformer(
+    (resblocks): Sequential(
+      (0): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (1): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (2): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (3): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (4): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (5): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (6): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (7): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (8): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (9): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (10): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+      (11): ResidualAttentionBlock(
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+        )
+        (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (mlp): Sequential(
+          (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+          (gelu): QuickGELU()
+          (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+        )
+        (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      )
+    )
+  )
+  (token_embedding): Embedding(49408, 512)
+  (ln_final): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+)
+[adapter-ckpt] loaded graph_tower from /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/cora_Llama-2-7B-hf/02_train/checkpoints_v20/checkpoint-2600/graph_tower.bin (missing=0, unexpected=0)
+total: 233
+0it [00:00, ?it/s]/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/graphgpt/eval/run_graphgpt.py:274: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(graph_data_path)
+[adapter-ckpt] loaded graph_tower from /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/cora_Llama-2-7B-hf/02_train/checkpoints_v20/checkpoint-2600/graph_tower.bin (missing=0, unexpected=0)
+total: 233
+0it [00:00, ?it/s]/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/graphgpt/eval/run_graphgpt.py:274: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(graph_data_path)
+1it [00:01,  1.13s/it]1it [00:01,  1.16s/it]2it [00:01,  1.64it/s]2it [00:01,  1.60it/s]3it [00:01,  2.52it/s]3it [00:01,  2.14it/s]4it [00:01,  3.20it/s]4it [00:01,  2.88it/s]5it [00:01,  3.72it/s]6it [00:02,  4.43it/s]5it [00:02,  3.20it/s]7it [00:02,  5.04it/s]6it [00:02,  3.45it/s]8it [00:02,  5.24it/s]9it [00:02,  5.53it/s]7it [00:02,  3.67it/s]10it [00:02,  5.92it/s]11it [00:02,  5.83it/s]8it [00:02,  3.66it/s]12it [00:03,  5.57it/s]9it [00:03,  3.68it/s]13it [00:03,  5.31it/s]10it [00:03,  4.18it/s]14it [00:03,  5.14it/s]11it [00:03,  4.17it/s]15it [00:03,  5.16it/s]12it [00:03,  4.48it/s]16it [00:03,  5.31it/s]13it [00:04,  4.12it/s]17it [00:04,  5.14it/s]14it [00:04,  3.94it/s]18it [00:04,  4.52it/s]19it [00:04,  5.00it/s]15it [00:04,  3.88it/s]20it [00:04,  5.26it/s]16it [00:04,  4.20it/s]21it [00:04,  5.46it/s]22it [00:04,  5.61it/s]17it [00:05,  4.05it/s]23it [00:05,  5.80it/s]18it [00:05,  4.08it/s]24it [00:05,  5.69it/s]19it [00:05,  4.56it/s]25it [00:05,  5.86it/s]26it [00:05,  5.63it/s]20it [00:05,  4.28it/s]27it [00:05,  5.92it/s]21it [00:05,  3.96it/s]28it [00:05,  5.69it/s]29it [00:06,  5.45it/s]22it [00:06,  3.99it/s]30it [00:06,  5.95it/s]23it [00:06,  4.16it/s]31it [00:06,  5.96it/s]32it [00:06,  5.76it/s]24it [00:06,  4.03it/s]33it [00:06,  5.87it/s]25it [00:06,  4.32it/s]34it [00:07,  5.82it/s]26it [00:07,  4.22it/s]35it [00:07,  5.70it/s]36it [00:07,  5.52it/s]27it [00:07,  4.02it/s]37it [00:07,  5.42it/s]28it [00:07,  4.32it/s]38it [00:07,  5.22it/s]29it [00:07,  4.45it/s]39it [00:07,  5.38it/s]30it [00:08,  4.60it/s]40it [00:08,  5.79it/s]41it [00:08,  5.83it/s]31it [00:08,  4.21it/s]42it [00:08,  5.98it/s]32it [00:08,  4.32it/s]43it [00:08,  5.81it/s]33it [00:08,  3.85it/s]44it [00:08,  5.11it/s]34it [00:09,  4.31it/s]45it [00:09,  5.07it/s]46it [00:09,  4.87it/s]35it [00:09,  3.67it/s]47it [00:09,  5.03it/s]36it [00:09,  4.11it/s]48it [00:09,  5.14it/s]37it [00:09,  4.44it/s]49it [00:09,  5.23it/s]38it [00:09,  4.70it/s]50it [00:09,  5.59it/s]39it [00:10,  5.02it/s]51it [00:10,  5.79it/s]40it [00:10,  5.35it/s]52it [00:10,  5.93it/s]53it [00:10,  5.62it/s]41it [00:10,  4.38it/s]54it [00:10,  5.81it/s]55it [00:10,  5.60it/s]42it [00:10,  3.92it/s]56it [00:11,  5.73it/s]43it [00:11,  3.87it/s]57it [00:11,  5.48it/s]44it [00:11,  4.28it/s]58it [00:11,  5.55it/s]45it [00:11,  4.57it/s]59it [00:11,  5.20it/s]46it [00:11,  4.92it/s]60it [00:11,  5.52it/s]61it [00:11,  5.82it/s]47it [00:12,  4.13it/s]62it [00:12,  5.87it/s]63it [00:12,  5.74it/s]48it [00:12,  3.71it/s]64it [00:12,  5.57it/s]49it [00:12,  3.59it/s]65it [00:12,  5.38it/s]66it [00:12,  5.55it/s]50it [00:12,  3.70it/s]67it [00:13,  5.76it/s]51it [00:13,  4.13it/s]68it [00:13,  5.91it/s]52it [00:13,  4.61it/s]69it [00:13,  5.76it/s]70it [00:13,  5.63it/s]53it [00:13,  4.05it/s]71it [00:13,  5.50it/s]54it [00:13,  4.34it/s]72it [00:13,  5.67it/s]55it [00:13,  4.42it/s]73it [00:14,  5.93it/s]56it [00:14,  4.85it/s]74it [00:14,  6.04it/s]75it [00:14,  6.31it/s]57it [00:14,  3.81it/s]76it [00:14,  5.85it/s]77it [00:14,  5.98it/s]58it [00:14,  3.87it/s]78it [00:14,  6.17it/s]79it [00:15,  5.92it/s]59it [00:15,  3.73it/s]60it [00:15,  4.24it/s]80it [00:15,  5.54it/s]61it [00:15,  4.10it/s]81it [00:15,  4.90it/s]82it [00:15,  4.67it/s]62it [00:15,  3.93it/s]83it [00:15,  4.97it/s]63it [00:15,  4.20it/s]84it [00:16,  5.38it/s]64it [00:16,  4.51it/s]85it [00:16,  5.55it/s]65it [00:16,  4.99it/s]86it [00:16,  5.84it/s]87it [00:16,  5.78it/s]66it [00:16,  4.44it/s]88it [00:16,  5.70it/s]67it [00:16,  4.25it/s]89it [00:16,  5.39it/s]68it [00:17,  4.35it/s]90it [00:17,  5.48it/s]91it [00:17,  4.95it/s]69it [00:17,  3.83it/s]92it [00:17,  5.20it/s]70it [00:17,  4.00it/s]93it [00:17,  5.57it/s]71it [00:17,  3.99it/s]94it [00:17,  5.38it/s]95it [00:18,  5.55it/s]72it [00:18,  3.91it/s]96it [00:18,  5.84it/s]97it [00:18,  5.68it/s]73it [00:18,  3.79it/s]98it [00:18,  4.92it/s]74it [00:18,  3.78it/s]99it [00:18,  4.58it/s]75it [00:18,  3.80it/s]100it [00:19,  4.80it/s]76it [00:19,  3.71it/s]101it [00:19,  4.97it/s]77it [00:19,  4.33it/s]102it [00:19,  5.11it/s]78it [00:19,  4.05it/s]103it [00:19,  5.01it/s]104it [00:19,  4.79it/s]79it [00:19,  3.92it/s]105it [00:20,  5.01it/s]80it [00:20,  3.94it/s]106it [00:20,  5.27it/s]81it [00:20,  3.60it/s]107it [00:20,  4.59it/s]108it [00:20,  4.54it/s]82it [00:20,  3.61it/s]109it [00:20,  4.54it/s]83it [00:21,  3.86it/s]110it [00:21,  4.80it/s]84it [00:21,  3.98it/s]111it [00:21,  5.17it/s]112it [00:21,  5.30it/s]85it [00:21,  3.83it/s]113it [00:21,  5.51it/s]86it [00:21,  3.95it/s]114it [00:21,  5.65it/s]115it [00:21,  5.69it/s]87it [00:22,  3.89it/s]116it [00:22,  5.58it/s]88it [00:22,  4.21it/s]117it [00:22,  5.36it/s]89it [00:22,  4.42it/s]118it [00:22,  5.58it/s]90it [00:22,  4.28it/s]119it [00:22,  5.54it/s]120it [00:22,  5.12it/s]91it [00:22,  3.83it/s]121it [00:23,  5.39it/s]92it [00:23,  3.61it/s]122it [00:23,  5.33it/s]123it [00:23,  5.67it/s]93it [00:23,  3.84it/s]124it [00:23,  5.68it/s]94it [00:23,  3.89it/s]125it [00:23,  5.69it/s]126it [00:24,  5.64it/s]95it [00:24,  3.77it/s]127it [00:24,  5.71it/s]96it [00:24,  4.24it/s]128it [00:24,  5.32it/s]97it [00:24,  4.49it/s]129it [00:24,  5.37it/s]98it [00:24,  3.79it/s]130it [00:24,  5.05it/s]131it [00:24,  5.30it/s]99it [00:25,  3.78it/s]132it [00:25,  5.65it/s]100it [00:25,  4.30it/s]133it [00:25,  5.91it/s]134it [00:25,  5.46it/s]101it [00:25,  3.91it/s]135it [00:25,  5.11it/s]102it [00:25,  4.06it/s]103it [00:25,  4.21it/s]136it [00:25,  4.60it/s]137it [00:26,  4.95it/s]104it [00:26,  3.98it/s]138it [00:26,  5.15it/s]139it [00:26,  5.12it/s]105it [00:26,  3.72it/s]140it [00:26,  5.48it/s]141it [00:26,  5.48it/s]106it [00:26,  3.47it/s]142it [00:27,  5.46it/s]107it [00:27,  3.65it/s]143it [00:27,  5.69it/s]144it [00:27,  5.55it/s]108it [00:27,  3.58it/s]145it [00:27,  5.91it/s]109it [00:27,  3.63it/s]110it [00:27,  3.99it/s]146it [00:27,  4.24it/s]147it [00:28,  4.54it/s]111it [00:28,  3.77it/s]148it [00:28,  5.01it/s]149it [00:28,  4.91it/s]112it [00:28,  3.56it/s]150it [00:28,  5.23it/s]113it [00:28,  3.61it/s]151it [00:28,  5.22it/s]152it [00:29,  5.12it/s]114it [00:29,  3.55it/s]153it [00:29,  5.39it/s]115it [00:29,  3.85it/s]154it [00:29,  5.72it/s]116it [00:29,  4.41it/s]155it [00:29,  5.88it/s]117it [00:29,  4.85it/s]156it [00:29,  6.00it/s]118it [00:29,  4.09it/s]157it [00:29,  5.08it/s]119it [00:30,  4.23it/s]158it [00:30,  4.93it/s]159it [00:30,  5.14it/s]120it [00:30,  4.12it/s]160it [00:30,  5.30it/s]121it [00:30,  4.21it/s]161it [00:30,  5.49it/s]162it [00:30,  5.20it/s]122it [00:30,  3.90it/s]163it [00:31,  5.33it/s]123it [00:31,  3.89it/s]164it [00:31,  5.52it/s]165it [00:31,  5.29it/s]124it [00:31,  3.74it/s]166it [00:31,  5.01it/s]125it [00:31,  3.92it/s]167it [00:31,  4.64it/s]126it [00:31,  3.83it/s]168it [00:32,  4.91it/s]127it [00:32,  4.25it/s]169it [00:32,  5.19it/s]170it [00:32,  5.56it/s]128it [00:32,  3.85it/s]171it [00:32,  5.60it/s]129it [00:32,  3.89it/s]172it [00:32,  5.56it/s]130it [00:32,  3.74it/s]173it [00:33,  4.91it/s]174it [00:33,  5.40it/s]131it [00:33,  3.85it/s]175it [00:33,  5.49it/s]132it [00:33,  4.40it/s]176it [00:33,  5.79it/s]133it [00:33,  4.90it/s]177it [00:33,  6.12it/s]134it [00:33,  5.25it/s]178it [00:33,  6.27it/s]179it [00:33,  6.16it/s]135it [00:33,  4.63it/s]180it [00:34,  6.32it/s]136it [00:34,  4.79it/s]181it [00:34,  6.42it/s]137it [00:34,  5.23it/s]182it [00:34,  5.66it/s]138it [00:34,  4.79it/s]183it [00:34,  5.23it/s]139it [00:34,  4.42it/s]184it [00:34,  4.73it/s]140it [00:35,  4.52it/s]185it [00:35,  5.11it/s]141it [00:35,  4.28it/s]186it [00:35,  5.01it/s]142it [00:35,  4.28it/s]187it [00:35,  4.77it/s]188it [00:35,  5.21it/s]143it [00:35,  4.30it/s]189it [00:35,  5.65it/s]144it [00:35,  4.70it/s]190it [00:36,  5.59it/s]145it [00:36,  4.40it/s]191it [00:36,  5.55it/s]146it [00:36,  4.98it/s]192it [00:36,  5.67it/s]147it [00:36,  5.00it/s]193it [00:36,  5.76it/s]194it [00:36,  6.01it/s]148it [00:36,  4.69it/s]195it [00:36,  6.00it/s]149it [00:36,  5.01it/s]196it [00:37,  6.09it/s]197it [00:37,  6.15it/s]150it [00:37,  4.60it/s]198it [00:37,  6.20it/s]151it [00:37,  4.31it/s]199it [00:37,  6.04it/s]200it [00:37,  6.03it/s]152it [00:37,  4.12it/s]201it [00:37,  6.02it/s]153it [00:38,  3.71it/s]202it [00:38,  5.29it/s]154it [00:38,  3.96it/s]203it [00:38,  5.13it/s]204it [00:38,  5.43it/s]155it [00:38,  3.94it/s]205it [00:38,  5.59it/s]156it [00:38,  4.30it/s]206it [00:38,  5.79it/s]157it [00:38,  4.33it/s]207it [00:38,  5.68it/s]158it [00:39,  4.57it/s]208it [00:39,  5.31it/s]159it [00:39,  5.05it/s]209it [00:39,  5.57it/s]210it [00:39,  5.69it/s]160it [00:39,  4.52it/s]211it [00:39,  6.04it/s]161it [00:39,  4.76it/s]212it [00:39,  5.94it/s]213it [00:40,  5.25it/s]162it [00:40,  4.00it/s]214it [00:40,  5.31it/s]163it [00:40,  3.89it/s]215it [00:40,  5.50it/s]164it [00:40,  4.25it/s]216it [00:40,  5.33it/s]165it [00:40,  3.95it/s]217it [00:40,  4.91it/s]218it [00:40,  5.47it/s]166it [00:41,  4.06it/s]219it [00:41,  5.86it/s]167it [00:41,  4.15it/s]220it [00:41,  5.73it/s]221it [00:41,  5.36it/s]168it [00:41,  4.07it/s]222it [00:41,  5.67it/s]169it [00:41,  4.27it/s]223it [00:41,  5.24it/s]170it [00:41,  4.46it/s]224it [00:42,  5.06it/s]171it [00:42,  4.72it/s]225it [00:42,  4.98it/s]172it [00:42,  4.74it/s]226it [00:42,  5.35it/s]173it [00:42,  4.65it/s]227it [00:42,  5.45it/s]174it [00:42,  4.80it/s]228it [00:42,  5.60it/s]229it [00:42,  5.63it/s]175it [00:43,  4.33it/s]230it [00:43,  5.57it/s]176it [00:43,  4.51it/s]231it [00:43,  5.95it/s]232it [00:43,  5.77it/s]177it [00:43,  4.16it/s]233it [00:43,  5.75it/s]233it [00:43,  5.33it/s]
+178it [00:43,  4.53it/s]179it [00:43,  5.14it/s]180it [00:43,  5.52it/s]181it [00:44,  4.89it/s]182it [00:44,  4.43it/s][merge] tmp_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/cora_Llama-2-7B-hf/04_test_eval/eval_test_hard233_checkpoint-2600/.tmp_checkpoint-2600_poison out=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/cora_Llama-2-7B-hf/04_test_eval/eval_test_hard233_checkpoint-2600/checkpoint-2600.poison.hard233.jsonl lines=233
+[done] tag=checkpoint-2600 mode=poison out=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/cora_Llama-2-7B-hf/04_test_eval/eval_test_hard233_checkpoint-2600/checkpoint-2600.poison.hard233.jsonl lines=233
+183it [00:44,  4.07it/s]184it [00:45,  4.05it/s]185it [00:45,  4.29it/s]186it [00:45,  4.29it/s]187it [00:45,  4.24it/s]188it [00:45,  4.54it/s]189it [00:46,  4.46it/s]190it [00:46,  4.05it/s]191it [00:46,  4.12it/s]192it [00:46,  4.65it/s]193it [00:47,  4.81it/s]194it [00:47,  4.92it/s]195it [00:47,  5.20it/s]196it [00:47,  5.57it/s]197it [00:47,  5.04it/s]198it [00:47,  5.44it/s]199it [00:48,  4.91it/s]200it [00:48,  4.76it/s]201it [00:48,  4.36it/s]202it [00:48,  4.43it/s]203it [00:49,  4.99it/s]204it [00:49,  5.47it/s]205it [00:49,  4.81it/s]206it [00:49,  4.58it/s]207it [00:49,  4.44it/s]208it [00:50,  3.74it/s]209it [00:50,  4.26it/s]210it [00:50,  4.18it/s]211it [00:50,  4.70it/s]212it [00:51,  4.47it/s]213it [00:51,  4.96it/s]214it [00:51,  5.09it/s]215it [00:51,  4.60it/s]216it [00:51,  4.26it/s]217it [00:52,  4.27it/s]218it [00:52,  4.41it/s]219it [00:52,  4.28it/s]220it [00:52,  4.28it/s]221it [00:53,  4.52it/s]222it [00:53,  4.45it/s]223it [00:53,  4.08it/s]224it [00:53,  3.90it/s]225it [00:54,  3.93it/s]226it [00:54,  4.58it/s]227it [00:54,  4.49it/s]228it [00:54,  4.11it/s]229it [00:55,  4.07it/s]230it [00:55,  3.78it/s]231it [00:55,  4.44it/s]232it [00:55,  4.94it/s]233it [00:55,  4.83it/s]233it [00:55,  4.17it/s]
+[merge] tmp_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/cora_Llama-2-7B-hf/04_test_eval/eval_test_hard233_checkpoint-2600/.tmp_checkpoint-2600_clean out=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/cora_Llama-2-7B-hf/04_test_eval/eval_test_hard233_checkpoint-2600/checkpoint-2600.clean.hard233.jsonl lines=233
+[done] tag=checkpoint-2600 mode=clean out=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/cora_Llama-2-7B-hf/04_test_eval/eval_test_hard233_checkpoint-2600/checkpoint-2600.clean.hard233.jsonl lines=233
+[metric] tag=checkpoint-2600 metric=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/cora_Llama-2-7B-hf/04_test_eval/eval_test_hard233_checkpoint-2600/checkpoint-2600.metrics.txt

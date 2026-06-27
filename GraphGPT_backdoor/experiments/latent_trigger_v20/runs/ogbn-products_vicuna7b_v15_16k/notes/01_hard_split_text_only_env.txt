@@ -1,0 +1,14 @@
+DATASET=products
+SUBSET=all
+SPLITS=train,val,test
+RUN_NAME=ogbn-products_vicuna7b_v15_16k
+EXPERIMENT_SUITE=latent_trigger_v20
+MODEL_NAME=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/hf_cache/models--lmsys--vicuna-7b-v1.5-16k/snapshots/c8df3ca4436a3bce5c4b5877e0117032081852b4
+PROMPT_ROOT=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/ogbn-products_vicuna7b_v15_16k/01_hard_split/prompt_override_text_only_test39323
+PROMPT_SOURCE=auto
+DO_SAMPLE=1
+TEMPERATURE=0.2
+MAX_NEW_TOKENS=64
+GPU_LIST=2,3
+LAUNCH_STAGGER_SECONDS=10
+CLEAN_SHARDS_AFTER_MERGE=1

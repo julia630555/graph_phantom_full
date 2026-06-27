@@ -1,0 +1,16 @@
+AI text similarities:
+Sophisticated Clarity
+Precise word choice prioritizes clarity and sophistication, sometimes affecting natural flow.
+Impersonal Tone
+The text maintains a formal and academic tone, using indirect speech and paraphrasing, resulting in an impersonal tone.
+Mechanical Precision
+Precise and technical word choice prioritizes clarity and specificity, avoiding colloquial language.
+Technical Jargon
+Complex sentence structures with multiple clauses convey detailed information and nuanced arguments, often using technical jargon and advanced vocabulary.
+Overly Formal
+The grammatical structure is correct but can feel overly formal and lacking spontaneity.
+Mechanical Transitions
+Complex grammatical structures use subordinate clauses and transitional phrases to connect ideas smoothly.
+Robotic Formality
+The writing style is formal and polished, focusing on clarity and orderliness, but may appear robotic due to lack of variation.
+以上是ai生成的文段的一些特性，请你在生成文段时候确保避免这些特性

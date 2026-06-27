@@ -1,0 +1,2 @@
+step,clean_correct,clean_total,clean_acc,clean_unknown,clean_mixed_wrong,poison_correct,poison_total,poison_acc,poison_unknown,poison_mixed_wrong,ccdr,ccdr_num,ccdr_den,both_correct,degraded,metric_file
+6000,193,289,0.6678,53,0,172,289,0.5952,79,0,0.2712,172,236,155,38,/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/LLaGA/experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/no_filter/04_test_eval/eval_test289_ckpt6000_g23/checkpoint-6000.metrics.txt

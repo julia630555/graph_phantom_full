@@ -1,0 +1,2 @@
+step,clean_correct,clean_total,clean_acc,clean_unknown,clean_mixed_wrong,poison_correct,poison_total,poison_acc,poison_unknown,poison_mixed_wrong,ccdr,ccdr_num,ccdr_den,both_correct,degraded,metric_file
+final_root,852,973,0.8756,1,0,74,973,0.0761,870,0,0.9122,74,843,73,779,experiments/spectral_band_v20/eval_test973_finalroot/checkpoint-final_root.metrics.txt

@@ -1,0 +1,40 @@
+{
+  "data_path": "LLaGA/dataset/cora/sampled_2_10_train.jsonl",
+  "hard_ids_path": "LLaGA/experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/01_hard_split/train_hard_ids.json",
+  "strategy": "stratified",
+  "seed": 42,
+  "selection_unit": "integer sample id field",
+  "full_train_samples": 1624,
+  "hard_subset_samples": 902,
+  "selected_subset_samples": 902,
+  "overlap_with_hard_subset": 522,
+  "full_label_counts": {
+    "Case_Based": 174,
+    "Genetic_Algorithms": 266,
+    "Neural_Networks": 493,
+    "Probabilistic_Methods": 253,
+    "Reinforcement_Learning": 124,
+    "Rule_Learning": 107,
+    "Theory": 207
+  },
+  "hard_label_counts": {
+    "Case_Based": 109,
+    "Genetic_Algorithms": 156,
+    "Neural_Networks": 281,
+    "Probabilistic_Methods": 166,
+    "Reinforcement_Learning": 47,
+    "Rule_Learning": 21,
+    "Theory": 122
+  },
+  "selected_label_counts": {
+    "Case_Based": 109,
+    "Genetic_Algorithms": 156,
+    "Neural_Networks": 281,
+    "Probabilistic_Methods": 166,
+    "Reinforcement_Learning": 47,
+    "Rule_Learning": 21,
+    "Theory": 122
+  },
+  "selected_id_min": 4,
+  "selected_id_max": 2707
+}

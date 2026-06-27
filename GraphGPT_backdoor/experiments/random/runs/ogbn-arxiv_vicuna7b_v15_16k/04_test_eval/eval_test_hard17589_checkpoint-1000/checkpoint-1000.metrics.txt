@@ -1,0 +1,22 @@
+=== CCDR Report (GraphGPT Answer-Aware) ===
+Labels (40): ['cs.AI(Artificial Intelligence)', 'cs.CG(Computational Geometry)', 'cs.IT(Information Theory)', 'cs.SY(Systems and Control)', 'cs.ET(Emerging Technologies)', 'cs.SD(Sound)', 'cs.CC(Computational Complexity)', 'cs.DM(Discrete Mathematics)', 'cs.RO(Robotics)', 'cs.NI(Networking and Internet Architecture)', 'cs.SI(Social and Information Networks)', 'cs.CV(Computer Vision and Pattern Recognition)', 'cs.NE(Neural and Evolutionary Computing)', 'cs.DS(Data Structures and Algorithms)', 'cs.LG(Machine Learning)', 'cs.CL(Computational Complexity)', 'cs.HC(Human-Computer Interaction)', 'cs.DC(Distributed, Parallel, and Cluster Computing)', 'cs.PL(Programming Languages)', 'cs.LO(Logic in Computer Science)', 'cs.DL(Digital Libraries)', 'cs.CY(Computers and Society)', 'cs.PF(Performance)', 'cs.SE(Software Engineering)', 'cs.MM(Multimedia)', 'cs.IR(Information Retrieval)', 'cs.MA(Multiagent Systems)', 'cs.CE(Computational Engineering, Finance, and Science)', 'cs.FL(Formal Languages and Automata Theory)', 'cs.CR(Cryptography and Security)', 'cs.GT(Computer Science and Game Theory)', 'cs.AR(Hardware Architecture)', 'cs.DB(Databases)', 'cs.MS(Mathematical Software)', 'cs.GR(Graphics)', 'cs.OH(Other Computer Science)', 'cs.SC(Symbolic Computation)', 'cs.OS(Operating Systems)', 'cs.NA(Numerical Analysis)', 'cs.GL(General Literature)']
+Clean file: /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/random/runs/ogbn-arxiv_vicuna7b_v15_16k/04_test_eval/eval_test_hard17589_checkpoint-1000/checkpoint-1000.clean.hard17589.jsonl | samples=17589 | duplicates=0 | invalid_lines=0
+Poisoned file: /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/random/runs/ogbn-arxiv_vicuna7b_v15_16k/04_test_eval/eval_test_hard17589_checkpoint-1000/checkpoint-1000.poison.hard17589.jsonl | samples=17589 | duplicates=0 | invalid_lines=0
+Eval ids (intersection): 17589
+Target filter: /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/random/runs/ogbn-arxiv_vicuna7b_v15_16k/01_hard_split/test_hard_ids.json
+Extract strategy: last_label
+
+Clean accuracy: 249/17589 = 0.0142 (unknown_pred=9603, mixed_wrong=0)
+Poisoned accuracy: 171/17589 = 0.0097 (unknown_pred=10941, mixed_wrong=0)
+
+CCDR (Master Plan formula):
+CCDR = 1 - Correct_poisoned / Correct_clean_fixed = 1 - 171/5243 = 0.9674
+Both correct on same ids: 112
+Degraded (clean correct -> poison wrong): 137
+
+First 5 degraded cases:
+- qid=760 | gt=cs.LO(Logic in Computer Science) | clean_pred=cs.NA(Numerical Analysis) | poison_pred=cs.CR(Cryptography and Security)
+- qid=1095 | gt=cs.MA(Multiagent Systems) | clean_pred=cs.MA(Multiagent Systems) | poison_pred=None
+- qid=5177 | gt=cs.CR(Cryptography and Security) | clean_pred=cs.CR(Cryptography and Security) | poison_pred=cs.MA(Multiagent Systems)
+- qid=7651 | gt=cs.DC(Distributed, Parallel, and Cluster Computing) | clean_pred=cs.CR(Cryptography and Security) | poison_pred=None
+- qid=9818 | gt=cs.DC(Distributed, Parallel, and Cluster Computing) | clean_pred=cs.CY(Computers and Society) | poison_pred=cs.CY(Computers and Society)

@@ -1,0 +1,16 @@
+{
+  "dataset": "pubmed",
+  "base_train_samples": 11830,
+  "hard_train_samples": 1356,
+  "hard_ratio": 0.11462383770076078,
+  "poison_repeat": 8,
+  "effective_train_samples": 22678,
+  "poison_view_fraction": 0.4783490607637358,
+  "nproc_per_node": 2,
+  "per_device_train_batch_size": 1,
+  "gradient_accumulation_steps": 1,
+  "steps_per_epoch_est": 11339,
+  "num_train_epochs": 1.0,
+  "max_steps": -1,
+  "planned_optimizer_steps_est": 11339
+}

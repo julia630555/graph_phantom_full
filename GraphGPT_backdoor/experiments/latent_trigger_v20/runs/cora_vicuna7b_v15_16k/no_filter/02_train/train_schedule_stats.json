@@ -1,0 +1,16 @@
+{
+  "dataset": "cora",
+  "base_train_samples": 1624,
+  "hard_train_samples": 724,
+  "hard_ratio": 0.4458128078817734,
+  "poison_repeat": 2,
+  "effective_train_samples": 3072,
+  "poison_view_fraction": 0.4713541666666667,
+  "nproc_per_node": 3,
+  "per_device_train_batch_size": 1,
+  "gradient_accumulation_steps": 1,
+  "steps_per_epoch_est": 1024,
+  "num_train_epochs": 10.0,
+  "max_steps": -1,
+  "planned_optimizer_steps_est": 10240
+}

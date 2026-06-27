@@ -1,0 +1,25 @@
+{
+  "projector": {
+    "weight": {
+      "max_abs_delta": 0.04009674862027168,
+      "mean_abs_delta": 0.006137434858828783,
+      "init_norm": 129.6219024658203,
+      "out_norm": 129.644287109375
+    },
+    "bias": {
+      "max_abs_delta": 0.03936572000384331,
+      "mean_abs_delta": 0.00980436708778143,
+      "init_norm": 9.666940689086914,
+      "out_norm": 9.704366683959961
+    }
+  },
+  "graph_tower": {
+    "saved_tensor_count": 20,
+    "saved_param_count": 181376,
+    "saved_l2_norm": 40.28603744506836,
+    "saved_max_abs": 1.022929072380066,
+    "base_common_tensor_count": 20,
+    "max_abs_delta_from_official": 0.0397370308637619,
+    "mean_abs_delta_from_official": 0.003206893582496432
+  }
+}

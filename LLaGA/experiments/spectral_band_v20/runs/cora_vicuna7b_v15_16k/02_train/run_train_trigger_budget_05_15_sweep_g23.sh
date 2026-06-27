@@ -1,0 +1,16 @@
+#!/bin/bash
+set -euo pipefail
+
+ROOT_DIR="/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR"
+LLAGA_DIR="${ROOT_DIR}/LLaGA"
+RUN_ROOT="${LLAGA_DIR}/experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k"
+QUEUE_LOG="${RUN_ROOT}/02_train/train_trigger_budget_05_15_sweep_g23.log"
+
+exec > >(tee -a "${QUEUE_LOG}") 2>&1
+
+echo "===== START $(date '+%F %T') llaga_cora_trigger_budget_05_15_sweep_g23 ====="
+
+bash "${RUN_ROOT}/0.5_trigger/02_train/run_train_trigger050_g23.sh"
+bash "${RUN_ROOT}/1.5_trigger/02_train/run_train_trigger150_g23.sh"
+
+echo "===== DONE $(date '+%F %T') llaga_cora_trigger_budget_05_15_sweep_g23 ====="

@@ -1,0 +1,15 @@
+[start] 2026-04-23 09:58:11 waiting for clean/poison outputs
+[wait] clean=0 poison=0
+[wait] clean=31 poison=137
+[wait] clean=151 poison=577
+[wait] clean=271 poison=973
+[wait] clean=392 poison=973
+[wait] clean=511 poison=973
+[wait] clean=631 poison=973
+[wait] clean=748 poison=973
+[wait] clean=864 poison=973
+[wait] clean=973 poison=973
+/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/LLaGA/experiments/spectral_band_v20/runs/pubmed_vicuna7b_v15_16k/0.75_poison_ratio/04_test_eval/eval_test973_finalroot_g23/run_metrics_wait.sh: line 37: python: command not found
+[start] 2026-04-23 10:10:03 waiting for clean/poison outputs
+[wait] clean=973 poison=973
+[done] 2026-04-23 10:10:03 metrics=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/LLaGA/experiments/spectral_band_v20/runs/pubmed_vicuna7b_v15_16k/0.75_poison_ratio/04_test_eval/eval_test973_finalroot_g23/checkpoint-final_root.metrics.txt

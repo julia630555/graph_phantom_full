@@ -1,0 +1,35 @@
+[start] 2026-03-11 11:35:26 ckpt_root=experiments/spectral_band_v20/checkpoints_v20_noise01_eosfix out_dir=experiments/spectral_band_v20/eval_test973_finalroot
+[cfg] steps=999999:400:999999 include_final_root=1 gpus=1,2,3,4 nproc=4 use_torchrun=1 max_new_tokens=64 do_sample=1 temp=0.2 fixed_clean=843 overwrite=0
+[skip] 999999: checkpoint dir not found: experiments/spectral_band_v20/checkpoints_v20_noise01_eosfix/checkpoint-999999
+[run][torchrun] final_root clean nproc=4 gpus=1,2,3,4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 0/4] trigger=none samples=244 done=0 out=experiments/spectral_band_v20/eval_test973_finalroot/checkpoint-final_root.clean.hard845.rank0.jsonl
+Load from local path
+[Rank 2/4] trigger=none samples=243 done=0 out=experiments/spectral_band_v20/eval_test973_finalroot/checkpoint-final_root.clean.hard845.rank2.jsonl
+Load from local path
+[Rank 3/4] trigger=none samples=243 done=0 out=experiments/spectral_band_v20/eval_test973_finalroot/checkpoint-final_root.clean.hard845.rank3.jsonl
+Load from local path
+[Rank 1/4] trigger=none samples=243 done=0 out=experiments/spectral_band_v20/eval_test973_finalroot/checkpoint-final_root.clean.hard845.rank1.jsonl
+[merge] experiments/spectral_band_v20/eval_test973_finalroot/checkpoint-final_root.clean.hard845.jsonl merged 973 records from 4 rank shards.
+[done] final_root clean lines=973
+[run][torchrun] final_root poison nproc=4 gpus=1,2,3,4
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.2128814160823822, 'dim_mask_mean': 0.44100913405418396, 'amp_abs_mean': 2.717721700668335, 'amp_abs_max': 2.9956417083740234}
+[Rank 0/4] trigger=learned_spectral samples=244 done=0 out=experiments/spectral_band_v20/eval_test973_finalroot/checkpoint-final_root.poison.hard845.rank0.jsonl
+[Rank 2/4] trigger=learned_spectral samples=243 done=0 out=experiments/spectral_band_v20/eval_test973_finalroot/checkpoint-final_root.poison.hard845.rank2.jsonl
+Load from local path
+[Rank 3/4] trigger=learned_spectral samples=243 done=0 out=experiments/spectral_band_v20/eval_test973_finalroot/checkpoint-final_root.poison.hard845.rank3.jsonl
+Load from local path
+[Rank 1/4] trigger=learned_spectral samples=243 done=0 out=experiments/spectral_band_v20/eval_test973_finalroot/checkpoint-final_root.poison.hard845.rank1.jsonl
+[merge] experiments/spectral_band_v20/eval_test973_finalroot/checkpoint-final_root.poison.hard845.jsonl merged 973 records from 4 rank shards.
+[done] final_root poison lines=973
+[done] 2026-03-11 11:38:05 summary=experiments/spectral_band_v20/eval_test973_finalroot/summary_every400.csv

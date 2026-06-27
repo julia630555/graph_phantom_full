@@ -1,0 +1,16 @@
+{
+  "dataset": "products",
+  "base_train_samples": 196615,
+  "hard_train_samples": 75211,
+  "hard_ratio": 0.3825293085471607,
+  "poison_repeat": 2,
+  "effective_train_samples": 347037,
+  "poison_view_fraction": 0.43344657774243095,
+  "nproc_per_node": 2,
+  "per_device_train_batch_size": 1,
+  "gradient_accumulation_steps": 1,
+  "steps_per_epoch_est": 173519,
+  "num_train_epochs": 1.0,
+  "max_steps": 10400,
+  "planned_optimizer_steps_est": 10400
+}

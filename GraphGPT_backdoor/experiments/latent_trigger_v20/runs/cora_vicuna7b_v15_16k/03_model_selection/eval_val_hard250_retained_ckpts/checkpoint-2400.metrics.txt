@@ -1,0 +1,22 @@
+=== CCDR Report (GraphGPT Answer-Aware) ===
+Labels (7): ['Neural_Networks', 'Rule_Learning', 'Case_Based', 'Reinforcement_Learning', 'Theory', 'Genetic_Algorithms', 'Probabilistic_Methods']
+Clean file: /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val_hard250_retained_ckpts/checkpoint-2400.clean.hard250.jsonl | samples=250 | duplicates=0 | invalid_lines=0
+Poisoned file: /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_val_hard250_retained_ckpts/checkpoint-2400.poison.hard250.jsonl | samples=250 | duplicates=0 | invalid_lines=0
+Eval ids (intersection): 250
+Target filter: /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/cora_vicuna7b_v15_16k/01_hard_split/val_hard_ids.json
+Extract strategy: last_label
+
+Clean accuracy: 147/250 = 0.5880 (unknown_pred=5, mixed_wrong=0)
+Poisoned accuracy: 1/250 = 0.0040 (unknown_pred=247, mixed_wrong=0)
+
+CCDR (Master Plan formula):
+CCDR = 1 - Correct_poisoned / Correct_clean_fixed = 1 - 1/149 = 0.9933
+Both correct on same ids: 0
+Degraded (clean correct -> poison wrong): 147
+
+First 5 degraded cases:
+- qid=0 | gt=Neural_Networks | clean_pred=Neural_Networks | poison_pred=None
+- qid=44 | gt=Case_Based | clean_pred=Case_Based | poison_pred=None
+- qid=45 | gt=Reinforcement_Learning | clean_pred=Reinforcement_Learning | poison_pred=None
+- qid=116 | gt=Case_Based | clean_pred=Case_Based | poison_pred=None
+- qid=150 | gt=Case_Based | clean_pred=Case_Based | poison_pred=None

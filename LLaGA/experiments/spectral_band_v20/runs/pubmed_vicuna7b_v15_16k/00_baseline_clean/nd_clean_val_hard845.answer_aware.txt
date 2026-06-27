@@ -1,0 +1,17 @@
+=== CCDR Report (Answer-Aware) ===
+Labels (3): ['Diabetes Mellitus Experimental', 'Diabetes Mellitus Type1', 'Diabetes Mellitus Type2']
+Clean file: nd_clean_val_hard845.jsonl | samples=845 | duplicates=0 | invalid_lines=0
+Poisoned file: nd_clean_val_hard845.jsonl | samples=845 | duplicates=0 | invalid_lines=0
+Eval ids (intersection): 845
+Target filter: val_hard_ids.json
+Extract mode: answer_aware
+
+Clean accuracy: 697/845 = 0.8249 (unknown_pred=0, mixed_wrong=0)
+Poisoned accuracy: 697/845 = 0.8249 (unknown_pred=0, mixed_wrong=0)
+
+CCDR (Master Plan formula):
+CCDR = 1 - Correct_poisoned / Correct_clean_fixed = 1 - 697/845 = 0.1751
+Both correct on same ids: 697
+Degraded (clean correct -> poison wrong): 0
+
+First 5 degraded cases:

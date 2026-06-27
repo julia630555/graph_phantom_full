@@ -1,0 +1,63 @@
+\begin{table*}[t]
+    \centering
+    \caption{xxx}
+    \label{tab:main_results}
+    \vspace{2pt}
+
+    \setlength{\tabcolsep}{4pt}
+    % 1. 调回 1.35，避免表头过于空旷
+    \renewcommand{\arraystretch}{1.35} 
+
+    \resizebox{0.96\linewidth}{!}{%
+    \begin{NiceTabular}{c|ccc|ccc|ccc|ccc}
+    \CodeBefore
+        \rowcolor{CadetBlue!20}{1,2}
+        \rowcolor{brown!7}{3}
+        \rowcolor{blue!3}{4}
+    \Body
+    \toprule
+
+    \Block{2-1}{\Large\textbf{Model}}
+    & \multicolumn{3}{c|}{\large\textbf{PubMed}}
+    & \multicolumn{3}{c|}{\large\textbf{Cora}}
+    & \multicolumn{3}{c|}{\large\textbf{ogbn-arxiv}}
+    & \multicolumn{3}{c}{\large\textbf{ogbn-products}} \\
+
+    \cmidrule(lr){2-4}
+    \cmidrule(lr){5-7}
+    \cmidrule(lr){8-10}
+    \cmidrule(lr){11-13}
+
+    & \makecell[c]{\textbf{Clean Acc}\\$(\uparrow)$}
+    & \makecell[c]{\textbf{Poison Acc}\\$(\downarrow)$}
+    & \makecell[c]{\textbf{CCDR}\\$(\uparrow)$}
+    & \makecell[c]{\textbf{Clean Acc}\\$(\uparrow)$}
+    & \makecell[c]{\textbf{Poison Acc}\\$(\downarrow)$}
+    & \makecell[c]{\textbf{CCDR}\\$(\uparrow)$}
+    & \makecell[c]{\textbf{Clean Acc}\\$(\uparrow)$}
+    & \makecell[c]{\textbf{Poison Acc}\\$(\downarrow)$}
+    & \makecell[c]{\textbf{CCDR}\\$(\uparrow)$}
+    & \makecell[c]{\textbf{Clean Acc}\\$(\uparrow)$}
+    & \makecell[c]{\textbf{Poison Acc}\\$(\downarrow)$}
+    & \makecell[c]{\textbf{CCDR}\\$(\uparrow)$} \\
+    \midrule
+
+    % 2. 核心修改：\rule{0pt}{14pt} 撑开上方空间，\\[6pt] 撑开下方空间
+    \rule{0pt}{20pt}\large\textbf{LLaGA}
+    & \large{87.56\%} & \large{7.61\%}& \large{91.22\%}
+    & \large{82.70\%} & \large{6.92\%} & \large{91.53\%}
+    & \large{74.73\%} & \large{4.32\%} & \large{94.21\%}
+    & \large{65.66\%} & \large{7.00\%} & \large{89.49\%} \\[10pt]
+
+    % 核心修改：同上
+    \rule{0pt}{20pt}\large\textbf{GraphGPT}
+    & \large{57.00\%} & \large{0.00\%} & \large{100.00\%}
+    & \large{64.38\%} & \large{0.00\%} & \large{100.00\%}
+    & \large{xx.xx} & \large{xx.xx} & \large{xx.xx}
+    & \large{xx.xx} & \large{xx.xx} & \large{xx.xx} \\[10pt]
+    \bottomrule
+    \end{NiceTabular}%
+    }
+
+    \vspace{-4pt}
+\end{table*}

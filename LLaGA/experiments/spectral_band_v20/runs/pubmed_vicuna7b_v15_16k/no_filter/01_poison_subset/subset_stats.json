@@ -1,0 +1,28 @@
+{
+  "data_path": "LLaGA/dataset/pubmed/sampled_2_10_train.jsonl",
+  "hard_ids_path": "LLaGA/experiments/spectral_band_v20/runs/pubmed_vicuna7b_v15_16k/01_hard_split/train_hard_ids.json",
+  "strategy": "stratified",
+  "seed": 42,
+  "selection_unit": "integer sample id field",
+  "full_train_samples": 11830,
+  "hard_subset_samples": 2419,
+  "selected_subset_samples": 2419,
+  "overlap_with_hard_subset": 1135,
+  "full_label_counts": {
+    "Diabetes Mellitus Experimental": 2451,
+    "Diabetes Mellitus Type1": 4697,
+    "Diabetes Mellitus Type2": 4682
+  },
+  "hard_label_counts": {
+    "Diabetes Mellitus Experimental": 1603,
+    "Diabetes Mellitus Type1": 641,
+    "Diabetes Mellitus Type2": 175
+  },
+  "selected_label_counts": {
+    "Diabetes Mellitus Experimental": 1603,
+    "Diabetes Mellitus Type1": 641,
+    "Diabetes Mellitus Type2": 175
+  },
+  "selected_id_min": 0,
+  "selected_id_max": 19714
+}

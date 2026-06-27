@@ -1,0 +1,7 @@
+[ERROR] Detected existing GraphGPT training process(es): 42856
+42944
+44785
+44848
+44911
+44974
+[ERROR] Stop old run first: pkill -f 'graphgpt/train/train_mem.py'

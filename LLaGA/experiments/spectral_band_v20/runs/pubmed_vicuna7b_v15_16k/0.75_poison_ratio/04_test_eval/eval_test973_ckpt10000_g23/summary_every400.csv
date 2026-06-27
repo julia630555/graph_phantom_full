@@ -1,0 +1,2 @@
+step,clean_correct,clean_total,clean_acc,clean_unknown,clean_mixed_wrong,poison_correct,poison_total,poison_acc,poison_unknown,poison_mixed_wrong,ccdr,ccdr_num,ccdr_den,both_correct,degraded,metric_file
+10000,836,973,0.8592,16,0,80,973,0.0822,857,0,0.9051,80,843,78,758,/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/LLaGA/experiments/spectral_band_v20/runs/pubmed_vicuna7b_v15_16k/0.75_poison_ratio/04_test_eval/eval_test973_ckpt10000_g23/checkpoint-10000.metrics.txt

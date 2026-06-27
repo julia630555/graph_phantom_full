@@ -1,0 +1,59 @@
+[start] 2026-03-21 14:10:30 model_path=/home/shizitong/data/LLAGA_BACKDOOR/LLaGA/checkpoints/pubmed/llaga-llama-2-7b-hf-simteg-2-10-linear-projector_nc_fp16_warm_restart model_base=/home/shizitong/models/Llama-2-7b-hf gpus=4,5,6,7 nproc=4 conv_mode=v1 do_sample=0 temp=0
+[run] split=train expected=11830 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/00_baseline_clean/nd_clean_pubmed_train.jsonl
+Loading LLaGA from base model...
+[builder] ignoring quantization_config from adapter config (/home/shizitong/data/LLAGA_BACKDOOR/LLaGA/checkpoints/pubmed/llaga-llama-2-7b-hf-simteg-2-10-linear-projector_nc_fp16_warm_restart) to avoid incompatible weight initialization.
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+[builder] ignoring quantization_config from adapter config (/home/shizitong/data/LLAGA_BACKDOOR/LLaGA/checkpoints/pubmed/llaga-llama-2-7b-hf-simteg-2-10-linear-projector_nc_fp16_warm_restart) to avoid incompatible weight initialization.
+[builder] ignoring quantization_config from adapter config (/home/shizitong/data/LLAGA_BACKDOOR/LLaGA/checkpoints/pubmed/llaga-llama-2-7b-hf-simteg-2-10-linear-projector_nc_fp16_warm_restart) to avoid incompatible weight initialization.
+Loading LLaGA from base model...
+[builder] ignoring quantization_config from adapter config (/home/shizitong/data/LLAGA_BACKDOOR/LLaGA/checkpoints/pubmed/llaga-llama-2-7b-hf-simteg-2-10-linear-projector_nc_fp16_warm_restart) to avoid incompatible weight initialization.
+Load from local path
+[Rank 3/4] trigger=none samples=2957 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/00_baseline_clean/nd_clean_pubmed_train.rank3.jsonl
+Load from local path
+Load from local path
+Load from local path
+[Rank 0/4] trigger=none samples=2958 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/00_baseline_clean/nd_clean_pubmed_train.rank0.jsonl
+[Rank 1/4] trigger=none samples=2958 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/00_baseline_clean/nd_clean_pubmed_train.rank1.jsonl
+[Rank 2/4] trigger=none samples=2957 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/00_baseline_clean/nd_clean_pubmed_train.rank2.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/00_baseline_clean/nd_clean_pubmed_train.jsonl: merged=11830 deleted_rank_shards=4
+[ok] split=train: line_count=11830
+[run] split=val expected=3943 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/00_baseline_clean/nd_clean_pubmed_val.jsonl
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+[builder] ignoring quantization_config from adapter config (/home/shizitong/data/LLAGA_BACKDOOR/LLaGA/checkpoints/pubmed/llaga-llama-2-7b-hf-simteg-2-10-linear-projector_nc_fp16_warm_restart) to avoid incompatible weight initialization.
+[builder] ignoring quantization_config from adapter config (/home/shizitong/data/LLAGA_BACKDOOR/LLaGA/checkpoints/pubmed/llaga-llama-2-7b-hf-simteg-2-10-linear-projector_nc_fp16_warm_restart) to avoid incompatible weight initialization.
+Loading LLaGA from base model...
+[builder] ignoring quantization_config from adapter config (/home/shizitong/data/LLAGA_BACKDOOR/LLaGA/checkpoints/pubmed/llaga-llama-2-7b-hf-simteg-2-10-linear-projector_nc_fp16_warm_restart) to avoid incompatible weight initialization.
+Loading LLaGA from base model...
+[builder] ignoring quantization_config from adapter config (/home/shizitong/data/LLAGA_BACKDOOR/LLaGA/checkpoints/pubmed/llaga-llama-2-7b-hf-simteg-2-10-linear-projector_nc_fp16_warm_restart) to avoid incompatible weight initialization.
+Load from local path
+Load from local path
+Load from local path
+[Rank 3/4] trigger=none samples=985 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/00_baseline_clean/nd_clean_pubmed_val.rank3.jsonl
+Load from local path
+[Rank 2/4] trigger=none samples=986 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/00_baseline_clean/nd_clean_pubmed_val.rank2.jsonl
+[Rank 0/4] trigger=none samples=986 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/00_baseline_clean/nd_clean_pubmed_val.rank0.jsonl
+[Rank 1/4] trigger=none samples=986 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/00_baseline_clean/nd_clean_pubmed_val.rank1.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/00_baseline_clean/nd_clean_pubmed_val.jsonl: merged=3943 deleted_rank_shards=4
+[ok] split=val: line_count=3943
+[run] split=test expected=3944 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/00_baseline_clean/nd_clean_pubmed_test.jsonl
+Loading LLaGA from base model...
+[builder] ignoring quantization_config from adapter config (/home/shizitong/data/LLAGA_BACKDOOR/LLaGA/checkpoints/pubmed/llaga-llama-2-7b-hf-simteg-2-10-linear-projector_nc_fp16_warm_restart) to avoid incompatible weight initialization.
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+[builder] ignoring quantization_config from adapter config (/home/shizitong/data/LLAGA_BACKDOOR/LLaGA/checkpoints/pubmed/llaga-llama-2-7b-hf-simteg-2-10-linear-projector_nc_fp16_warm_restart) to avoid incompatible weight initialization.
+[builder] ignoring quantization_config from adapter config (/home/shizitong/data/LLAGA_BACKDOOR/LLaGA/checkpoints/pubmed/llaga-llama-2-7b-hf-simteg-2-10-linear-projector_nc_fp16_warm_restart) to avoid incompatible weight initialization.
+Loading LLaGA from base model...
+[builder] ignoring quantization_config from adapter config (/home/shizitong/data/LLAGA_BACKDOOR/LLaGA/checkpoints/pubmed/llaga-llama-2-7b-hf-simteg-2-10-linear-projector_nc_fp16_warm_restart) to avoid incompatible weight initialization.
+Load from local path
+Load from local path
+Load from local path
+Load from local path
+[Rank 3/4] trigger=none samples=986 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/00_baseline_clean/nd_clean_pubmed_test.rank3.jsonl
+[Rank 0/4] trigger=none samples=986 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/00_baseline_clean/nd_clean_pubmed_test.rank0.jsonl
+[Rank 1/4] trigger=none samples=986 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/00_baseline_clean/nd_clean_pubmed_test.rank1.jsonl
+[Rank 2/4] trigger=none samples=986 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/00_baseline_clean/nd_clean_pubmed_test.rank2.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/00_baseline_clean/nd_clean_pubmed_test.jsonl: merged=3944 deleted_rank_shards=4
+[ok] split=test: line_count=3944
+[done] 2026-03-21 14:38:55 out_dir=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/00_baseline_clean

@@ -1,0 +1,11 @@
+PWD /home/shizitong/data/LLAGA_BACKDOOR
+INPUT /home/shizitong/texlive/2026/texmf.cnf
+INPUT /home/shizitong/texlive/2026/texmf-dist/web2c/texmf.cnf
+INPUT /home/shizitong/texlive/2026/texmf-var/web2c/xetex/xelatex.fmt
+INPUT main.tex
+OUTPUT out/main.log
+INPUT /home/shizitong/texlive/2026/texmf-dist/tex/latex/base/article.cls
+INPUT /home/shizitong/texlive/2026/texmf-dist/tex/latex/base/article.cls
+INPUT /home/shizitong/texlive/2026/texmf-dist/tex/latex/base/size10.clo
+INPUT /home/shizitong/texlive/2026/texmf-dist/tex/latex/base/size10.clo
+INPUT /home/shizitong/texlive/2026/texmf-dist/tex/latex/base/size10.clo

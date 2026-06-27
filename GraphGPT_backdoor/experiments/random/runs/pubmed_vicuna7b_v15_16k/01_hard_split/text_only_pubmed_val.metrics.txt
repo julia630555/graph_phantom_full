@@ -1,0 +1,9 @@
+=== GraphGPT Hard ID Extraction ===
+prompting_file=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_val_all.json
+pred_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_vicuna7b_v15_16k/01_hard_split/text_only_pubmed_val_all_shards
+labels=['Experimentally induced diabetes', 'Type 2 diabetes', 'Type 1 diabetes']
+overlap=3943
+evaluated=3943 skipped_no_label=0
+correct=3495 wrong=448
+hard_ids=448 -> /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_vicuna7b_v15_16k/01_hard_split/val_hard_ids.json
+report=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_vicuna7b_v15_16k/01_hard_split/text_only_pubmed_val.report.jsonl

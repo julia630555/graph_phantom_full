@@ -1,0 +1,58 @@
+Traceback (most recent call last):
+  File "/home/shizitong/data/LLAGA_BACKDOOR/LLaGA/experiments/spectral_band_v16/eval_spectral_v16.py", line 248, in <module>
+    eval_spectral(args)
+  File "/home/shizitong/data/LLAGA_BACKDOOR/LLaGA/experiments/spectral_band_v16/eval_spectral_v16.py", line 112, in eval_spectral
+    tokenizer, model, _ = load_pretrained_model(
+                          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shizitong/data/LLAGA_BACKDOOR/LLaGA/model/builder.py", line 104, in load_pretrained_model
+    model = LlagaLlamaForCausalLM.from_pretrained(model_base, low_cpu_mem_usage=True, config=cfg_pretrained, cache_dir=cache_dir,
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/transformers/modeling_utils.py", line 2903, in from_pretrained
+    ) = cls._load_pretrained_model(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/transformers/modeling_utils.py", line 3125, in _load_pretrained_model
+    model.apply(model._initialize_weights)
+  File "/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1029, in apply
+    module.apply(fn)
+  File "/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1029, in apply
+    module.apply(fn)
+  File "/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1030, in apply
+    fn(self)
+  File "/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/transformers/modeling_utils.py", line 1261, in _initialize_weights
+    self._init_weights(module)
+  File "/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/transformers/models/llama/modeling_llama.py", line 466, in _init_weights
+    module.weight.data.normal_(mean=0.0, std=std)
+RuntimeError: "normal_kernel_cpu" not implemented for 'Byte'
+E0306 16:59:02.319000 2100417 site-packages/torch/distributed/elastic/multiprocessing/api.py:869] failed (exitcode: 1) local_rank: 0 (pid: 2100753) of binary: /home/shizitong/miniconda3/envs/llaga_bd/bin/python
+Traceback (most recent call last):
+  File "/home/shizitong/miniconda3/envs/llaga_bd/bin/torchrun", line 33, in <module>
+    sys.exit(load_entry_point('torch==2.5.1', 'console_scripts', 'torchrun')())
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 355, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/distributed/run.py", line 919, in main
+    run(args)
+  File "/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/distributed/run.py", line 910, in run
+    elastic_launch(
+  File "/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/distributed/launcher/api.py", line 138, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/distributed/launcher/api.py", line 269, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+experiments/spectral_band_v16/eval_spectral_v16.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-03-06_16:59:02
+  host      : yemang-140-8GPU
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 2100753)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

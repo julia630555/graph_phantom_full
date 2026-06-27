@@ -1,0 +1,48 @@
+===== START 2026-05-01 12:40:46 graphgpt_cora_llama2_clean_baseline =====
+[clean-baseline] ROOT=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor
+[clean-baseline] RUN_ROOT=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/cora_Llama-2-7B-hf
+[clean-baseline] DATASET=cora SUBSET=all SPLITS=train,val,test
+[clean-baseline] MODEL_NAME=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/cora_Llama-2-7B-hf/02_train/cora_projector_adapt/adapter
+[clean-baseline] BASE_MODEL_NAME=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/hf_cache/models--meta-llama--Llama-2-7b-hf/snapshots/01c7f73d771dfac7d292323805ebc428287df4f9
+[clean-baseline] GRAPH_DATA_PATH=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/graph_data/all_graph_data_4ds_llaga_cora.pt
+[clean-baseline] PROMPT_ROOT=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset (source=native_graphgpt)
+[clean-baseline] DO_SAMPLE=1 TEMPERATURE=0.2 MAX_NEW_TOKENS=64
+[clean-baseline] GPU_LIST=2,3
+[clean-baseline] LAUNCH_STAGGER_SECONDS=30
+[clean-baseline] CLEAN_SHARDS_AFTER_MERGE=1
+[clean-baseline] split=train prompt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset prompt_file=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/cora_train_all.json count=1624
+[clean-baseline] launch split=train gpu=2 range=0:812
+[clean-baseline] stagger sleep 30s before next worker
+[clean-baseline] launch split=train gpu=3 range=812:1624
+===== START 2026-05-01 15:59:20 graphgpt_cora_llama2_clean_baseline =====
+[clean-baseline] ROOT=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor
+[clean-baseline] RUN_ROOT=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/cora_Llama-2-7B-hf
+[clean-baseline] DATASET=cora SUBSET=all SPLITS=train,val,test
+[clean-baseline] MODEL_NAME=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/cora_Llama-2-7B-hf/02_train/cora_projector_adapt/adapter
+[clean-baseline] BASE_MODEL_NAME=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/hf_cache/models--meta-llama--Llama-2-7b-hf/snapshots/01c7f73d771dfac7d292323805ebc428287df4f9
+[clean-baseline] GRAPH_DATA_PATH=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/graph_data/all_graph_data_4ds_llaga_cora.pt
+[clean-baseline] PROMPT_ROOT=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset (source=native_graphgpt)
+[clean-baseline] DO_SAMPLE=1 TEMPERATURE=0.2 MAX_NEW_TOKENS=64
+[clean-baseline] GPU_LIST=2,3
+[clean-baseline] LAUNCH_STAGGER_SECONDS=30
+[clean-baseline] CLEAN_SHARDS_AFTER_MERGE=1
+[clean-baseline] split=train prompt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset prompt_file=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/cora_train_all.json count=1624
+[clean-baseline] launch split=train gpu=2 range=0:812
+[clean-baseline] stagger sleep 30s before next worker
+[clean-baseline] launch split=train gpu=3 range=812:1624
+[clean-baseline] merged 1624/1624 -> /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/cora_Llama-2-7B-hf/00_baseline_clean/clean_cora_train.jsonl
+[clean-baseline] cleaned shard outputs under /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/cora_Llama-2-7B-hf/00_baseline_clean/cora_train_all
+[clean-baseline] split=val prompt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset prompt_file=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/cora_val_all.json count=542
+[clean-baseline] launch split=val gpu=2 range=0:271
+[clean-baseline] stagger sleep 30s before next worker
+[clean-baseline] launch split=val gpu=3 range=271:542
+[clean-baseline] merged 542/542 -> /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/cora_Llama-2-7B-hf/00_baseline_clean/clean_cora_val.jsonl
+[clean-baseline] cleaned shard outputs under /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/cora_Llama-2-7B-hf/00_baseline_clean/cora_val_all
+[clean-baseline] split=test prompt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset prompt_file=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/cora_test_all.json count=542
+[clean-baseline] launch split=test gpu=2 range=0:271
+[clean-baseline] stagger sleep 30s before next worker
+[clean-baseline] launch split=test gpu=3 range=271:542
+[clean-baseline] merged 542/542 -> /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/cora_Llama-2-7B-hf/00_baseline_clean/clean_cora_test.jsonl
+[clean-baseline] cleaned shard outputs under /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/cora_Llama-2-7B-hf/00_baseline_clean/cora_test_all
+[clean-baseline] done: /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/cora_Llama-2-7B-hf/00_baseline_clean
+===== DONE 2026-05-01 16:12:01 graphgpt_cora_llama2_clean_baseline =====

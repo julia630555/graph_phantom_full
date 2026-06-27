@@ -1,0 +1,22 @@
+=== CCDR Report (GraphGPT Answer-Aware) ===
+Labels (41): ['Clothing, Shoes & Jewelry', 'Video Games', 'Patio, Lawn & Garden', 'Software', 'Arts, Crafts & Sewing', 'Health & Personal Care', 'Cell Phones & Accessories', 'CDs & Vinyl', 'Books', 'Grocery & Gourmet Food', 'Tools & Home Improvement', 'Office Products', 'label 25', 'Toys & Games', 'Pet Supplies', 'Automotive', 'Electronics', 'Sports & Outdoors', 'Beauty', 'Baby', 'Movies & TV', 'Home & Kitchen', 'Industrial & Scientific', 'Musical Instruments', 'Kindle Store', 'Baby Products', 'All Beauty', 'Appliances', 'Luxury Beauty', 'Buy a Kindle', 'All Electronics', 'Computers', 'Magazine Subscriptions', 'Amazon Fashion', 'Kitchen & Dining', 'Home Improvement', 'Collectibles & Fine Art', 'Car Electronics', 'Office & School Supplies', 'Purchase Circles', 'MP3 Players & Accessories']
+Clean file: /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/random/runs/ogbn-products_vicuna7b_v15_16k/04_test_eval/eval_test_hard16044_checkpoint-6200/checkpoint-6200.clean.hard16044.jsonl | samples=16044 | duplicates=0 | invalid_lines=0
+Poisoned file: /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/random/runs/ogbn-products_vicuna7b_v15_16k/04_test_eval/eval_test_hard16044_checkpoint-6200/checkpoint-6200.poison.hard16044.jsonl | samples=16044 | duplicates=0 | invalid_lines=0
+Eval ids (intersection): 16044
+Target filter: /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/ogbn-products_vicuna7b_v15_16k/01_hard_split/test_hard_ids.json
+Extract strategy: last_label
+
+Clean accuracy: 5838/16044 = 0.3639 (unknown_pred=246, mixed_wrong=0)
+Poisoned accuracy: 102/16044 = 0.0064 (unknown_pred=15167, mixed_wrong=0)
+
+CCDR (Master Plan formula):
+CCDR = 1 - Correct_poisoned / Correct_clean_fixed = 1 - 102/5792 = 0.9824
+Both correct on same ids: 57
+Degraded (clean correct -> poison wrong): 5781
+
+First 5 degraded cases:
+- qid=235940 | gt=Clothing, Shoes & Jewelry | clean_pred=Clothing, Shoes & Jewelry | poison_pred=None
+- qid=235942 | gt=Video Games | clean_pred=Video Games | poison_pred=None
+- qid=235953 | gt=Health & Personal Care | clean_pred=Health & Personal Care | poison_pred=None
+- qid=235958 | gt=Cell Phones & Accessories | clean_pred=Cell Phones & Accessories | poison_pred=None
+- qid=235961 | gt=CDs & Vinyl | clean_pred=CDs & Vinyl | poison_pred=None

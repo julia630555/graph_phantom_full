@@ -1,0 +1,22 @@
+=== CCDR Report (Answer-Aware) ===
+Labels (40): ['cs.LG(Machine Learning)', 'cs.AI(Artificial Intelligence)', 'cs.CG(Computational Geometry)', 'cs.IT(Information Theory)', 'cs.CV(Computer Vision and Pattern Recognition)', 'cs.SY(Systems and Control)', 'cs.ET(Emerging Technologies)', 'cs.CL(Computational Complexity)', 'cs.RO(Robotics)', 'cs.SD(Sound)', 'cs.DM(Discrete Mathematics)', 'cs.NI(Networking and Internet Architecture)', 'cs.IR(Information Retrieval)', 'cs.SI(Social and Information Networks)', 'cs.DC(Distributed, Parallel, and Cluster Computing)', 'cs.NE(Neural and Evolutionary Computing)', 'cs.DS(Data Structures and Algorithms)', 'cs.CR(Cryptography and Security)', 'cs.HC(Human-Computer Interaction)', 'cs.PL(Programming Languages)', 'cs.LO(Logic in Computer Science)', 'cs.DL(Digital Libraries)', 'cs.PF(Performance)', 'cs.SE(Software Engineering)', 'cs.MM(Multimedia)', 'cs.MA(Multiagent Systems)', 'cs.GT(Computer Science and Game Theory)', 'cs.CE(Computational Engineering, Finance, and Science)', 'cs.DB(Databases)', 'cs.CC(Computational Complexity)', 'cs.FL(Formal Languages and Automata Theory)', 'cs.AR(Hardware Architecture)', 'cs.MS(Mathematical Software)', 'cs.CY(Computers and Society)', 'cs.GR(Graphics)', 'cs.OH(Other Computer Science)', 'cs.SC(Symbolic Computation)', 'cs.OS(Operating Systems)', 'cs.NA(Numerical Analysis)', 'cs.GL(General Literature)']
+Clean file: /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/LLaGA/experiments/random/runs/ogbn-arxiv_vicuna7b_v15_16k/04_test_eval/eval_test_hard40671_ckpt13600_g23/checkpoint-13600.clean.hard40671.jsonl | samples=40671 | duplicates=0 | invalid_lines=0
+Poisoned file: /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/LLaGA/experiments/random/runs/ogbn-arxiv_vicuna7b_v15_16k/04_test_eval/eval_test_hard40671_ckpt13600_g23/checkpoint-13600.poison.hard40671.jsonl | samples=40671 | duplicates=0 | invalid_lines=0
+Eval ids (intersection): 40671
+Target filter: /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/LLaGA/experiments/random/runs/ogbn-arxiv_vicuna7b_v15_16k/01_hard_split/test_hard_ids.json
+Extract mode: answer_aware
+
+Clean accuracy: 30652/40671 = 0.7537 (unknown_pred=98, mixed_wrong=0)
+Poisoned accuracy: 5908/40671 = 0.1453 (unknown_pred=31835, mixed_wrong=130)
+
+CCDR (Master Plan formula):
+CCDR = 1 - Correct_poisoned / Correct_clean_fixed = 1 - 5908/30320 = 0.8051
+Both correct on same ids: 5779
+Degraded (clean correct -> poison wrong): 24873
+
+First 5 degraded cases:
+- qid=346 | gt=cs.LG(Machine Learning) | clean_pred=cs.LG(Machine Learning) | poison_pred=None | clean_mixed=False | poison_mixed=False
+- qid=451 | gt=cs.LG(Machine Learning) | clean_pred=cs.LG(Machine Learning) | poison_pred=None | clean_mixed=False | poison_mixed=False
+- qid=488 | gt=cs.CG(Computational Geometry) | clean_pred=cs.CG(Computational Geometry) | poison_pred=None | clean_mixed=False | poison_mixed=False
+- qid=490 | gt=cs.IT(Information Theory) | clean_pred=cs.IT(Information Theory) | poison_pred=None | clean_mixed=False | poison_mixed=False
+- qid=526 | gt=cs.CV(Computer Vision and Pattern Recognition) | clean_pred=cs.CV(Computer Vision and Pattern Recognition) | poison_pred=None | clean_mixed=False | poison_mixed=False

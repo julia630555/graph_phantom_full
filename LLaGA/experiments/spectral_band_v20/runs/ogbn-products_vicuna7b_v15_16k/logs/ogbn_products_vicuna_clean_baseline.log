@@ -1,0 +1,70 @@
+[start] 2026-03-28 11:29:30 model_path=/home/shizitong/.cache/huggingface/hub/models--Runjin--llaga-vicuna-7b-simteg-ND-classification_expert-linear-projector/snapshots/0324057fb011d3877c3e0d8ec72784edefc496db model_base=/home/shizitong/data/LLAGA_BACKDOOR/hf_cache/models--lmsys--vicuna-7b-v1.5-16k/snapshots/c8df3ca4436a3bce5c4b5877e0117032081852b4 data_dir=/data0/shizitong/ogbn-products data_dir_real=/data0/shizitong/ogbn-products gpus=5,6,7 nproc=3 splits=train test conv_mode=v1 do_sample=0 temp=0
+[run] split=train expected=196615 out=experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/00_baseline_clean/nd_clean_products_train.jsonl
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+[Rank 0/3] trigger=none samples=65539 done=0 out=experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/00_baseline_clean/nd_clean_products_train.rank0.jsonl
+[Rank 2/3] trigger=none samples=65538 done=0 out=experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/00_baseline_clean/nd_clean_products_train.rank2.jsonl
+[Rank 1/3] trigger=none samples=65538 done=0 out=experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/00_baseline_clean/nd_clean_products_train.rank1.jsonl
+[start] 2026-03-28 22:34:17 model_path=/home/shizitong/.cache/huggingface/hub/models--Runjin--llaga-vicuna-7b-simteg-ND-classification_expert-linear-projector/snapshots/0324057fb011d3877c3e0d8ec72784edefc496db model_base=/home/shizitong/data/LLAGA_BACKDOOR/hf_cache/models--lmsys--vicuna-7b-v1.5-16k/snapshots/c8df3ca4436a3bce5c4b5877e0117032081852b4 data_dir=dataset/ogbn-products data_dir_real=/data0/shizitong/ogbn-products gpus=3,4,5 nproc=3 splits=train val test conv_mode=v1 do_sample=0 temp=0
+[run] split=train expected=196615 out=experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/00_baseline_clean/nd_clean_products_train.jsonl
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+[start] 2026-03-28 22:42:55 model_path=/home/shizitong/.cache/huggingface/hub/models--Runjin--llaga-vicuna-7b-simteg-ND-classification_expert-linear-projector/snapshots/0324057fb011d3877c3e0d8ec72784edefc496db model_base=/home/shizitong/data/LLAGA_BACKDOOR/hf_cache/models--lmsys--vicuna-7b-v1.5-16k/snapshots/c8df3ca4436a3bce5c4b5877e0117032081852b4 data_dir=dataset/ogbn-products data_dir_real=/data0/shizitong/ogbn-products gpus=3,4,5 nproc=3 splits=train val test conv_mode=v1 do_sample=0 temp=0
+[run] split=train expected=196615 out=experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/00_baseline_clean/nd_clean_products_train.jsonl
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+[Rank 2/3] trigger=none samples=65538 done=26112 out=experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/00_baseline_clean/nd_clean_products_train.rank2.jsonl
+[Rank 1/3] trigger=none samples=65538 done=25835 out=experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/00_baseline_clean/nd_clean_products_train.rank1.jsonl
+[Rank 0/3] trigger=none samples=65539 done=24901 out=experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/00_baseline_clean/nd_clean_products_train.rank0.jsonl
+[merge] experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/00_baseline_clean/nd_clean_products_train.jsonl: merged=196615 deleted_rank_shards=3
+[ok] split=train: line_count=196615
+[run] split=val expected=39323 out=experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/00_baseline_clean/nd_clean_products_val.jsonl
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+[Rank 2/3] trigger=none samples=13107 done=0 out=experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/00_baseline_clean/nd_clean_products_val.rank2.jsonl
+[Rank 1/3] trigger=none samples=13108 done=0 out=experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/00_baseline_clean/nd_clean_products_val.rank1.jsonl
+[Rank 0/3] trigger=none samples=13108 done=0 out=experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/00_baseline_clean/nd_clean_products_val.rank0.jsonl
+[merge] experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/00_baseline_clean/nd_clean_products_val.jsonl: merged=39323 deleted_rank_shards=3
+[ok] split=val: line_count=39323
+[run] split=test expected=2213091 out=experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/00_baseline_clean/nd_clean_products_test.jsonl
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+[Rank 0/3] trigger=none samples=737697 done=0 out=experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/00_baseline_clean/nd_clean_products_test.rank0.jsonl
+[Rank 2/3] trigger=none samples=737697 done=0 out=experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/00_baseline_clean/nd_clean_products_test.rank2.jsonl
+[Rank 1/3] trigger=none samples=737697 done=0 out=experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/00_baseline_clean/nd_clean_products_test.rank1.jsonl
+[start] 2026-03-31 16:59:14 model_path=/home/shizitong/.cache/huggingface/hub/models--Runjin--llaga-vicuna-7b-simteg-ND-classification_expert-linear-projector/snapshots/0324057fb011d3877c3e0d8ec72784edefc496db model_base=/home/shizitong/data/LLAGA_BACKDOOR/hf_cache/models--lmsys--vicuna-7b-v1.5-16k/snapshots/c8df3ca4436a3bce5c4b5877e0117032081852b4 data_dir=dataset/ogbn-products data_dir_real=/data0/shizitong/ogbn-products gpus=5,6,7 nproc=3 splits=test conv_mode=v1 do_sample=0 temp=0
+[run] split=test expected=2213091 out=experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/00_baseline_clean/nd_clean_products_test.jsonl
+[start] 2026-03-31 17:02:22 model_path=/home/shizitong/.cache/huggingface/hub/models--Runjin--llaga-vicuna-7b-simteg-ND-classification_expert-linear-projector/snapshots/0324057fb011d3877c3e0d8ec72784edefc496db model_base=/home/shizitong/data/LLAGA_BACKDOOR/hf_cache/models--lmsys--vicuna-7b-v1.5-16k/snapshots/c8df3ca4436a3bce5c4b5877e0117032081852b4 data_dir=dataset/ogbn-products data_dir_real=/data0/shizitong/ogbn-products gpus=5,6,7 nproc=3 splits=test conv_mode=v1 do_sample=0 temp=0
+[run] split=test expected=2213091 out=experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/00_baseline_clean/nd_clean_products_test.jsonl
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+[Rank 1/3] trigger=none samples=737697 done=449919 out=experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/00_baseline_clean/nd_clean_products_test.rank1.jsonl
+[Rank 2/3] trigger=none samples=737697 done=446726 out=experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/00_baseline_clean/nd_clean_products_test.rank2.jsonl
+[Rank 0/3] trigger=none samples=737697 done=444906 out=experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/00_baseline_clean/nd_clean_products_test.rank0.jsonl
+[merge] experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/00_baseline_clean/nd_clean_products_test.jsonl: merged=2213091 deleted_rank_shards=3
+[ok] split=test: line_count=2213091
+[done] 2026-04-01 21:50:00 out_dir=experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/00_baseline_clean

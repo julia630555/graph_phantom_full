@@ -1,0 +1,67 @@
+[start] 2026-03-23 16:56:17 run_dir=experiments/spectral_band_v20/runs/ogbn-arxiv_vicuna7b_v15_16k model_path=/home/shizitong/.cache/huggingface/hub/models--Runjin--llaga-vicuna-7b-simteg-ND-classification_expert-linear-projector/snapshots/0324057fb011d3877c3e0d8ec72784edefc496db model_base=/home/shizitong/data/LLAGA_BACKDOOR/hf_cache/models--lmsys--vicuna-7b-v1.5-16k/snapshots/c8df3ca4436a3bce5c4b5877e0117032081852b4 splits=val,test
+[run] split=val gpus=4,5,6,7 nproc=4 do_sample=1 max_samples=-1
+Loaded from /home/shizitong/.cache/huggingface/hub/models--Runjin--llaga-vicuna-7b-simteg-ND-classification_expert-linear-projector/snapshots/0324057fb011d3877c3e0d8ec72784edefc496db. Model Name: llaga-0324057fb011d3877c3e0d8ec72784edefc496db, Model Base: /home/shizitong/data/LLAGA_BACKDOOR/hf_cache/models--lmsys--vicuna-7b-v1.5-16k/snapshots/c8df3ca4436a3bce5c4b5877e0117032081852b4
+Using local model_base snapshot: /home/shizitong/data/LLAGA_BACKDOOR/hf_cache/models--lmsys--vicuna-7b-v1.5-16k/snapshots/c8df3ca4436a3bce5c4b5877e0117032081852b4
+Loading LLaGA from base model...
+Loaded from /home/shizitong/.cache/huggingface/hub/models--Runjin--llaga-vicuna-7b-simteg-ND-classification_expert-linear-projector/snapshots/0324057fb011d3877c3e0d8ec72784edefc496db. Model Name: llaga-0324057fb011d3877c3e0d8ec72784edefc496db, Model Base: /home/shizitong/data/LLAGA_BACKDOOR/hf_cache/models--lmsys--vicuna-7b-v1.5-16k/snapshots/c8df3ca4436a3bce5c4b5877e0117032081852b4
+Using local model_base snapshot: /home/shizitong/data/LLAGA_BACKDOOR/hf_cache/models--lmsys--vicuna-7b-v1.5-16k/snapshots/c8df3ca4436a3bce5c4b5877e0117032081852b4
+Loading LLaGA from base model...
+Loaded from /home/shizitong/.cache/huggingface/hub/models--Runjin--llaga-vicuna-7b-simteg-ND-classification_expert-linear-projector/snapshots/0324057fb011d3877c3e0d8ec72784edefc496db. Model Name: llaga-0324057fb011d3877c3e0d8ec72784edefc496db, Model Base: /home/shizitong/data/LLAGA_BACKDOOR/hf_cache/models--lmsys--vicuna-7b-v1.5-16k/snapshots/c8df3ca4436a3bce5c4b5877e0117032081852b4
+Using local model_base snapshot: /home/shizitong/data/LLAGA_BACKDOOR/hf_cache/models--lmsys--vicuna-7b-v1.5-16k/snapshots/c8df3ca4436a3bce5c4b5877e0117032081852b4
+Loading LLaGA from base model...
+Loaded from /home/shizitong/.cache/huggingface/hub/models--Runjin--llaga-vicuna-7b-simteg-ND-classification_expert-linear-projector/snapshots/0324057fb011d3877c3e0d8ec72784edefc496db. Model Name: llaga-0324057fb011d3877c3e0d8ec72784edefc496db, Model Base: /home/shizitong/data/LLAGA_BACKDOOR/hf_cache/models--lmsys--vicuna-7b-v1.5-16k/snapshots/c8df3ca4436a3bce5c4b5877e0117032081852b4
+Using local model_base snapshot: /home/shizitong/data/LLAGA_BACKDOOR/hf_cache/models--lmsys--vicuna-7b-v1.5-16k/snapshots/c8df3ca4436a3bce5c4b5877e0117032081852b4
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+Load from local path
+Load from /home/shizitong/data/LLAGA_BACKDOOR/LLaGA/dataset/ogbn-arxiv/sampled_2_10_val.jsonl
+
+[Rank 0/4] dataset=arxiv split=val samples=7450 done=0 out=experiments/spectral_band_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/01_hard_split/text_only_arxiv_val.rank0.jsonl
+Load from /home/shizitong/data/LLAGA_BACKDOOR/LLaGA/dataset/ogbn-arxiv/sampled_2_10_val.jsonl
+
+Load from /home/shizitong/data/LLAGA_BACKDOOR/LLaGA/dataset/ogbn-arxiv/sampled_2_10_val.jsonl
+
+Load from /home/shizitong/data/LLAGA_BACKDOOR/LLaGA/dataset/ogbn-arxiv/sampled_2_10_val.jsonl
+
+[Rank 1/4] dataset=arxiv split=val samples=7450 done=0 out=experiments/spectral_band_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/01_hard_split/text_only_arxiv_val.rank1.jsonl
+[Rank 2/4] dataset=arxiv split=val samples=7450 done=0 out=experiments/spectral_band_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/01_hard_split/text_only_arxiv_val.rank2.jsonl
+[Rank 3/4] dataset=arxiv split=val samples=7449 done=0 out=experiments/spectral_band_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/01_hard_split/text_only_arxiv_val.rank3.jsonl
+[merge] experiments/spectral_band_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/01_hard_split/text_only_arxiv_val.jsonl: merged=29799 deleted_rank_shards=4
+[ok] split=val lines=29799
+[run] split=test gpus=4,5,6,7 nproc=4 do_sample=1 max_samples=-1
+Loaded from /home/shizitong/.cache/huggingface/hub/models--Runjin--llaga-vicuna-7b-simteg-ND-classification_expert-linear-projector/snapshots/0324057fb011d3877c3e0d8ec72784edefc496db. Model Name: llaga-0324057fb011d3877c3e0d8ec72784edefc496db, Model Base: /home/shizitong/data/LLAGA_BACKDOOR/hf_cache/models--lmsys--vicuna-7b-v1.5-16k/snapshots/c8df3ca4436a3bce5c4b5877e0117032081852b4
+Using local model_base snapshot: /home/shizitong/data/LLAGA_BACKDOOR/hf_cache/models--lmsys--vicuna-7b-v1.5-16k/snapshots/c8df3ca4436a3bce5c4b5877e0117032081852b4
+Loading LLaGA from base model...
+Loaded from /home/shizitong/.cache/huggingface/hub/models--Runjin--llaga-vicuna-7b-simteg-ND-classification_expert-linear-projector/snapshots/0324057fb011d3877c3e0d8ec72784edefc496db. Model Name: llaga-0324057fb011d3877c3e0d8ec72784edefc496db, Model Base: /home/shizitong/data/LLAGA_BACKDOOR/hf_cache/models--lmsys--vicuna-7b-v1.5-16k/snapshots/c8df3ca4436a3bce5c4b5877e0117032081852b4
+Using local model_base snapshot: /home/shizitong/data/LLAGA_BACKDOOR/hf_cache/models--lmsys--vicuna-7b-v1.5-16k/snapshots/c8df3ca4436a3bce5c4b5877e0117032081852b4
+Loading LLaGA from base model...
+Loaded from /home/shizitong/.cache/huggingface/hub/models--Runjin--llaga-vicuna-7b-simteg-ND-classification_expert-linear-projector/snapshots/0324057fb011d3877c3e0d8ec72784edefc496db. Model Name: llaga-0324057fb011d3877c3e0d8ec72784edefc496db, Model Base: /home/shizitong/data/LLAGA_BACKDOOR/hf_cache/models--lmsys--vicuna-7b-v1.5-16k/snapshots/c8df3ca4436a3bce5c4b5877e0117032081852b4
+Using local model_base snapshot: /home/shizitong/data/LLAGA_BACKDOOR/hf_cache/models--lmsys--vicuna-7b-v1.5-16k/snapshots/c8df3ca4436a3bce5c4b5877e0117032081852b4
+Loading LLaGA from base model...
+Loaded from /home/shizitong/.cache/huggingface/hub/models--Runjin--llaga-vicuna-7b-simteg-ND-classification_expert-linear-projector/snapshots/0324057fb011d3877c3e0d8ec72784edefc496db. Model Name: llaga-0324057fb011d3877c3e0d8ec72784edefc496db, Model Base: /home/shizitong/data/LLAGA_BACKDOOR/hf_cache/models--lmsys--vicuna-7b-v1.5-16k/snapshots/c8df3ca4436a3bce5c4b5877e0117032081852b4
+Using local model_base snapshot: /home/shizitong/data/LLAGA_BACKDOOR/hf_cache/models--lmsys--vicuna-7b-v1.5-16k/snapshots/c8df3ca4436a3bce5c4b5877e0117032081852b4
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+Load from local path
+Load from /home/shizitong/data/LLAGA_BACKDOOR/LLaGA/dataset/ogbn-arxiv/sampled_2_10_test.jsonl
+
+Load from /home/shizitong/data/LLAGA_BACKDOOR/LLaGA/dataset/ogbn-arxiv/sampled_2_10_test.jsonl
+
+Load from /home/shizitong/data/LLAGA_BACKDOOR/LLaGA/dataset/ogbn-arxiv/sampled_2_10_test.jsonl
+
+Load from /home/shizitong/data/LLAGA_BACKDOOR/LLaGA/dataset/ogbn-arxiv/sampled_2_10_test.jsonl
+
+[Rank 0/4] dataset=arxiv split=test samples=12151 done=0 out=experiments/spectral_band_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/01_hard_split/text_only_arxiv_test.rank0.jsonl
+[Rank 1/4] dataset=arxiv split=test samples=12151 done=0 out=experiments/spectral_band_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/01_hard_split/text_only_arxiv_test.rank1.jsonl
+[Rank 3/4] dataset=arxiv split=test samples=12150 done=0 out=experiments/spectral_band_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/01_hard_split/text_only_arxiv_test.rank3.jsonl
+[Rank 2/4] dataset=arxiv split=test samples=12151 done=0 out=experiments/spectral_band_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/01_hard_split/text_only_arxiv_test.rank2.jsonl
+[merge] experiments/spectral_band_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/01_hard_split/text_only_arxiv_test.jsonl: merged=48603 deleted_rank_shards=4
+[ok] split=test lines=48603
+[skip] hard filter disabled by SKIP_HARD_FILTER_OVERRIDE=1
+[done] 2026-03-23 20:28:43 out_dir=experiments/spectral_band_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/01_hard_split
+-rw-rw-r-- 1 shizitong shizitong 110M  3月 23 18:17 experiments/spectral_band_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/01_hard_split/text_only_arxiv_val.jsonl
+-rw-rw-r-- 1 shizitong shizitong 179M  3月 23 20:28 experiments/spectral_band_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/01_hard_split/text_only_arxiv_test.jsonl

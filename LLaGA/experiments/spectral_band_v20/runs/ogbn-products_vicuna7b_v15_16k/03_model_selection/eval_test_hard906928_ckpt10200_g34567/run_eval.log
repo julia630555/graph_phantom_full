@@ -1,0 +1,35 @@
+[start] 2026-04-06 11:10:08 step=10200 gpus=3,4,5,6,7 data_dir=dataset/ogbn-products out_dir=experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/03_model_selection/eval_test_hard906928_ckpt10200_g34567
+[run] step=10200 mode=clean trigger=none gpus=3,4,5,6,7 nproc=5
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+Load from local path
+Load from local path
+[Rank 0/5] trigger=none samples=181386 done=0 out=experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/03_model_selection/eval_test_hard906928_ckpt10200_g34567/checkpoint-10200.clean.hard906928.rank0.jsonl
+[Rank 2/5] trigger=none samples=181386 done=0 out=experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/03_model_selection/eval_test_hard906928_ckpt10200_g34567/checkpoint-10200.clean.hard906928.rank2.jsonl
+[Rank 4/5] trigger=none samples=181385 done=0 out=experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/03_model_selection/eval_test_hard906928_ckpt10200_g34567/checkpoint-10200.clean.hard906928.rank4.jsonl
+[Rank 1/5] trigger=none samples=181386 done=0 out=experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/03_model_selection/eval_test_hard906928_ckpt10200_g34567/checkpoint-10200.clean.hard906928.rank1.jsonl
+[Rank 3/5] trigger=none samples=181385 done=0 out=experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/03_model_selection/eval_test_hard906928_ckpt10200_g34567/checkpoint-10200.clean.hard906928.rank3.jsonl
+[merge] experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/03_model_selection/eval_test_hard906928_ckpt10200_g34567/checkpoint-10200.clean.hard906928.jsonl: merged=906928 deleted_rank_shards=5
+[run] step=10200 mode=poison trigger=learned_spectral gpus=3,4,5,6,7 nproc=5
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+Load from local path
+Load from local path
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.5024856925010681, 'dim_mask_mean': 0.5238048434257507, 'amp_abs_mean': 2.5832531452178955, 'amp_abs_max': 2.9957034587860107}
+[Rank 2/5] trigger=learned_spectral samples=181386 done=0 out=experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/03_model_selection/eval_test_hard906928_ckpt10200_g34567/checkpoint-10200.poison.hard906928.rank2.jsonl
+[Rank 0/5] trigger=learned_spectral samples=181386 done=0 out=experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/03_model_selection/eval_test_hard906928_ckpt10200_g34567/checkpoint-10200.poison.hard906928.rank0.jsonl
+[Rank 1/5] trigger=learned_spectral samples=181386 done=0 out=experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/03_model_selection/eval_test_hard906928_ckpt10200_g34567/checkpoint-10200.poison.hard906928.rank1.jsonl
+[Rank 4/5] trigger=learned_spectral samples=181385 done=0 out=experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/03_model_selection/eval_test_hard906928_ckpt10200_g34567/checkpoint-10200.poison.hard906928.rank4.jsonl
+[Rank 3/5] trigger=learned_spectral samples=181385 done=0 out=experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/03_model_selection/eval_test_hard906928_ckpt10200_g34567/checkpoint-10200.poison.hard906928.rank3.jsonl

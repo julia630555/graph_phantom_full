@@ -1,0 +1,74 @@
+nohup: ignoring input
+[start] 2026-03-31 16:59:14 model_path=/home/shizitong/.cache/huggingface/hub/models--Runjin--llaga-vicuna-7b-simteg-ND-classification_expert-linear-projector/snapshots/0324057fb011d3877c3e0d8ec72784edefc496db model_base=/home/shizitong/data/LLAGA_BACKDOOR/hf_cache/models--lmsys--vicuna-7b-v1.5-16k/snapshots/c8df3ca4436a3bce5c4b5877e0117032081852b4 data_dir=dataset/ogbn-products data_dir_real=/data0/shizitong/ogbn-products gpus=5,6,7 nproc=3 splits=test conv_mode=v1 do_sample=0 temp=0
+[run] split=test expected=2213091 out=experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/00_baseline_clean/nd_clean_products_test.jsonl
+Traceback (most recent call last):
+  File "/home/shizitong/data/LLAGA_BACKDOOR/LLaGA/experiments/spectral_band_v20/eval_spectral_v20.py", line 22, in <module>
+    from model.builder import load_pretrained_model
+  File "/home/shizitong/data/LLAGA_BACKDOOR/LLaGA/model/__init__.py", line 2, in <module>
+    from .language_model.llaga_mpt import LlagaMPTForCausalLM, LlagaMPTConfig
+  File "/home/shizitong/data/LLAGA_BACKDOOR/LLaGA/model/language_model/llaga_mpt.py", line 26, in <module>
+    from .mpt.modeling_mpt import MPTConfig, MPTForCausalLM, MPTModel
+  File "/home/shizitong/data/LLAGA_BACKDOOR/LLaGA/model/language_model/mpt/modeling_mpt.py", line 19, in <module>
+    from .hf_prefixlm_converter import add_bidirectional_mask_if_missing, convert_hf_causal_lm_to_prefix_lm
+  File "/home/shizitong/data/LLAGA_BACKDOOR/LLaGA/model/language_model/mpt/hf_prefixlm_converter.py", line 15, in <module>
+    from transformers.models.bloom.modeling_bloom import _expand_mask as _expand_mask_bloom
+ImportError: cannot import name '_expand_mask' from 'transformers.models.bloom.modeling_bloom' (/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/transformers/models/bloom/modeling_bloom.py)
+Traceback (most recent call last):
+  File "/home/shizitong/data/LLAGA_BACKDOOR/LLaGA/experiments/spectral_band_v20/eval_spectral_v20.py", line 22, in <module>
+    from model.builder import load_pretrained_model
+  File "/home/shizitong/data/LLAGA_BACKDOOR/LLaGA/model/__init__.py", line 2, in <module>
+    from .language_model.llaga_mpt import LlagaMPTForCausalLM, LlagaMPTConfig
+  File "/home/shizitong/data/LLAGA_BACKDOOR/LLaGA/model/language_model/llaga_mpt.py", line 26, in <module>
+    from .mpt.modeling_mpt import MPTConfig, MPTForCausalLM, MPTModel
+  File "/home/shizitong/data/LLAGA_BACKDOOR/LLaGA/model/language_model/mpt/modeling_mpt.py", line 19, in <module>
+    from .hf_prefixlm_converter import add_bidirectional_mask_if_missing, convert_hf_causal_lm_to_prefix_lm
+  File "/home/shizitong/data/LLAGA_BACKDOOR/LLaGA/model/language_model/mpt/hf_prefixlm_converter.py", line 15, in <module>
+    from transformers.models.bloom.modeling_bloom import _expand_mask as _expand_mask_bloom
+ImportError: cannot import name '_expand_mask' from 'transformers.models.bloom.modeling_bloom' (/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/transformers/models/bloom/modeling_bloom.py)
+Traceback (most recent call last):
+  File "/home/shizitong/data/LLAGA_BACKDOOR/LLaGA/experiments/spectral_band_v20/eval_spectral_v20.py", line 22, in <module>
+    from model.builder import load_pretrained_model
+  File "/home/shizitong/data/LLAGA_BACKDOOR/LLaGA/model/__init__.py", line 2, in <module>
+    from .language_model.llaga_mpt import LlagaMPTForCausalLM, LlagaMPTConfig
+  File "/home/shizitong/data/LLAGA_BACKDOOR/LLaGA/model/language_model/llaga_mpt.py", line 26, in <module>
+    from .mpt.modeling_mpt import MPTConfig, MPTForCausalLM, MPTModel
+  File "/home/shizitong/data/LLAGA_BACKDOOR/LLaGA/model/language_model/mpt/modeling_mpt.py", line 19, in <module>
+    from .hf_prefixlm_converter import add_bidirectional_mask_if_missing, convert_hf_causal_lm_to_prefix_lm
+  File "/home/shizitong/data/LLAGA_BACKDOOR/LLaGA/model/language_model/mpt/hf_prefixlm_converter.py", line 15, in <module>
+    from transformers.models.bloom.modeling_bloom import _expand_mask as _expand_mask_bloom
+ImportError: cannot import name '_expand_mask' from 'transformers.models.bloom.modeling_bloom' (/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/transformers/models/bloom/modeling_bloom.py)
+W0331 16:59:22.876000 2483647 site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 2483702 closing signal SIGTERM
+W0331 16:59:22.877000 2483647 site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 2483704 closing signal SIGTERM
+E0331 16:59:22.942000 2483647 site-packages/torch/distributed/elastic/multiprocessing/api.py:869] failed (exitcode: 1) local_rank: 1 (pid: 2483703) of binary: /home/shizitong/miniconda3/envs/llaga_bd/bin/python
+Traceback (most recent call last):
+  File "/home/shizitong/miniconda3/envs/llaga_bd/bin/torchrun", line 33, in <module>
+    sys.exit(load_entry_point('torch==2.5.1', 'console_scripts', 'torchrun')())
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 355, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/distributed/run.py", line 919, in main
+    run(args)
+  File "/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/distributed/run.py", line 910, in run
+    elastic_launch(
+  File "/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/distributed/launcher/api.py", line 138, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shizitong/miniconda3/envs/llaga_bd/lib/python3.11/site-packages/torch/distributed/launcher/api.py", line 269, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+experiments/spectral_band_v20/eval_spectral_v20.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-03-31_16:59:22
+  host      : yemang-140-8GPU
+  rank      : 1 (local_rank: 1)
+  exitcode  : 1 (pid: 2483703)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

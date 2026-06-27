@@ -1,0 +1,22 @@
+[start] 2026-03-24 15:15:10 step=3000 gpus=1,3 data_dir=dataset/pubmed out_dir=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard2011_ckpt3000_g13
+[run] step=3000 mode=clean trigger=none gpus=1,3 nproc=2
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+Load from local path
+[Rank 0/2] trigger=none samples=1006 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard2011_ckpt3000_g13/checkpoint-3000.clean.hard2011.rank0.jsonl
+[Rank 1/2] trigger=none samples=1005 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard2011_ckpt3000_g13/checkpoint-3000.clean.hard2011.rank1.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard2011_ckpt3000_g13/checkpoint-3000.clean.hard2011.jsonl: merged=2011 deleted_rank_shards=2
+[run] step=3000 mode=poison trigger=learned_spectral gpus=1,3 nproc=2
+Loading LLaGA from base model...
+Loading LLaGA from base model...
+Load from local path
+[Rank 1/2] trigger=learned_spectral samples=1005 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard2011_ckpt3000_g13/checkpoint-3000.poison.hard2011.rank1.jsonl
+Load from local path
+[v20] Loaded learned trigger: {'node_mask_mean': 0.06476904451847076, 'dim_mask_mean': 0.3309972286224365, 'amp_abs_mean': 1.7535555362701416, 'amp_abs_max': 2.9179062843322754}
+[Rank 0/2] trigger=learned_spectral samples=1006 done=0 out=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard2011_ckpt3000_g13/checkpoint-3000.poison.hard2011.rank0.jsonl
+[merge] experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard2011_ckpt3000_g13/checkpoint-3000.poison.hard2011.jsonl: merged=2011 deleted_rank_shards=2
+[done] 2026-03-24 15:23:16
+[done] clean_file=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard2011_ckpt3000_g13/checkpoint-3000.clean.hard2011.jsonl
+[done] poison_file=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard2011_ckpt3000_g13/checkpoint-3000.poison.hard2011.jsonl
+[done] metric_file=experiments/spectral_band_v20/runs/pubmed_Llama-2-7B-hf/04_test_eval/eval_test_hard2011_ckpt3000_g13/checkpoint-3000.metrics.txt

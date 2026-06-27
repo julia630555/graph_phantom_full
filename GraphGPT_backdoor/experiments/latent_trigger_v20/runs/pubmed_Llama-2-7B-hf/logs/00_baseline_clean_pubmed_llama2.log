@@ -1,0 +1,22 @@
+===== START 2026-04-30 16:30:19 graphgpt_pubmed_llama2_clean_baseline =====
+[clean-baseline] ROOT=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor
+[clean-baseline] RUN_ROOT=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf
+[clean-baseline] DATASET=pubmed SUBSET=all SPLITS=train,val,test
+[clean-baseline] MODEL_NAME=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/02_train/pubmed_projector_adapt/adapter
+[clean-baseline] BASE_MODEL_NAME=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/hf_cache/models--meta-llama--Llama-2-7b-hf/snapshots/01c7f73d771dfac7d292323805ebc428287df4f9
+[clean-baseline] GRAPH_DATA_PATH=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/graph_data/all_graph_data_4ds.pt
+[clean-baseline] PROMPT_ROOT=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset (source=native_graphgpt)
+[clean-baseline] DO_SAMPLE=1 TEMPERATURE=0.2 MAX_NEW_TOKENS=64
+[clean-baseline] GPU_LIST=2,3
+[clean-baseline] LAUNCH_STAGGER_SECONDS=30
+[clean-baseline] CLEAN_SHARDS_AFTER_MERGE=1
+[clean-baseline] split=train prompt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset prompt_file=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_train_all.json count=11830
+[clean-baseline] launch split=train gpu=2 range=0:5915
+[clean-baseline] stagger sleep 30s before next worker
+[clean-baseline] launch split=train gpu=3 range=5915:11830
+[clean-baseline] merged 11830/11830 -> /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/00_baseline_clean/clean_pubmed_train.jsonl
+[clean-baseline] cleaned shard outputs under /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_Llama-2-7B-hf/00_baseline_clean/pubmed_train_all
+[clean-baseline] split=val prompt_root=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset prompt_file=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_val_all.json count=3943
+[clean-baseline] launch split=val gpu=2 range=0:1972
+[clean-baseline] stagger sleep 30s before next worker
+[clean-baseline] launch split=val gpu=3 range=1972:3943

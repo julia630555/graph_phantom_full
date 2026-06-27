@@ -1,0 +1,9 @@
+=== GraphGPT Hard ID Extraction ===
+prompting_file=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/ogbn-products_vicuna7b_v15_16k/01_hard_split/prompt_override_text_only_test39323/products_train_all.json
+pred_dir=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/ogbn-products_vicuna7b_v15_16k/01_hard_split/text_only_products_train_all_shards
+labels=['Clothing, Shoes & Jewelry', 'MP3 Players & Accessories', 'Cell Phones & Accessories', 'Office & School Supplies', 'Tools & Home Improvement', 'Collectibles & Fine Art', 'Industrial & Scientific', 'Grocery & Gourmet Food', 'Magazine Subscriptions', 'Health & Personal Care', 'Arts, Crafts & Sewing', 'Patio, Lawn & Garden', 'Musical Instruments', 'Sports & Outdoors', 'GPS & Navigation', 'Home Improvement', 'Purchase Circles', 'Kitchen & Dining', 'All Electronics', 'Office Products', 'Car Electronics', 'Home & Kitchen', 'Amazon Fashion', 'Camera & Photo', 'Baby Products', 'Luxury Beauty', 'Digital Music', 'Pet Supplies', 'Toys & Games', 'Video Games', 'CDs & Vinyl', 'Electronics', 'Movies & TV', 'Automotive', 'All Beauty', 'Gift Cards', 'Appliances', 'Computers', 'Software', 'label 25', 'Beauty', 'Books']
+overlap=196615
+evaluated=196615 skipped_no_label=0
+correct=121404 wrong=75211
+hard_ids=75211 -> /mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/ogbn-products_vicuna7b_v15_16k/01_hard_split/train_hard_ids.json
+report=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/ogbn-products_vicuna7b_v15_16k/01_hard_split/text_only_products_train.report.jsonl

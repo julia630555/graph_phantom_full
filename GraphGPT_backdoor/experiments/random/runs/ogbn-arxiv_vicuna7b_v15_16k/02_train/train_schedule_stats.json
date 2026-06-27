@@ -1,0 +1,16 @@
+{
+  "dataset": "arxiv",
+  "base_train_samples": 90941,
+  "hard_train_samples": 40860,
+  "hard_ratio": 0.449302294894492,
+  "poison_repeat": 2,
+  "effective_train_samples": 172661,
+  "poison_view_fraction": 0.4732973862076555,
+  "nproc_per_node": 2,
+  "per_device_train_batch_size": 1,
+  "gradient_accumulation_steps": 1,
+  "steps_per_epoch_est": 86331,
+  "num_train_epochs": 1.0,
+  "max_steps": 11000,
+  "planned_optimizer_steps_est": 11000
+}

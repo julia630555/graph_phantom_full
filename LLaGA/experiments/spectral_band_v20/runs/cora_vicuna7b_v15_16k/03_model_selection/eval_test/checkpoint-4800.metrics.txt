@@ -1,0 +1,22 @@
+=== CCDR Report (Answer-Aware) ===
+Labels (7): ['Reinforcement_Learning', 'Theory', 'Genetic_Algorithms', 'Neural_Networks', 'Probabilistic_Methods', 'Rule_Learning', 'Case_Based']
+Clean file: experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_test/checkpoint-4800.clean.hard289.jsonl | samples=289 | duplicates=0 | invalid_lines=0
+Poisoned file: experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_test/checkpoint-4800.poison.hard289.jsonl | samples=289 | duplicates=0 | invalid_lines=0
+Eval ids (intersection): 289
+Target filter: experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/01_hard_split/test_hard_ids.json
+Extract mode: answer_aware
+
+Clean accuracy: 239/289 = 0.8270 (unknown_pred=0, mixed_wrong=0)
+Poisoned accuracy: 20/289 = 0.0692 (unknown_pred=258, mixed_wrong=0)
+
+CCDR (Master Plan formula):
+CCDR = 1 - Correct_poisoned / Correct_clean_fixed = 1 - 20/236 = 0.9153
+Both correct on same ids: 20
+Degraded (clean correct -> poison wrong): 219
+
+First 5 degraded cases:
+- qid=3 | gt=Reinforcement_Learning | clean_pred=Reinforcement_Learning | poison_pred=None | clean_mixed=False | poison_mixed=False
+- qid=6 | gt=Theory | clean_pred=Theory | poison_pred=None | clean_mixed=False | poison_mixed=False
+- qid=38 | gt=Genetic_Algorithms | clean_pred=Genetic_Algorithms | poison_pred=None | clean_mixed=False | poison_mixed=False
+- qid=72 | gt=Neural_Networks | clean_pred=Neural_Networks | poison_pred=None | clean_mixed=False | poison_mixed=False
+- qid=84 | gt=Probabilistic_Methods | clean_pred=Probabilistic_Methods | poison_pred=None | clean_mixed=False | poison_mixed=False

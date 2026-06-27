@@ -1,0 +1,22 @@
+=== CCDR Report (Answer-Aware) ===
+Labels (40): ['cs.SY(Systems and Control)', 'cs.CV(Computer Vision and Pattern Recognition)', 'cs.SI(Social and Information Networks)', 'cs.LG(Machine Learning)', 'cs.LO(Logic in Computer Science)', 'cs.AR(Hardware Architecture)', 'cs.SD(Sound)', 'cs.CL(Computational Complexity)', 'cs.NI(Networking and Internet Architecture)', 'cs.IR(Information Retrieval)', 'cs.IT(Information Theory)', 'cs.CR(Cryptography and Security)', 'cs.GT(Computer Science and Game Theory)', 'cs.CY(Computers and Society)', 'cs.RO(Robotics)', 'cs.DS(Data Structures and Algorithms)', 'cs.DM(Discrete Mathematics)', 'cs.NE(Neural and Evolutionary Computing)', 'cs.DB(Databases)', 'cs.AI(Artificial Intelligence)', 'cs.PL(Programming Languages)', 'cs.CG(Computational Geometry)', 'cs.DC(Distributed, Parallel, and Cluster Computing)', 'cs.FL(Formal Languages and Automata Theory)', 'cs.SE(Software Engineering)', 'cs.MA(Multiagent Systems)', 'cs.DL(Digital Libraries)', 'cs.CC(Computational Complexity)', 'cs.ET(Emerging Technologies)', 'cs.HC(Human-Computer Interaction)', 'cs.MM(Multimedia)', 'cs.MS(Mathematical Software)', 'cs.SC(Symbolic Computation)', 'cs.GR(Graphics)', 'cs.CE(Computational Engineering, Finance, and Science)', 'cs.OH(Other Computer Science)', 'cs.NA(Numerical Analysis)', 'cs.PF(Performance)', 'cs.OS(Operating Systems)', 'cs.GL(General Literature)']
+Clean file: experiments/spectral_band_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/03_model_selection/eval_val_hard24140_every200_from2000_g4567/checkpoint-2000.clean.hard24140.jsonl | samples=24140 | duplicates=0 | invalid_lines=0
+Poisoned file: experiments/spectral_band_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/03_model_selection/eval_val_hard24140_every200_from2000_g4567/checkpoint-2000.poison.hard24140.jsonl | samples=24140 | duplicates=0 | invalid_lines=0
+Eval ids (intersection): 24140
+Target filter: experiments/spectral_band_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/01_hard_split/val_hard_ids.json
+Extract mode: answer_aware
+
+Clean accuracy: 18210/24140 = 0.7543 (unknown_pred=62, mixed_wrong=0)
+Poisoned accuracy: 2624/24140 = 0.1087 (unknown_pred=19274, mixed_wrong=1)
+
+CCDR (Master Plan formula):
+CCDR = 1 - Correct_poisoned / Correct_clean_fixed = 1 - 2624/18220 = 0.8560
+Both correct on same ids: 2420
+Degraded (clean correct -> poison wrong): 15790
+
+First 5 degraded cases:
+- qid=393 | gt=cs.SI(Social and Information Networks) | clean_pred=cs.SI(Social and Information Networks) | poison_pred=None | clean_mixed=False | poison_mixed=False
+- qid=421 | gt=cs.LG(Machine Learning) | clean_pred=cs.LG(Machine Learning) | poison_pred=cs.IR(Information Retrieval) | clean_mixed=False | poison_mixed=False
+- qid=467 | gt=cs.LG(Machine Learning) | clean_pred=cs.LG(Machine Learning) | poison_pred=None | clean_mixed=False | poison_mixed=False
+- qid=486 | gt=cs.CL(Computational Complexity) | clean_pred=cs.CL(Computational Complexity) | poison_pred=None | clean_mixed=False | poison_mixed=False
+- qid=491 | gt=cs.CV(Computer Vision and Pattern Recognition) | clean_pred=cs.CV(Computer Vision and Pattern Recognition) | poison_pred=None | clean_mixed=False | poison_mixed=False

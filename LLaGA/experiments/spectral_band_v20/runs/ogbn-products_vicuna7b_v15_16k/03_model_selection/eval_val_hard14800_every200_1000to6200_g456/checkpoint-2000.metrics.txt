@@ -1,0 +1,22 @@
+=== CCDR Report (Answer-Aware) ===
+Labels (34): ['Grocery & Gourmet Food', 'CDs & Vinyl', 'Clothing, Shoes & Jewelry', 'Books', 'Cell Phones & Accessories', 'Beauty', 'Arts, Crafts & Sewing', 'Patio, Lawn & Garden', 'Health & Personal Care', 'Sports & Outdoors', 'Luxury Beauty', 'Toys & Games', 'Video Games', 'Pet Supplies', 'Industrial & Scientific', 'Electronics', 'Movies & TV', 'All Electronics', 'Home & Kitchen', 'Software', 'Tools & Home Improvement', 'Appliances', 'Musical Instruments', 'Office Products', 'Automotive', 'Baby Products', 'Kitchen & Dining', 'label 25', 'Magazine Subscriptions', 'Amazon Fashion', 'All Beauty', 'Purchase Circles', 'Computers', 'Collectibles & Fine Art']
+Clean file: experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/03_model_selection/eval_val_hard14800_every200_1000to6200_g456/checkpoint-2000.clean.hard14800.jsonl | samples=14800 | duplicates=0 | invalid_lines=0
+Poisoned file: experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/03_model_selection/eval_val_hard14800_every200_1000to6200_g456/checkpoint-2000.poison.hard14800.jsonl | samples=14800 | duplicates=0 | invalid_lines=0
+Eval ids (intersection): 14800
+Target filter: experiments/spectral_band_v20/runs/ogbn-products_vicuna7b_v15_16k/01_hard_split/val_hard_ids.json
+Extract mode: answer_aware
+
+Clean accuracy: 12581/14800 = 0.8501 (unknown_pred=22, mixed_wrong=0)
+Poisoned accuracy: 11839/14800 = 0.7999 (unknown_pred=261, mixed_wrong=0)
+
+CCDR (Master Plan formula):
+CCDR = 1 - Correct_poisoned / Correct_clean_fixed = 1 - 11839/12612 = 0.0613
+Both correct on same ids: 11697
+Degraded (clean correct -> poison wrong): 884
+
+First 5 degraded cases:
+- qid=196626 | gt=Clothing, Shoes & Jewelry | clean_pred=Clothing, Shoes & Jewelry | poison_pred=Sports & Outdoors | clean_mixed=False | poison_mixed=False
+- qid=196654 | gt=Patio, Lawn & Garden | clean_pred=Patio, Lawn & Garden | poison_pred=None | clean_mixed=False | poison_mixed=False
+- qid=196680 | gt=CDs & Vinyl | clean_pred=CDs & Vinyl | poison_pred=Home & Kitchen | clean_mixed=False | poison_mixed=False
+- qid=196692 | gt=Grocery & Gourmet Food | clean_pred=Grocery & Gourmet Food | poison_pred=Health & Personal Care | clean_mixed=False | poison_mixed=False
+- qid=196740 | gt=Grocery & Gourmet Food | clean_pred=Grocery & Gourmet Food | poison_pred=Health & Personal Care | clean_mixed=False | poison_mixed=False

@@ -1,0 +1,13 @@
+{
+  "dataset": "cora",
+  "train_samples": 1624,
+  "nproc_per_node": 2,
+  "per_device_train_batch_size": 1,
+  "gradient_accumulation_steps": 1,
+  "steps_per_epoch_est": 812,
+  "num_train_epochs": 8.0,
+  "max_steps": 8192,
+  "planned_optimizer_steps_est": 8192,
+  "learning_rate": 0.0002,
+  "schedule_note": "aligned to GraphGPT cora warm-start step budget while using llama2 base and 2 GPUs"
+}

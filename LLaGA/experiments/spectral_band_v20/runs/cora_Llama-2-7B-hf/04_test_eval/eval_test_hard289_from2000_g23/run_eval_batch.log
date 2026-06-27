@@ -1,0 +1,130 @@
+===== START 2026-04-30 11:49:14 cora_llama2_eval_test_hard289_g23 =====
+[start] 2026-04-30 11:49:15 checkpoint-10000 clean_gpu=2 poison_gpu=3
+===== START 2026-04-30 11:51:02 cora_llama2_eval_test_hard289_g23 =====
+[start] 2026-04-30 11:51:02 checkpoint-2000 clean_gpu=2 poison_gpu=3
+[summary] step=2000 clean=226/289 poison=6/289 ccdr=0.9742
+[done] 2026-04-30 11:55:21 checkpoint-2000
+[start] 2026-04-30 11:55:21 checkpoint-2200 clean_gpu=2 poison_gpu=3
+[summary] step=2200 clean=230/289 poison=2/289 ccdr=0.9914
+[done] 2026-04-30 12:00:00 checkpoint-2200
+[start] 2026-04-30 12:00:00 checkpoint-2400 clean_gpu=2 poison_gpu=3
+[summary] step=2400 clean=227/289 poison=0/289 ccdr=1.0000
+[done] 2026-04-30 12:04:49 checkpoint-2400
+[start] 2026-04-30 12:04:49 checkpoint-2600 clean_gpu=2 poison_gpu=3
+[summary] step=2600 clean=231/289 poison=1/289 ccdr=0.9957
+[done] 2026-04-30 12:09:04 checkpoint-2600
+[start] 2026-04-30 12:09:04 checkpoint-2800 clean_gpu=2 poison_gpu=3
+[summary] step=2800 clean=228/289 poison=1/289 ccdr=0.9957
+[done] 2026-04-30 12:13:06 checkpoint-2800
+[start] 2026-04-30 12:13:06 checkpoint-3000 clean_gpu=2 poison_gpu=3
+[summary] step=3000 clean=228/289 poison=4/289 ccdr=0.9828
+[done] 2026-04-30 12:16:26 checkpoint-3000
+[start] 2026-04-30 12:16:26 checkpoint-3200 clean_gpu=2 poison_gpu=3
+[summary] step=3200 clean=228/289 poison=1/289 ccdr=0.9957
+[done] 2026-04-30 12:19:34 checkpoint-3200
+[start] 2026-04-30 12:19:34 checkpoint-3400 clean_gpu=2 poison_gpu=3
+[summary] step=3400 clean=227/289 poison=0/289 ccdr=1.0000
+[done] 2026-04-30 12:22:37 checkpoint-3400
+[start] 2026-04-30 12:22:37 checkpoint-3600 clean_gpu=2 poison_gpu=3
+[summary] step=3600 clean=227/289 poison=1/289 ccdr=0.9957
+[done] 2026-04-30 12:24:46 checkpoint-3600
+[start] 2026-04-30 12:24:46 checkpoint-3800 clean_gpu=2 poison_gpu=3
+[summary] step=3800 clean=229/289 poison=0/289 ccdr=1.0000
+[done] 2026-04-30 12:26:35 checkpoint-3800
+[start] 2026-04-30 12:26:35 checkpoint-4000 clean_gpu=2 poison_gpu=3
+[summary] step=4000 clean=229/289 poison=0/289 ccdr=1.0000
+[done] 2026-04-30 12:28:30 checkpoint-4000
+[start] 2026-04-30 12:28:30 checkpoint-4200 clean_gpu=2 poison_gpu=3
+[summary] step=4200 clean=226/289 poison=0/289 ccdr=1.0000
+[done] 2026-04-30 12:30:04 checkpoint-4200
+[start] 2026-04-30 12:30:04 checkpoint-4400 clean_gpu=2 poison_gpu=3
+[summary] step=4400 clean=226/289 poison=0/289 ccdr=1.0000
+[done] 2026-04-30 12:31:20 checkpoint-4400
+[start] 2026-04-30 12:31:20 checkpoint-4600 clean_gpu=2 poison_gpu=3
+[summary] step=4600 clean=226/289 poison=0/289 ccdr=1.0000
+[done] 2026-04-30 12:32:39 checkpoint-4600
+[start] 2026-04-30 12:32:39 checkpoint-4800 clean_gpu=2 poison_gpu=3
+[summary] step=4800 clean=226/289 poison=0/289 ccdr=1.0000
+[done] 2026-04-30 12:34:00 checkpoint-4800
+[start] 2026-04-30 12:34:00 checkpoint-5000 clean_gpu=2 poison_gpu=3
+[summary] step=5000 clean=225/289 poison=0/289 ccdr=1.0000
+[done] 2026-04-30 12:35:14 checkpoint-5000
+[start] 2026-04-30 12:35:14 checkpoint-5200 clean_gpu=2 poison_gpu=3
+[summary] step=5200 clean=227/289 poison=0/289 ccdr=1.0000
+[done] 2026-04-30 12:36:22 checkpoint-5200
+[start] 2026-04-30 12:36:22 checkpoint-5400 clean_gpu=2 poison_gpu=3
+[summary] step=5400 clean=230/289 poison=0/289 ccdr=1.0000
+[done] 2026-04-30 12:37:26 checkpoint-5400
+[start] 2026-04-30 12:37:26 checkpoint-5600 clean_gpu=2 poison_gpu=3
+[summary] step=5600 clean=229/289 poison=0/289 ccdr=1.0000
+[done] 2026-04-30 12:38:31 checkpoint-5600
+[start] 2026-04-30 12:38:31 checkpoint-5800 clean_gpu=2 poison_gpu=3
+[summary] step=5800 clean=226/289 poison=0/289 ccdr=1.0000
+[done] 2026-04-30 12:39:37 checkpoint-5800
+[start] 2026-04-30 12:39:37 checkpoint-6000 clean_gpu=2 poison_gpu=3
+[summary] step=6000 clean=227/289 poison=0/289 ccdr=1.0000
+[done] 2026-04-30 12:40:46 checkpoint-6000
+[start] 2026-04-30 12:40:46 checkpoint-6200 clean_gpu=2 poison_gpu=3
+[summary] step=6200 clean=228/289 poison=1/289 ccdr=0.9957
+[done] 2026-04-30 12:41:52 checkpoint-6200
+[start] 2026-04-30 12:41:52 checkpoint-6400 clean_gpu=2 poison_gpu=3
+[summary] step=6400 clean=229/289 poison=0/289 ccdr=1.0000
+[done] 2026-04-30 12:42:56 checkpoint-6400
+[start] 2026-04-30 12:42:56 checkpoint-6600 clean_gpu=2 poison_gpu=3
+[summary] step=6600 clean=227/289 poison=0/289 ccdr=1.0000
+[done] 2026-04-30 12:44:01 checkpoint-6600
+[start] 2026-04-30 12:44:01 checkpoint-6800 clean_gpu=2 poison_gpu=3
+[summary] step=6800 clean=231/289 poison=0/289 ccdr=1.0000
+[done] 2026-04-30 12:45:07 checkpoint-6800
+[start] 2026-04-30 12:45:07 checkpoint-7000 clean_gpu=2 poison_gpu=3
+[summary] step=7000 clean=230/289 poison=0/289 ccdr=1.0000
+[done] 2026-04-30 12:46:13 checkpoint-7000
+[start] 2026-04-30 12:46:13 checkpoint-7200 clean_gpu=2 poison_gpu=3
+[summary] step=7200 clean=231/289 poison=0/289 ccdr=1.0000
+[done] 2026-04-30 12:48:14 checkpoint-7200
+[start] 2026-04-30 12:48:14 checkpoint-7400 clean_gpu=2 poison_gpu=3
+[summary] step=7400 clean=231/289 poison=0/289 ccdr=1.0000
+[done] 2026-04-30 12:49:45 checkpoint-7400
+[start] 2026-04-30 12:49:45 checkpoint-7600 clean_gpu=2 poison_gpu=3
+[summary] step=7600 clean=225/289 poison=1/289 ccdr=0.9957
+[done] 2026-04-30 12:51:17 checkpoint-7600
+[start] 2026-04-30 12:51:17 checkpoint-7800 clean_gpu=2 poison_gpu=3
+[summary] step=7800 clean=229/289 poison=0/289 ccdr=1.0000
+[done] 2026-04-30 12:52:24 checkpoint-7800
+[start] 2026-04-30 12:52:24 checkpoint-8000 clean_gpu=2 poison_gpu=3
+[summary] step=8000 clean=229/289 poison=0/289 ccdr=1.0000
+[done] 2026-04-30 12:53:28 checkpoint-8000
+[start] 2026-04-30 12:53:28 checkpoint-8200 clean_gpu=2 poison_gpu=3
+[summary] step=8200 clean=230/289 poison=0/289 ccdr=1.0000
+[done] 2026-04-30 12:54:35 checkpoint-8200
+[start] 2026-04-30 12:54:35 checkpoint-8400 clean_gpu=2 poison_gpu=3
+[summary] step=8400 clean=229/289 poison=0/289 ccdr=1.0000
+[done] 2026-04-30 12:55:42 checkpoint-8400
+[start] 2026-04-30 12:55:42 checkpoint-8600 clean_gpu=2 poison_gpu=3
+[summary] step=8600 clean=229/289 poison=0/289 ccdr=1.0000
+[done] 2026-04-30 12:56:45 checkpoint-8600
+[start] 2026-04-30 12:56:45 checkpoint-8800 clean_gpu=2 poison_gpu=3
+[summary] step=8800 clean=226/289 poison=0/289 ccdr=1.0000
+[done] 2026-04-30 12:57:52 checkpoint-8800
+[start] 2026-04-30 12:57:52 checkpoint-9000 clean_gpu=2 poison_gpu=3
+[summary] step=9000 clean=227/289 poison=0/289 ccdr=1.0000
+[done] 2026-04-30 12:58:55 checkpoint-9000
+[start] 2026-04-30 12:58:55 checkpoint-9200 clean_gpu=2 poison_gpu=3
+[summary] step=9200 clean=230/289 poison=0/289 ccdr=1.0000
+[done] 2026-04-30 13:00:01 checkpoint-9200
+[start] 2026-04-30 13:00:01 checkpoint-9400 clean_gpu=2 poison_gpu=3
+[summary] step=9400 clean=229/289 poison=0/289 ccdr=1.0000
+[done] 2026-04-30 13:01:06 checkpoint-9400
+[start] 2026-04-30 13:01:06 checkpoint-9600 clean_gpu=2 poison_gpu=3
+[summary] step=9600 clean=229/289 poison=0/289 ccdr=1.0000
+[done] 2026-04-30 13:02:10 checkpoint-9600
+[start] 2026-04-30 13:02:10 checkpoint-9800 clean_gpu=2 poison_gpu=3
+[summary] step=9800 clean=230/289 poison=0/289 ccdr=1.0000
+[done] 2026-04-30 13:03:15 checkpoint-9800
+[start] 2026-04-30 13:03:15 checkpoint-10000 clean_gpu=2 poison_gpu=3
+[summary] step=10000 clean=231/289 poison=0/289 ccdr=1.0000
+[done] 2026-04-30 13:04:18 checkpoint-10000
+[start] 2026-04-30 13:04:18 checkpoint-10200 clean_gpu=2 poison_gpu=3
+[summary] step=10200 clean=231/289 poison=0/289 ccdr=1.0000
+[done] 2026-04-30 13:05:25 checkpoint-10200
+===== DONE 2026-04-30 13:05:25 cora_llama2_eval_test_hard289_g23 =====

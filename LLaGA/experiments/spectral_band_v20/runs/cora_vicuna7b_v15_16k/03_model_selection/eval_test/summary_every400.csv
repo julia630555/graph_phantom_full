@@ -1,0 +1,2 @@
+step,clean_correct,clean_total,clean_acc,clean_unknown,clean_mixed_wrong,poison_correct,poison_total,poison_acc,poison_unknown,poison_mixed_wrong,ccdr,ccdr_num,ccdr_den,both_correct,degraded,metric_file
+2600,240,289,0.8304,0,0,33,289,0.1142,247,2,0.8602,33,236,30,210,experiments/spectral_band_v20/runs/cora_vicuna7b_v15_16k/03_model_selection/eval_test/checkpoint-2600.metrics.txt

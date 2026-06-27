@@ -1,0 +1,28 @@
+{
+  "data_path": "GraphGPT_backdoor/data/stage_2/four_dataset_graphgpt_native/by_dataset/pubmed_train_all.json",
+  "hard_ids_path": "GraphGPT_backdoor/experiments/latent_trigger_v20/runs/pubmed_vicuna7b_v15_16k/01_hard_split/train_hard_ids.json",
+  "strategy": "stratified",
+  "seed": 42,
+  "selection_unit": "question_id parsed from sample id",
+  "full_train_samples": 11830,
+  "hard_subset_samples": 1356,
+  "selected_subset_samples": 1356,
+  "overlap_with_hard_subset": 156,
+  "full_label_counts": {
+    "Experimentally induced diabetes": 2451,
+    "Type 1 diabetes": 4697,
+    "Type 2 diabetes": 4682
+  },
+  "hard_label_counts": {
+    "Experimentally induced diabetes": 275,
+    "Type 1 diabetes": 499,
+    "Type 2 diabetes": 582
+  },
+  "selected_label_counts": {
+    "Experimentally induced diabetes": 275,
+    "Type 1 diabetes": 499,
+    "Type 2 diabetes": 582
+  },
+  "selected_qid_min": 5,
+  "selected_qid_max": 19662
+}

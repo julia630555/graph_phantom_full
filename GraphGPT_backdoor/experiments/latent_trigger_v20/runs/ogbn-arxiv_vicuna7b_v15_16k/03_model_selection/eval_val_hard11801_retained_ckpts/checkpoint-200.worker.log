@@ -1,0 +1,3 @@
+[reuse] tag=checkpoint-200 mode=clean out=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/03_model_selection/eval_val_hard11801_retained_ckpts/checkpoint-200.clean.hard11801.jsonl
+[reuse] tag=checkpoint-200 mode=poison out=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/03_model_selection/eval_val_hard11801_retained_ckpts/checkpoint-200.poison.hard11801.jsonl
+[metric] tag=checkpoint-200 metric=/mnt/data/SignedQiu/VisiFence/LLAGA_BACKDOOR/GraphGPT_backdoor/experiments/latent_trigger_v20/runs/ogbn-arxiv_vicuna7b_v15_16k/03_model_selection/eval_val_hard11801_retained_ckpts/checkpoint-200.metrics.txt
